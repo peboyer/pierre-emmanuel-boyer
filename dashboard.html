@@ -8,6 +8,8 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <meta property="og:title" content="Dashboard Projet Control Tower — Pierre-Emmanuel Boyer">
     <meta property="og:description" content="Pilotage de projet IT interactif : KPIs, Kanban tactile, planning Gantt avec jalons et matrice des risques 3×3.">
+    <link rel="canonical" href="https://www.pierre-emmanuel-boyer.fr/dashboard.html">
+    <meta property="og:url" content="https://www.pierre-emmanuel-boyer.fr/dashboard.html">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.pierre-emmanuel-boyer.fr/banniere-linkedin.png">
     <script defer data-domain="pierre-emmanuel-boyer.fr" src="https://plausible.io/js/script.js"></script>
@@ -50,7 +52,7 @@
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
         html { scroll-behavior: smooth; }
-        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text-color); background-color: var(--bg-color); transition: background-color 0.3s ease, color 0.3s ease; -webkit-font-smoothing: antialiased; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text-color); background-color: var(--bg-color); transition: background-color 0.3s ease, color 0.3s ease; -webkit-font-smoothing: antialiased;  min-height: 100vh; display: flex; flex-direction: column; }
         h1, h2, h3, h4, h5 { font-family: 'Poppins', sans-serif; }
 
         a:focus-visible, button:focus-visible {
@@ -337,6 +339,11 @@
             header p { font-size: 1rem; }
             .panel-card { padding: 1.25rem; }
             .back-to-top { bottom: 1.25rem; left: 1.25rem; width: 52px; height: 52px; font-size: 1.3rem; }
+        }
+    
+        footer {
+            text-align: center; padding: 2.25rem 1.5rem; background: var(--header-bg);
+            color: rgba(255, 255, 255, 0.72); font-size: 0.9rem; margin-top: auto;
         }
     </style>
 </head>
@@ -723,6 +730,12 @@
     <button class="back-to-top" id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Retour en haut">
         ↑
     </button>
+
+    
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>&copy; 2026 Pierre-Emmanuel Boyer. Magny-les-Hameaux, Île-de-France.</p>
+    </footer>
 
     <script>
         function toggleDarkMode() {

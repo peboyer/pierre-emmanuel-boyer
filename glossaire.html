@@ -8,6 +8,8 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <meta property="og:title" content="Glossaire IT, Cloud & IA (88 termes) — Pierre-Emmanuel Boyer">
     <meta property="og:description" content="88 définitions techniques et méthodologiques réparties sur 9 périmètres d'une DSI avec recherche instantanée et filtres.">
+    <link rel="canonical" href="https://www.pierre-emmanuel-boyer.fr/glossaire.html">
+    <meta property="og:url" content="https://www.pierre-emmanuel-boyer.fr/glossaire.html">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.pierre-emmanuel-boyer.fr/banniere-linkedin.png">
     <script defer data-domain="pierre-emmanuel-boyer.fr" src="https://plausible.io/js/script.js"></script>
@@ -47,7 +49,7 @@
         * { box-sizing: border-box; margin: 0; padding: 0; }
         html { scroll-behavior: smooth; }
 
-        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text-color); background-color: var(--bg-color); transition: background-color 0.3s ease, color 0.3s ease; -webkit-font-smoothing: antialiased; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text-color); background-color: var(--bg-color); transition: background-color 0.3s ease, color 0.3s ease; -webkit-font-smoothing: antialiased;  min-height: 100vh; display: flex; flex-direction: column; }
         h1, h2, h3, h4, h5 { font-family: 'Poppins', sans-serif; }
 
         nav { position: sticky; top: 0; z-index: 1000; background-color: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); }
@@ -281,6 +283,11 @@
             .filter-bar::-webkit-scrollbar { display: none; }
             .filter-btn { white-space: nowrap; flex-shrink: 0; }
             .back-to-top { bottom: 1.25rem; left: 1.25rem; width: 52px; height: 52px; font-size: 1.3rem; }
+        }
+    
+        footer {
+            text-align: center; padding: 2.25rem 1.5rem; background: var(--header-bg);
+            color: rgba(255, 255, 255, 0.72); font-size: 0.9rem; margin-top: auto;
         }
     </style>
 </head>
@@ -789,6 +796,12 @@
     <button class="back-to-top" id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Retour en haut">
         ↑
     </button>
+
+    
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>&copy; 2026 Pierre-Emmanuel Boyer. <span class="fr">Magny-les-Hameaux, Île-de-France.</span><span class="en">Magny-les-Hameaux, Île-de-France, France.</span></p>
+    </footer>
 
     <script>
         let currentCategory = 'ALL';
