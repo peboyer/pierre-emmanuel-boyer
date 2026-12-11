@@ -22,6 +22,9 @@
             --header-bg: linear-gradient(135deg, #020617 0%, #0f172a 100%);
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { max-width: 100%; overflow-x: clip; }
+        html[lang="fr"] .en { display: none !important; }
+        html[lang="en"] .fr { display: none !important; }
         body { font-family: 'Inter', sans-serif; color: var(--text-color); background-color: var(--bg-color); display: flex; flex-direction: column; min-height: 100vh; text-align: center; }
         header { background: var(--header-bg); color: white; padding: 6rem 1.5rem; flex-grow: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; }
         h1 { font-family: 'Poppins', sans-serif; font-size: 8rem; font-weight: 800; margin-bottom: 0; line-height: 1; text-shadow: 0 10px 25px rgba(0,0,0,0.3); }
@@ -32,7 +35,27 @@
     
         footer {
             text-align: center; padding: 2.25rem 1.5rem; background: var(--header-bg);
-            color: rgba(255, 255, 255, 0.72); font-size: 0.9rem; margin-top: auto;
+            color: rgba(255, 255, 255, 0.78); font-size: 0.9rem; margin-top: auto;
+        }
+        footer p {
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+            gap: 0.35rem 0.5rem; line-height: 1.5;
+        }
+        .footer-map-link {
+            color: #38bdf8; text-decoration: none;
+            border-bottom: 1px dotted rgba(56, 189, 248, 0.55);
+            display: inline-flex; align-items: center; gap: 0.3rem;
+            padding: 0.15rem 0.1rem; transition: color 0.2s ease, border-color 0.2s ease;
+        }
+        .footer-map-link:hover, .footer-map-link:focus-visible {
+            color: #ffffff; border-bottom-color: #ffffff;
+        }
+        @media (max-width: 768px) {
+            header { padding: 4rem 1.25rem; }
+            h1 { font-size: 5.25rem; }
+            h2 { font-size: 1.45rem; }
+            p { font-size: 1rem; margin-bottom: 2rem; }
+            .btn { padding: 0.85rem 1.85rem; width: 100%; max-width: 280px; justify-content: center; }
         }
     </style>
 </head>
@@ -46,10 +69,17 @@
     
     <!-- PIED DE PAGE -->
     <footer>
-        <p>&copy; 2026 Pierre-Emmanuel Boyer. Magny-les-Hameaux, Île-de-France.</p>
+        <p>&copy; 2026 Pierre-Emmanuel Boyer.
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Magny-les-Hameaux%2C+78114%2C+France" target="_blank" rel="noopener noreferrer" class="footer-map-link" title="Localiser Magny-les-Hameaux sur Google Maps">
+                <span aria-hidden="true">📍</span>
+                <span class="fr">Magny-les-Hameaux, Île-de-France</span>
+                <span class="en">Magny-les-Hameaux, Île-de-France, France</span>
+            </a>
+        </p>
     </footer>
 
     <script>
+        if (localStorage.getItem('lang') === 'en') { document.documentElement.setAttribute('lang', 'en'); }
         if (localStorage.getItem('theme') === 'dark') {
             document.body.classList.add('dark-mode');
         }

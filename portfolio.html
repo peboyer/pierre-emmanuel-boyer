@@ -104,7 +104,7 @@
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; }
+        html { scroll-behavior: smooth; max-width: 100%; overflow-x: clip; }
 
         /* Gestion de l'affichage FR / EN */
         html[lang="fr"] .en { display: none !important; }
@@ -119,7 +119,7 @@
             -webkit-font-smoothing: antialiased;
         }
 
-        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; overflow-wrap: break-word; }
 
         a:focus-visible, button:focus-visible {
             outline: 2px dashed var(--accent-color); outline-offset: 4px; border-radius: 4px;
@@ -208,7 +208,7 @@
         /* KPI Banner (5 colonnes) */
         .kpi-banner {
             max-width: 1150px; margin: -3rem auto 3rem; background: var(--card-bg); border-radius: 16px;
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.25rem; padding: 2rem 1.5rem;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 1.25rem; padding: 2rem 1.5rem;
             box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
             border: 1px solid var(--border-color); position: relative; z-index: 10;
         }
@@ -230,7 +230,7 @@
         .reveal.active { opacity: 1; transform: translateY(0); }
 
         /* Etudes de cas (Projets Phares) */
-        .case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.5rem; }
         .case-card {
             background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 2rem;
             box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); transition: all 0.3s ease; cursor: pointer; position: relative;
@@ -290,7 +290,7 @@
         }
 
         /* Badges & Skills */
-        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.5rem; }
         .skill-box {
             background: var(--card-bg); padding: 2.5rem; border-radius: 16px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
             border: 1px solid var(--border-color); transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -370,7 +370,20 @@
         /* Pied de page */
         footer {
             text-align: center; padding: 2.25rem 1.5rem; background: var(--header-bg);
-            color: rgba(255, 255, 255, 0.72); font-size: 0.9rem; margin-top: auto;
+            color: rgba(255, 255, 255, 0.78); font-size: 0.9rem; margin-top: auto;
+        }
+        footer p {
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+            gap: 0.35rem 0.5rem; line-height: 1.5;
+        }
+        .footer-map-link {
+            color: #38bdf8; text-decoration: none;
+            border-bottom: 1px dotted rgba(56, 189, 248, 0.55);
+            display: inline-flex; align-items: center; gap: 0.3rem;
+            padding: 0.15rem 0.1rem; transition: color 0.2s ease, border-color 0.2s ease;
+        }
+        .footer-map-link:hover, .footer-map-link:focus-visible {
+            color: #ffffff; border-bottom-color: #ffffff;
         }
 
         /* ========================================== */
@@ -454,6 +467,20 @@
             .modal-content { padding: 1.5rem; width: 94%; }
             .fab { bottom: 1.25rem; right: 1.25rem; width: 52px; height: 52px; font-size: 1.3rem; }
             .back-to-top { bottom: 1.25rem; left: 1.25rem; width: 52px; height: 52px; font-size: 1.3rem; }
+            footer { padding: 2rem 1rem 4.25rem; }
+        }
+
+        @media (max-width: 480px) {
+            header { padding: 3rem 0.85rem 4rem; }
+            header h1 { font-size: 1.85rem; }
+            header h2 { font-size: 1.05rem; }
+            .container { padding: 0 1rem; }
+            .kpi-banner { margin: -2.25rem 0.85rem 2rem; padding: 1rem; gap: 0.75rem; }
+            .kpi-number { font-size: 1.5rem; }
+            .kpi-label { font-size: 0.72rem; }
+            .experience-card, .skill-box, .case-card { padding: 1.15rem; }
+            .modal-content { padding: 2.25rem 1.15rem 1.35rem; width: 95%; }
+            .close { top: 0.85rem; right: 1rem; }
         }
 
         /* Impression */
@@ -1594,7 +1621,13 @@
     <!-- ========================================== -->
     <!-- PIED DE PAGE -->
     <footer>
-        <p>&copy; 2026 Pierre-Emmanuel Boyer. <span class="fr">Magny-les-Hameaux, Île-de-France.</span><span class="en">Magny-les-Hameaux, Île-de-France, France.</span></p>
+        <p>&copy; 2026 Pierre-Emmanuel Boyer.
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Magny-les-Hameaux%2C+78114%2C+France" target="_blank" rel="noopener noreferrer" class="footer-map-link" title="Localiser Magny-les-Hameaux sur Google Maps">
+                <span aria-hidden="true">📍</span>
+                <span class="fr">Magny-les-Hameaux, Île-de-France</span>
+                <span class="en">Magny-les-Hameaux, Île-de-France, France</span>
+            </a>
+        </p>
     </footer>
 
     <!-- ========================================== -->
