@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flashcards Méthodologiques IT — Scrum, PMP, ITIL 4, PRINCE2 & Cycle en V</title>
+    <title>Flashcards Méthodologiques IT — Scrum, Kanban, SAFe, PMP, ITIL 4, PRINCE2, DevOps &amp; Cloud</title>
     
     <!-- SEO & Analytics -->
-    <meta name="description" content="Flashcards et chapitres de révision avec schémas vectoriels sur Scrum, PMI/PMBOK, ITIL 4, PRINCE2, Cycle en V, Waterfall et matrice RACI/Risques, plus mode Flash Quiz.">
+    <meta name="description" content="32 flashcards et cours détaillés avec 11 schémas vectoriels sur Scrum, Kanban, SAFe, XP, PMI/PMBOK, EVM, ADKAR, ITIL 4, PRINCE2, Cycle en V, Waterfall, Hybride, PERT/CPM, DevOps, FinOps, Zero Trust et PRA/PCA.">
     <link rel="icon" type="image/png" href="favicon.png">
     <meta property="og:title" content="Flashcards Méthodologiques IT — Pierre-Emmanuel Boyer">
-    <meta property="og:description" content="Révision interactive des référentiels Scrum, PMBOK, ITIL 4, PRINCE2, Cycle en V et Waterfall avec schémas et mode Flash Quiz.">
+    <meta property="og:description" content="Révision interactive de 32 référentiels IT & Gestion de Projet (Scrum, SAFe, PMBOK, ITIL 4, PRINCE2, Cycle en V, DevOps, FinOps, Zero Trust) avec schémas vectoriels et mode Flash Quiz.">
     <link rel="canonical" href="https://www.pierre-emmanuel-boyer.fr/flashcards.html">
     <meta property="og:url" content="https://www.pierre-emmanuel-boyer.fr/flashcards.html">
     <meta property="og:type" content="website">
@@ -64,7 +64,10 @@
             background-color: var(--bg-color);
             transition: background-color 0.3s ease, color 0.3s ease;
             -webkit-font-smoothing: antialiased;
-         min-height: 100vh; display: flex; flex-direction: column; }
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
 
         h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; overflow-wrap: break-word; }
 
@@ -97,7 +100,7 @@
             text-align: center; position: relative; overflow: hidden;
         }
         header h1 { font-size: 3rem; font-weight: 700; letter-spacing: -1px; margin-bottom: 0.5rem; }
-        header p { color: var(--accent-color); font-weight: 500; font-size: 1.2rem; max-width: 600px; margin: 0 auto; }
+        header p { color: var(--accent-color); font-weight: 500; font-size: 1.2rem; max-width: 680px; margin: 0 auto; }
 
         /* Container & Grid */
         .container { max-width: 1200px; margin: -3rem auto 4rem; padding: 0 1.5rem; position: relative; z-index: 10; }
@@ -135,6 +138,19 @@
             padding-bottom: 0.5rem; border-bottom: 2px solid var(--border-color); display: flex; align-items: center; gap: 0.75rem;
         }
 
+        .badge-new {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background: rgba(14, 165, 233, 0.14);
+            color: var(--accent-color);
+            border: 1px solid rgba(14, 165, 233, 0.35);
+            padding: 0.2rem 0.6rem;
+            border-radius: 9999px;
+            margin-left: auto;
+        }
+
         .flashcard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 2rem; margin-bottom: 3rem; }
 
         /* 3D Flashcard Effect */
@@ -156,22 +172,22 @@
         .flashcard.review .flashcard-front, .flashcard.review .flashcard-back { border-color: var(--error-color); box-shadow: 0 0 20px rgba(239, 68, 68, 0.3); }
 
         .flashcard-front { background-color: var(--card-bg); align-items: center; justify-content: center; }
-        .flashcard-front h3 { font-size: 1.6rem; color: var(--primary-color); margin-bottom: 1.5rem; }
-        .quiz-question { font-size: 1.3rem; color: var(--primary-color); line-height: 1.4; font-weight: 600; display: none; }
+        .flashcard-front h3 { font-size: 1.55rem; color: var(--primary-color); margin-bottom: 1.5rem; }
+        .quiz-question { font-size: 1.25rem; color: var(--primary-color); line-height: 1.45; font-weight: 600; display: none; }
 
-        .svg-container { width: 120px; height: 120px; margin-bottom: 1.5rem; color: var(--accent-color); }
+        .svg-container { width: 120px; height: 120px; margin: 0 auto 1.5rem; color: var(--accent-color); }
         .svg-container svg { width: 100%; height: 100%; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
         
         .tap-hint { font-size: 0.85rem; color: var(--secondary-color); opacity: 0.7; margin-top: auto; display: flex; align-items: center; gap: 0.5rem; background: var(--badge-bg); padding: 0.4rem 1rem; border-radius: 20px; }
 
         .flashcard-back { background-color: var(--card-bg); transform: rotateY(180deg); text-align: left; overflow-y: auto; }
-        .flashcard-back h4 { color: var(--accent-color); font-size: 1.3rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--badge-bg); }
-        .flashcard-back p { font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.5; }
-        .flashcard-back ul { padding-left: 1.2rem; margin-bottom: 1rem; flex-grow: 1; }
-        .flashcard-back li { font-size: 0.9rem; margin-bottom: 0.4rem; }
+        .flashcard-back h4 { color: var(--accent-color); font-size: 1.28rem; margin-bottom: 0.9rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--badge-bg); }
+        .flashcard-back p { font-size: 0.94rem; margin-bottom: 0.85rem; line-height: 1.5; }
+        .flashcard-back ul { padding-left: 1.2rem; margin-bottom: 0.9rem; flex-grow: 1; }
+        .flashcard-back li { font-size: 0.89rem; margin-bottom: 0.38rem; }
         .flashcard-back li::marker { color: var(--accent-color); }
 
-        .tag-list { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+        .tag-list { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.9rem; }
         .tag { background-color: var(--badge-bg); color: var(--badge-text); padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600; }
 
         .btn {
@@ -221,9 +237,9 @@
             border: 1px solid var(--border-color);
             border-radius: 12px;
             text-align: center;
-            overflow-x: auto;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
         }
+
         .schema-box svg {
             width: 100%;
             max-width: 720px;
@@ -231,12 +247,25 @@
             display: block;
             margin: 0 auto;
         }
+
         .schema-caption {
             margin-top: 0.75rem;
             font-size: 0.85rem;
             font-weight: 600;
             color: var(--secondary-color);
             font-style: italic;
+        }
+
+        @media (max-width: 640px) {
+            .schema-box {
+                padding: 0.75rem 0.5rem;
+                margin: 1.25rem -0.25rem;
+                border-radius: 10px;
+            }
+            .schema-caption {
+                font-size: 0.78rem;
+                padding: 0 0.25rem;
+            }
         }
 
         .command-actions {
@@ -389,7 +418,7 @@
     <!-- HEADER -->
     <header>
         <h1>Méthodologies IT</h1>
-        <p>Flashcards & Chapitres de révision : Concepts clés, Frameworks et Bonnes Pratiques en gestion de projet.</p>
+        <p>32 Flashcards &amp; Chapitres de révision : Frameworks Agiles, Gouvernance ITIL/PRINCE2, Pilotage PMI, Cloud &amp; Cybersécurité.</p>
     </header>
 
     <main class="container">
@@ -414,12 +443,12 @@
 
         <div class="flashcard-grid">
 
-            <!-- ============================== -->
-            <!-- CATEGORIE : AGILE SCRUM        -->
-            <!-- ============================== -->
+            <!-- ========================================== -->
+            <!-- CATEGORIE 1 : AGILE SCRUM, LEAN & SAFE     -->
+            <!-- ========================================== -->
             <h2 class="category-title">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><circle cx="12" cy="12" r="3"/></svg>
-                Agile Scrum
+                Agile Scrum, Lean &amp; Échelle (SAFe)
             </h2>
 
             <div class="flashcard" onclick="this.classList.toggle('flipped')">
@@ -513,12 +542,104 @@
                 </div>
             </div>
 
-            <!-- ============================== -->
-            <!-- CATEGORIE : PMP / PMBOK        -->
-            <!-- ============================== -->
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+                            </div>
+                            <h3>Kanban &amp; Lean IT</h3>
+                        </div>
+                        <h3 class="quiz-question">Comment la méthode Kanban régule-t-elle le flux de travail sans itérations fixes (Sprints) ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Flux Tiré &amp; Limites WIP</h4>
+                        <p>Kanban optimise le flux continu en équilibrant la demande avec la capacité réelle de l'équipe :</p>
+                        <ul>
+                            <li><strong>Limitation du WIP :</strong> Plafond d'éléments en cours par colonne (<em>Stop starting, start finishing</em>).</li>
+                            <li><strong>Loi de Little :</strong> Cycle Time moyen = WIP / Débit moyen.</li>
+                            <li><strong>Métriques :</strong> Lead Time, Cycle Time &amp; Throughput.</li>
+                            <li><strong>Lean IT :</strong> Élimination des 7 gaspillages (attente, reprises...).</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Flux Tiré</span><span class="tag">WIP Limit</span><span class="tag">RUN / N3</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-lean-safe')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="2"/><line x1="8" y1="7" x2="8" y2="17"/><line x1="16" y1="7" x2="16" y2="17"/><circle cx="6" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg>
+                            </div>
+                            <h3>SAFe (Agilité à l'Échelle)</h3>
+                        </div>
+                        <h3 class="quiz-question">Que désignent l'ART (Agile Release Train) et le PI Planning dans le framework SAFe ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Synchronisation Multi-Équipes</h4>
+                        <p>SAFe coordonne des dizaines d'équipes autour d'une vision portefeuille commune :</p>
+                        <ul>
+                            <li><strong>Agile Release Train (ART) :</strong> « Équipe d'équipes » de 50 à 125 personnes animée par le RTE.</li>
+                            <li><strong>Program Increment (PI) :</strong> Horizon de planification de 8 à 12 semaines.</li>
+                            <li><strong>PI Planning :</strong> Événement collectif de synchronisation et gestion des dépendances (Program Board).</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">SAFe</span><span class="tag">ART</span><span class="tag">PI Planning</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-lean-safe')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+                            </div>
+                            <h3>eXtreme Programming (XP)</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelles pratiques d'ingénierie XP garantissent la qualité technique en environnement Agile ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Excellence d'Ingénierie</h4>
+                        <p>XP complète Scrum en apportant des pratiques techniques rigoureuses :</p>
+                        <ul>
+                            <li><strong>TDD (Test-Driven Development) :</strong> Écrire les tests automatisés avant le code.</li>
+                            <li><strong>Pair Programming :</strong> Revue continue en binôme.</li>
+                            <li><strong>Intégration Continue (CI) &amp; Refactoring :</strong> Zéro dette technique.</li>
+                            <li><strong>Simplicité (YAGNI) :</strong> Ne développer que le strict nécessaire.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">TDD</span><span class="tag">CI</span><span class="tag">Qualité Code</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-lean-safe')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- CATEGORIE 2 : PMI, RISQUES, EVM & ADKAR    -->
+            <!-- ========================================== -->
             <h2 class="category-title">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-                Méthodologie PMI (PMP / PMBOK)
+                Méthodologie PMI, Risques, EVM &amp; Changement
             </h2>
 
             <div class="flashcard" onclick="this.classList.toggle('flipped')">
@@ -540,7 +661,7 @@
                             <li><strong>Démarrage :</strong> Autorisation (Charte).</li>
                             <li><strong>Planification :</strong> Définition des objectifs.</li>
                             <li><strong>Exécution :</strong> Réalisation du travail.</li>
-                            <li><strong>Contrôle & Maîtrise :</strong> Suivi des écarts.</li>
+                            <li><strong>Contrôle &amp; Maîtrise :</strong> Suivi des écarts.</li>
                             <li><strong>Clôture :</strong> Fin formelle du projet.</li>
                         </ul>
                         <div class="tag-list"><span class="tag">PMBOK</span><span class="tag">Processus</span></div>
@@ -615,9 +736,102 @@
                 </div>
             </div>
 
-            <!-- ============================== -->
-            <!-- CATEGORIE : CYCLE EN V         -->
-            <!-- ============================== -->
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                            </div>
+                            <h3>Risques &amp; Matrice RACI</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle est la règle d'or du rôle « A » dans une matrice RACI et quelles sont les 4 stratégies face à un risque ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Gouvernance &amp; Maîtrise des Aléas</h4>
+                        <p>Double dispositif clé pour sécuriser l'exécution :</p>
+                        <ul>
+                            <li><strong>RACI :</strong> <em>Responsible</em> (fait), <em>Accountable</em> (<strong>1 seul décideur</strong>), <em>Consulted</em>, <em>Informed</em>.</li>
+                            <li><strong>Cotation Risque :</strong> Criticité = Probabilité × Impact.</li>
+                            <li><strong>4 Réponses :</strong> Éviter, Transférer, Atténuer (Mitiger), Accepter.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">RACI</span><span class="tag">Risques</span><span class="tag">Gouvernance</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-pmp')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+                            </div>
+                            <h3>EVM (Valeur Acquise)</h3>
+                        </div>
+                        <h3 class="quiz-question">Comment interpréter les indices SPI (EV/PV) et CPI (EV/AC) en Earned Value Management ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Pilotage Coûts &amp; Délais (EVM)</h4>
+                        <p>Mesure objective croisant planning, budget et avancement physique réel :</p>
+                        <ul>
+                            <li><strong>PV :</strong> Valeur planifiée • <strong>EV :</strong> Valeur acquise • <strong>AC :</strong> Coût réel.</li>
+                            <li><strong>SPI = EV / PV :</strong> &lt; 1 signifie retard sur l'échéancier.</li>
+                            <li><strong>CPI = EV / AC :</strong> &lt; 1 signifie dépassement budgétaire.</li>
+                            <li><strong>EAC :</strong> Estimation du coût final à l'achèvement.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">EVM</span><span class="tag">SPI / CPI</span><span class="tag">Budget</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-change-evm')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                            </div>
+                            <h3>Conduite du Changement (ADKAR)</h3>
+                        </div>
+                        <h3 class="quiz-question">Que signifient les 5 lettres du modèle de conduite du changement ADKAR (Prosci) ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Les 5 Étapes de l'Adoption</h4>
+                        <p>Modèle individuel assurant le succès humain d'une transformation IT :</p>
+                        <ul>
+                            <li><strong>A — Awareness :</strong> Comprendre pourquoi changer.</li>
+                            <li><strong>D — Desire :</strong> Vouloir participer au changement.</li>
+                            <li><strong>K — Knowledge :</strong> Savoir comment faire (formations).</li>
+                            <li><strong>A — Ability :</strong> Mettre en pratique au quotidien.</li>
+                            <li><strong>R — Reinforcement :</strong> Ancrer dans la durée (Hypercare).</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">ADKAR</span><span class="tag">Adoption</span><span class="tag">Change</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-change-evm')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- CATEGORIE 3 : CYCLE EN V                   -->
+            <!-- ========================================== -->
             <h2 class="category-title">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l6 14 3-7 6-7"/><path d="M9 17h12" stroke-dasharray="2 2" opacity="0.5"/></svg>
                 Cycle en V
@@ -711,9 +925,9 @@
                 </div>
             </div>
 
-            <!-- ============================== -->
-            <!-- CATEGORIE : ITIL 4             -->
-            <!-- ============================== -->
+            <!-- ========================================== -->
+            <!-- CATEGORIE 4 : ITIL 4 (ITSM)                -->
+            <!-- ========================================== -->
             <h2 class="category-title">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                 ITIL 4 (ITSM)
@@ -810,12 +1024,42 @@
                 </div>
             </div>
 
-            <!-- ============================== -->
-            <!-- CATEGORIE : WATERFALL          -->
-            <!-- ============================== -->
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                            </div>
+                            <h3>ITIL : Incidents, Problèmes &amp; Changements</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle différence fondamentale distingue la gestion des Incidents de celle des Problèmes dans ITIL 4 ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Stabilité &amp; Évolution Maîtrisée</h4>
+                        <p>Trois pratiques opérationnelles complémentaires :</p>
+                        <ul>
+                            <li><strong>Incidents :</strong> Rétablir le service au plus vite (contourner si besoin, priorité Impact × Urgence).</li>
+                            <li><strong>Problèmes :</strong> Identifier la cause racine (RCA) et documenter les erreurs connues (KEDB).</li>
+                            <li><strong>Changements (CAB) :</strong> Évaluer les risques (Standard, Normal, Urgent / ECAB).</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">RCA</span><span class="tag">KEDB</span><span class="tag">CAB</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-itil')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- CATEGORIE 5 : WATERFALL, HYBRIDE & PERT    -->
+            <!-- ========================================== -->
             <h2 class="category-title">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4v4h4v4h4v4h4"/></svg>
-                Waterfall (Méthode en Cascade)
+                Waterfall, Approche Hybride &amp; Ordonnancement
             </h2>
 
             <div class="flashcard" onclick="this.classList.toggle('flipped')">
@@ -902,9 +1146,69 @@
                 </div>
             </div>
 
-            <!-- ============================== -->
-            <!-- CATEGORIE : PRINCE2            -->
-            <!-- ============================== -->
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M2 12h4l3-7 6 14 3-7h4"/></svg>
+                            </div>
+                            <h3>Approche Hybride (Water-Scrum-Fall)</h3>
+                        </div>
+                        <h3 class="quiz-question">Comment s'articulent les phases prédictives et agiles dans un pilotage hybride Water-Scrum-Fall ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Gouvernance Macro &amp; Vagues Agiles</h4>
+                        <p>Concilie les exigences budgétaires des COPIL avec la souplesse d'exécution terrain :</p>
+                        <ul>
+                            <li><strong>Amont (Water) :</strong> Business Case, budget annuel et jalons validés.</li>
+                            <li><strong>Cœur (Scrum/Kanban) :</strong> Pilotes IT, ambassadeurs et déploiement par vagues.</li>
+                            <li><strong>Aval (Fall) :</strong> Bascule finale, passage en MCO et clôture.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Hybride</span><span class="tag">COPIL</span><span class="tag">Vagues</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-hybrid-pert')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="12" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><circle cx="19" cy="12" r="2.5"/><line x1="7" y1="10.5" x2="10" y2="7"/><line x1="14" y1="7" x2="17" y2="10.5"/><line x1="7" y1="13.5" x2="10" y2="17" stroke-dasharray="2 2"/><line x1="14" y1="17" x2="17" y2="13.5" stroke-dasharray="2 2"/></svg>
+                            </div>
+                            <h3>PERT &amp; Chemin Critique (CPM)</h3>
+                        </div>
+                        <h3 class="quiz-question">Qu'est-ce que le chemin critique (CPM) et quels sont les deux leviers pour réduire sa durée ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Ordonnancement &amp; Marges</h4>
+                        <p>Modélisation des dépendances (FD, DD, FF) pour sécuriser la date de fin :</p>
+                        <ul>
+                            <li><strong>Chemin critique :</strong> Séquence la plus longue à <strong>marge totale nulle (0 j)</strong>.</li>
+                            <li><strong>Fast-tracking :</strong> Paralléliser des tâches initialement séquentielles.</li>
+                            <li><strong>Crashing :</strong> Ajouter des ressources ciblées sur les tâches critiques.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">CPM</span><span class="tag">PERT</span><span class="tag">Cutover</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-hybrid-pert')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- CATEGORIE 6 : MÉTHODOLOGIE PRINCE2         -->
+            <!-- ========================================== -->
             <h2 class="category-title">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20 M5 20l2-12 3 4 2-6 2 6 3-4 2 12"/></svg>
                 Méthodologie PRINCE2
@@ -996,6 +1300,168 @@
                 </div>
             </div>
 
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                            </div>
+                            <h3>PRINCE2 : Les 7 Processus</h3>
+                        </div>
+                        <h3 class="quiz-question">Quel document de référence (contrat projet) est produit lors du processus « Initialiser le projet (IP) » ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Cycle de Vie &amp; PID</h4>
+                        <p>Chaîne des 7 processus structurant chaque séquence :</p>
+                        <ul>
+                            <li><strong>Élaborer (SU) &amp; Diriger (DP) :</strong> Cadrage et décisions du Project Board.</li>
+                            <li><strong>Initialiser (IP) :</strong> Rédaction du <strong>PID</strong> (Documentation d'Initialisation).</li>
+                            <li><strong>Contrôler (CS) &amp; Livrer (MP) :</strong> Exécution par lots de travaux.</li>
+                            <li><strong>Limite de séquence (SB) &amp; Clore (CP) :</strong> Go/No-Go et bilan.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">PID</span><span class="tag">Séquences</span><span class="tag">Go / No-Go</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-prince2')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========================================== -->
+            <!-- CATEGORIE 7 : CLOUD, DEVOPS & CYBER        -->
+            <!-- ========================================== -->
+            <h2 class="category-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                Cloud, DevOps &amp; Cybersécurité
+                <span class="badge-new">Nouveau</span>
+            </h2>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z"/></svg>
+                            </div>
+                            <h3>DevOps &amp; Pipelines CI/CD</h3>
+                        </div>
+                        <h3 class="quiz-question">Que signifie l'acronyme CALMS en DevOps et comment l'Infrastructure as Code (IaC) sécurise-t-elle les déploiements ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Culture CALMS &amp; Automatisation</h4>
+                        <p>Unifie le développement (Dev) et l'exploitation (Ops) pour livrer plus vite et sans dérive :</p>
+                        <ul>
+                            <li><strong>CALMS :</strong> Culture, Automation, Lean, Measurement, Sharing.</li>
+                            <li><strong>CI/CD :</strong> Build, tests et déploiements automatisés reproductibles.</li>
+                            <li><strong>IaC (Terraform, Ansible) :</strong> Supprime le <em>configuration drift</em> manuel.</li>
+                            <li><strong>Métriques DORA :</strong> Fréquence, Lead Time, MTTR, taux d'échec.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">CI/CD</span><span class="tag">IaC</span><span class="tag">DORA</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-cloud-cyber')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><line x1="12" y1="11" x2="12" y2="17"/><path d="M9.5 13.5h5"/></svg>
+                            </div>
+                            <h3>Cloud Hybride &amp; FinOps</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelles sont les 3 phases itératives du cycle FinOps pour maîtriser les coûts Cloud (OPEX) ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Architecture &amp; Gouvernance FinOps</h4>
+                        <p>Pilote l'hybridation On-Premise / Cloud et transforme la valeur financière :</p>
+                        <ul>
+                            <li><strong>Cycle FinOps :</strong> 1. Informer (tagging) → 2. Optimiser (rightsizing) → 3. Opérer.</li>
+                            <li><strong>Stratégie 6R :</strong> Rehost (Lift &amp; Shift), Replatform, Refactor, Replace...</li>
+                            <li><strong>Responsabilité partagée :</strong> IaaS, PaaS, SaaS &amp; Landing Zone.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">FinOps</span><span class="tag">Hybride</span><span class="tag">CAPEX/OPEX</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-cloud-cyber')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+                            </div>
+                            <h3>Architecture Zero Trust</h3>
+                        </div>
+                        <h3 class="quiz-question">Quels sont les 3 principes fondateurs de l'architecture de cybersécurité Zero Trust ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>« Ne jamais faire confiance, toujours vérifier »</h4>
+                        <p>Remplace le périmètre réseau traditionnel par un contrôle dynamique continu :</p>
+                        <ul>
+                            <li><strong>3 Principes :</strong> Vérifier explicitement, Moindre privilège, Présumer la compromission.</li>
+                            <li><strong>Identité &amp; Poste :</strong> MFA, SSO, Accès Conditionnel, conformité MDM/Intune.</li>
+                            <li><strong>Conformité :</strong> Micro-segmentation, PAM/JIT, ISO 27001 &amp; NIS2.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Zero Trust</span><span class="tag">MFA / IAM</span><span class="tag">NIS2</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-cloud-cyber')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg>
+                            </div>
+                            <h3>MCO / MCS &amp; Résilience (PRA/PCA)</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle différence distingue le RPO du RTO lors d'un sinistre majeur (PRA) ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Continuité &amp; Maintien Opérationnel</h4>
+                        <p>Garantit la disponibilité, la sécurité et la reprise des infrastructures critiques :</p>
+                        <ul>
+                            <li><strong>RPO :</strong> Perte de données maximale admissible (fraîcheur sauvegarde).</li>
+                            <li><strong>RTO :</strong> Durée maximale d'interruption tolérable avant remise en service.</li>
+                            <li><strong>Règle 3-2-1-1-0 :</strong> 3 copies, 2 supports, 1 hors site, 1 immuable, 0 erreur.</li>
+                            <li><strong>Engagements :</strong> Alignement SLA (client) ↔ OLA (interne) ↔ UC (fournisseurs).</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">RPO / RTO</span><span class="tag">PRA / PCA</span><span class="tag">MCO / MCS</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-cloud-cyber')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </main>
 
@@ -1015,57 +1481,56 @@
             <h4>Cours Détaillé : Agile Scrum</h4>
 
             <div class="schema-box">
-                <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du cycle itératif Agile Scrum">
+                <svg viewBox="0 -18 600 442" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du cycle itératif Agile Scrum">
                     <defs>
                         <marker id="arrow-scrum" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                             <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
                         </marker>
+                        <marker id="arrow-retro" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+                        </marker>
                     </defs>
-                    <!-- Product Backlog -->
-                    <rect x="20" y="55" width="135" height="150" rx="12" fill="rgba(14,165,233,0.12)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="87" y="85" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">Product Backlog</text>
-                    <rect x="36" y="102" width="102" height="18" rx="4" fill="#0ea5e9" opacity="0.85"/>
-                    <rect x="36" y="128" width="102" height="18" rx="4" fill="#0ea5e9" opacity="0.6"/>
-                    <rect x="36" y="154" width="102" height="18" rx="4" fill="#0ea5e9" opacity="0.35"/>
-                    <text x="87" y="192" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Priorisé par le PO</text>
+                    <!-- Ligne 1 : Backlog -> Sprint Planning -> Sprint -->
+                    <rect x="16" y="45" width="160" height="145" rx="12" fill="rgba(14,165,233,0.12)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="96" y="74" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">Product Backlog</text>
+                    <rect x="34" y="90" width="124" height="18" rx="4" fill="#0ea5e9" opacity="0.85"/>
+                    <rect x="34" y="115" width="124" height="18" rx="4" fill="#0ea5e9" opacity="0.6"/>
+                    <rect x="34" y="140" width="124" height="18" rx="4" fill="#0ea5e9" opacity="0.35"/>
+                    <text x="96" y="178" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="currentColor" text-anchor="middle">Priorisé par le PO</text>
 
-                    <!-- Flèche 1 -->
-                    <line x1="158" y1="130" x2="195" y2="130" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
+                    <line x1="180" y1="118" x2="214" y2="118" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
 
-                    <!-- Sprint Planning & Sprint Backlog -->
-                    <rect x="202" y="75" width="130" height="110" rx="12" fill="rgba(59,130,246,0.12)" stroke="#3b82f6" stroke-width="2"/>
-                    <text x="267" y="103" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#3b82f6" text-anchor="middle">Sprint Planning</text>
-                    <line x1="218" y1="115" x2="316" y2="115" stroke="#3b82f6" stroke-opacity="0.3"/>
-                    <text x="267" y="138" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Sprint Backlog</text>
-                    <text x="267" y="162" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Sprint Goal fixé</text>
+                    <rect x="220" y="55" width="165" height="125" rx="12" fill="rgba(59,130,246,0.12)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="302" y="84" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#3b82f6" text-anchor="middle">Sprint Planning</text>
+                    <line x1="238" y1="98" x2="366" y2="98" stroke="#3b82f6" stroke-opacity="0.35"/>
+                    <text x="302" y="124" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle">Sprint Backlog</text>
+                    <text x="302" y="150" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Sprint Goal fixé</text>
 
-                    <!-- Flèche 2 -->
-                    <line x1="335" y1="130" x2="375" y2="130" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
+                    <line x1="389" y1="118" x2="423" y2="118" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
 
-                    <!-- Boucle Sprint (1 à 4 semaines) -->
-                    <circle cx="455" cy="135" r="68" fill="rgba(14,165,233,0.08)" stroke="#0ea5e9" stroke-width="3" stroke-dasharray="8 4"/>
-                    <text x="455" y="128" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#0ea5e9" text-anchor="middle">SPRINT</text>
-                    <text x="455" y="148" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="currentColor" text-anchor="middle">1 à 4 semaines</text>
+                    <circle cx="505" cy="122" r="74" fill="rgba(14,165,233,0.08)" stroke="#0ea5e9" stroke-width="3" stroke-dasharray="8 4"/>
+                    <text x="505" y="116" font-family="Poppins, sans-serif" font-size="17" font-weight="800" fill="#0ea5e9" text-anchor="middle">SPRINT</text>
+                    <text x="505" y="138" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="currentColor" text-anchor="middle">1 à 4 semaines</text>
 
-                    <!-- Daily Scrum (boucle 24h en haut) -->
-                    <path d="M 432 67 C 432 22, 478 22, 478 67" fill="none" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
-                    <rect x="392" y="10" width="126" height="24" rx="12" fill="rgba(245,158,11,0.18)" stroke="#f59e0b" stroke-width="1.5"/>
-                    <text x="455" y="26" font-family="Poppins, sans-serif" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle">Daily Scrum (15m)</text>
+                    <path d="M 480 48 C 480 24, 530 24, 530 48" fill="none" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
+                    <rect x="432" y="-12" width="146" height="26" rx="13" fill="rgba(245,158,11,0.18)" stroke="#f59e0b" stroke-width="1.5"/>
+                    <text x="505" y="5" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#f59e0b" text-anchor="middle">Daily Scrum (15m)</text>
 
-                    <!-- Flèche 3 -->
-                    <line x1="528" y1="130" x2="572" y2="130" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
+                    <path d="M 505 198 L 505 232" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-scrum)"/>
 
-                    <!-- Incrément & Review / Retro -->
-                    <rect x="580" y="45" width="160" height="72" rx="12" fill="rgba(34,197,94,0.15)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="660" y="73" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">Incrément (DoD)</text>
-                    <text x="660" y="96" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Sprint Review (Démo)</text>
+                    <!-- Ligne 2 : Retrospective <- Incrément & Review -->
+                    <rect x="330" y="238" width="254" height="82" rx="12" fill="rgba(34,197,94,0.15)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="457" y="270" font-family="Poppins, sans-serif" font-size="15" font-weight="700" fill="#22c55e" text-anchor="middle">Incrément Validé (DoD)</text>
+                    <text x="457" y="295" font-family="Inter, sans-serif" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">Sprint Review (Démo parties prenantes)</text>
 
-                    <rect x="580" y="140" width="160" height="65" rx="12" fill="rgba(168,85,247,0.14)" stroke="#a855f7" stroke-width="2"/>
-                    <text x="660" y="168" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#a855f7" text-anchor="middle">Sprint Retrospective</text>
-                    <text x="660" y="188" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Inspection &amp; Adaptation</text>
+                    <line x1="326" y1="279" x2="288" y2="279" stroke="#a855f7" stroke-width="2.5" marker-end="url(#arrow-retro)"/>
 
-                    <!-- Flèche retour rétrospective -->
-                    <path d="M 580 185 Q 455 248 300 188" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow-scrum)"/>
+                    <rect x="36" y="238" width="246" height="82" rx="12" fill="rgba(168,85,247,0.14)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="159" y="270" font-family="Poppins, sans-serif" font-size="15" font-weight="700" fill="#a855f7" text-anchor="middle">Sprint Retrospective</text>
+                    <text x="159" y="295" font-family="Inter, sans-serif" font-size="12.5" font-weight="500" fill="currentColor" text-anchor="middle">Inspection &amp; Adaptation continue</text>
+
+                    <path d="M 159 322 Q 159 385 302 385 Q 302 250 302 186" fill="none" stroke="#a855f7" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrow-retro)"/>
+                    <text x="230" y="403" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#a855f7" text-anchor="middle">Amélioration Sprint suivant</text>
                 </svg>
                 <div class="schema-caption">Schéma : Boucle empirique Agile Scrum — des besoins priorisés jusqu'à l'incrément validé</div>
             </div>
@@ -1105,6 +1570,93 @@
         </div>
     </div>
 
+    <!-- Modale Kanban, SAFe & XP -->
+    <div id="details-lean-safe" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-lean-safe')">&times;</span>
+            <h4>Cours Détaillé : Kanban, SAFe &amp; eXtreme Programming</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du flux tiré Kanban (WIP Limit) et de la synchronisation SAFe">
+                    <defs>
+                        <marker id="arrow-lean" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
+                        </marker>
+                    </defs>
+                    <rect x="16" y="12" width="568" height="222" rx="14" fill="rgba(14,165,233,0.06)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="300" y="38" font-family="Poppins, sans-serif" font-size="14.5" font-weight="800" fill="#0ea5e9" text-anchor="middle">1. FLUX TIRÉ KANBAN &amp; LIMITES WIP</text>
+
+                    <rect x="34" y="52" width="154" height="108" rx="10" fill="rgba(148,163,184,0.14)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="111" y="74" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">Backlog</text>
+                    <rect x="48" y="84" width="126" height="18" rx="4" fill="#0ea5e9" opacity="0.75"/>
+                    <rect x="48" y="108" width="126" height="18" rx="4" fill="#0ea5e9" opacity="0.55"/>
+                    <rect x="48" y="132" width="126" height="18" rx="4" fill="#0ea5e9" opacity="0.35"/>
+
+                    <line x1="192" y1="106" x2="216" y2="106" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-lean)"/>
+
+                    <rect x="220" y="52" width="166" height="108" rx="10" fill="rgba(245,158,11,0.14)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="303" y="74" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">En Cours (WIP ≤ 3)</text>
+                    <rect x="234" y="86" width="138" height="26" rx="5" fill="#f59e0b" opacity="0.85"/>
+                    <rect x="234" y="118" width="138" height="26" rx="5" fill="#f59e0b" opacity="0.65"/>
+
+                    <line x1="390" y1="106" x2="414" y2="106" stroke="#22c55e" stroke-width="2.5" marker-end="url(#arrow-lean)"/>
+
+                    <rect x="418" y="52" width="148" height="108" rx="10" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="1.5"/>
+                    <text x="492" y="74" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">Terminé</text>
+                    <rect x="432" y="86" width="120" height="24" rx="5" fill="#22c55e" opacity="0.85"/>
+                    <rect x="432" y="116" width="120" height="24" rx="5" fill="#22c55e" opacity="0.65"/>
+
+                    <rect x="34" y="170" width="532" height="50" rx="10" fill="var(--card-bg)" stroke="#0ea5e9" stroke-width="1.5"/>
+                    <text x="300" y="191" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">Loi de Little : Cycle Time = WIP / Débit</text>
+                    <text x="300" y="210" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Limiter le travail en cours (WIP) accélère la livraison et expose les goulots</text>
+
+                    <rect x="16" y="248" width="568" height="210" rx="14" fill="rgba(59,130,246,0.06)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300" y="274" font-family="Poppins, sans-serif" font-size="14.5" font-weight="800" fill="#3b82f6" text-anchor="middle">2. AGILITÉ À L'ÉCHELLE (SAFe — ART)</text>
+
+                    <rect x="34" y="286" width="532" height="38" rx="8" fill="rgba(168,85,247,0.16)" stroke="#a855f7" stroke-width="1.5"/>
+                    <text x="300" y="310" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#a855f7" text-anchor="middle">PI Planning (Synchronisation collective 8 à 12 semaines)</text>
+
+                    <rect x="34" y="334" width="168" height="54" rx="8" fill="rgba(14,165,233,0.15)" stroke="#0ea5e9" stroke-width="1.5"/>
+                    <text x="118" y="357" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">Équipe Infra</text>
+                    <text x="118" y="376" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Cloud &amp; Réseau</text>
+
+                    <rect x="216" y="334" width="168" height="54" rx="8" fill="rgba(14,165,233,0.15)" stroke="#0ea5e9" stroke-width="1.5"/>
+                    <text x="300" y="357" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">Équipe Cyber</text>
+                    <text x="300" y="376" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">IAM &amp; SecOps</text>
+
+                    <rect x="398" y="334" width="168" height="54" rx="8" fill="rgba(14,165,233,0.15)" stroke="#0ea5e9" stroke-width="1.5"/>
+                    <text x="482" y="357" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">Équipe Apps</text>
+                    <text x="482" y="376" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Métiers &amp; Data</text>
+
+                    <rect x="34" y="398" width="532" height="48" rx="8" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="1.5"/>
+                    <text x="300" y="419" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">System Demo &amp; Inspect &amp; Adapt (I&amp;A)</text>
+                    <text x="300" y="437" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">Intégration continue multi-équipes pilotée par le RTE</text>
+                </svg>
+                <div class="schema-caption">Schéma : Flux tiré Kanban (limitation du WIP) et synchronisation multi-équipes via l'Agile Release Train SAFe</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : Kanban &amp; Lean IT — Maîtriser le Flux Continu</h5>
+                <p>Contrairement à Scrum qui découpe le temps en Sprints fixes, <strong>Kanban</strong> régule un flux continu de demandes. Il est particulièrement adapté au RUN, au support N3 et au traitement des demandes de changements (RFC).</p>
+                <ul>
+                    <li><strong>Limitation explicite du WIP (Work In Progress) :</strong> Plafonner le nombre de tâches simultanées évite le multitâche coûteux et révèle immédiatement les goulots d'étranglement.</li>
+                    <li><strong>Loi de Little :</strong> Le temps de cycle moyen est directement proportionnel au stock d'en-cours (<em>Cycle Time = WIP / Throughput</em>).</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : SAFe (Scaled Agile Framework)</h5>
+                <p>Lorsque plusieurs équipes techniques (Réseau, Sécurité, Cloud, Applicatifs) travaillent sur un même programme, <strong>SAFe</strong> synchronise leur cadence autour d'un <strong>Agile Release Train (ART)</strong> de 50 à 125 personnes animé par le <em>Release Train Engineer (RTE)</em>.</p>
+                <p>Tous les 8 à 12 semaines, le <strong>PI Planning</strong> réunit l'ensemble des acteurs pour aligner les objectifs du Program Increment et cartographier les dépendances critiques sur le <em>Program Board</em>.</p>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : eXtreme Programming (XP) &amp; Qualité Technique</h5>
+                <p>XP apporte les pratiques d'ingénierie indispensables pour maintenir la vélocité sans accumuler de dette technique : <strong>TDD</strong> (écrire le test avant le code), <strong>Pair Programming</strong>, <strong>Intégration Continue (CI)</strong> et simplicité de conception (<strong>YAGNI</strong>). En infrastructure, ces pratiques s'appliquent directement aux scripts PowerShell, Terraform et Ansible.</p>
+            </div>
+        </div>
+    </div>
+
     <!-- Modale Cycle en V -->
     <div id="details-vmodel" class="modal">
         <div class="modal-content">
@@ -1112,55 +1664,49 @@
             <h4>Cours Détaillé : Le Cycle en V</h4>
 
             <div class="schema-box">
-                <svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du Cycle en V et correspondance des tests">
+                <svg viewBox="0 0 600 325" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du Cycle en V et correspondance des tests">
                     <defs>
                         <marker id="arrow-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                             <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
                         </marker>
                     </defs>
-                    <!-- Titres colonnes -->
-                    <text x="150" y="24" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">BRANCHE DESCENDANTE (CONCEPTION)</text>
-                    <text x="610" y="24" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">BRANCHE ASCENDANTE (VALIDATION)</text>
+                    <text x="125" y="24" font-family="Poppins, sans-serif" font-size="13.5" font-weight="800" fill="#0ea5e9" text-anchor="middle">CONCEPTION (DESCENDANTE)</text>
+                    <text x="475" y="24" font-family="Poppins, sans-serif" font-size="13.5" font-weight="800" fill="#22c55e" text-anchor="middle">VALIDATION (ASCENDANTE)</text>
 
-                    <!-- Niveau 1 : Besoins <-> Recette UAT -->
-                    <rect x="25" y="42" width="210" height="40" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="130" y="66" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">1. Expression des Besoins</text>
+                    <rect x="14" y="42" width="196" height="44" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="112" y="69" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">1. Expression des Besoins</text>
 
-                    <line x1="238" y1="62" x2="522" y2="62" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow-v)"/>
-                    <text x="380" y="55" font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">Valide le besoin métier</text>
+                    <line x1="214" y1="64" x2="386" y2="64" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-v)"/>
+                    <text x="300" y="56" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle">Valide le besoin</text>
 
-                    <rect x="525" y="42" width="210" height="40" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="630" y="66" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Recette Utilisateur (UAT)</text>
+                    <rect x="390" y="42" width="196" height="44" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="488" y="69" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">Recette Utilisateur (UAT)</text>
 
-                    <!-- Niveau 2 : Spécifications <-> Tests Système -->
-                    <rect x="75" y="102" width="210" height="40" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="180" y="126" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">2. Spécifications Fonctionnelles</text>
+                    <rect x="44" y="102" width="196" height="44" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="142" y="129" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">2. Spécifications Fonct.</text>
 
-                    <line x1="288" y1="122" x2="472" y2="122" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow-v)"/>
-                    <text x="380" y="115" font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">Vérifie les exigences</text>
+                    <line x1="244" y1="124" x2="356" y2="124" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-v)"/>
+                    <text x="300" y="116" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="middle">Vérifie</text>
 
-                    <rect x="475" y="102" width="210" height="40" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="580" y="126" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Tests de Validation (VABF)</text>
+                    <rect x="360" y="102" width="196" height="44" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="458" y="129" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">Tests Validation (VABF)</text>
 
-                    <!-- Niveau 3 : Architecture <-> Tests d'Intégration -->
-                    <rect x="125" y="162" width="210" height="40" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="230" y="186" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">3. Conception Architecturale</text>
+                    <rect x="74" y="162" width="196" height="44" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="172" y="189" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">3. Conception Archi.</text>
 
-                    <line x1="338" y1="182" x2="422" y2="182" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow-v)"/>
+                    <line x1="274" y1="184" x2="326" y2="184" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow-v)"/>
 
-                    <rect x="425" y="162" width="210" height="40" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="530" y="186" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Tests d'Intégration</text>
+                    <rect x="330" y="162" width="196" height="44" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="428" y="189" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">Tests d'Intégration</text>
 
-                    <!-- Niveau 4 : Conception Détaillée <-> Tests Unitaires -->
-                    <rect x="175" y="222" width="185" height="38" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="267" y="245" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">4. Conception Détaillée</text>
+                    <rect x="104" y="222" width="182" height="42" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="195" y="248" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">4. Conception Détaillée</text>
 
-                    <rect x="400" y="222" width="185" height="38" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="492" y="245" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Tests Unitaires</text>
+                    <rect x="314" y="222" width="182" height="42" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="405" y="248" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">Tests Unitaires</text>
 
-                    <!-- Pointe du V : Réalisation / Implémentation -->
-                    <rect x="285" y="272" width="190" height="32" rx="16" fill="#0ea5e9"/>
-                    <text x="380" y="292" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">5. Réalisation / Build</text>
+                    <rect x="195" y="278" width="210" height="36" rx="18" fill="#0ea5e9"/>
+                    <text x="300" y="301" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">5. Réalisation / Build</text>
                 </svg>
                 <div class="schema-caption">Schéma : Symétrie du Cycle en V — chaque niveau de conception prépare sa phase de test dédiée</div>
             </div>
@@ -1202,42 +1748,39 @@
             <h4>Cours Détaillé : Méthodologie PMI (PMBOK)</h4>
 
             <div class="schema-box">
-                <svg viewBox="0 0 760 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du Triangle de Fer PMI et des 5 groupes de processus">
+                <svg viewBox="0 0 600 325" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du Triangle de Fer PMI et des 5 groupes de processus">
                     <defs>
                         <marker id="arrow-pmp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                             <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
                         </marker>
                     </defs>
-                    <!-- Bandeau haut : Les 5 groupes de processus PMI -->
-                    <text x="380" y="22" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">LES 5 GROUPES DE PROCESSUS PMBOK</text>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#0ea5e9" text-anchor="middle">LES 5 GROUPES DE PROCESSUS PMBOK</text>
                     
-                    <rect x="20" y="35" width="122" height="42" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="81" y="60" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">1. Démarrage</text>
-                    <line x1="144" y1="56" x2="166" y2="56" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-pmp)"/>
+                    <rect x="20" y="35" width="160" height="42" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="100" y="61" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">1. Démarrage</text>
+                    <line x1="184" y1="56" x2="214" y2="56" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-pmp)"/>
 
-                    <rect x="170" y="35" width="128" height="42" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="234" y="60" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">2. Planification</text>
-                    <line x1="300" y1="56" x2="322" y2="56" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-pmp)"/>
+                    <rect x="220" y="35" width="160" height="42" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="300" y="61" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">2. Planification</text>
+                    <line x1="384" y1="56" x2="414" y2="56" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-pmp)"/>
 
-                    <rect x="326" y="35" width="122" height="42" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="387" y="60" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">3. Exécution</text>
-                    <line x1="450" y1="56" x2="472" y2="56" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-pmp)"/>
+                    <rect x="420" y="35" width="160" height="42" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="500" y="61" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">3. Exécution</text>
 
-                    <rect x="476" y="35" width="142" height="42" rx="8" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2"/>
-                    <text x="547" y="60" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">4. Maîtrise &amp; Suivi</text>
-                    <line x1="620" y1="56" x2="642" y2="56" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-pmp)"/>
+                    <rect x="105" y="90" width="180" height="42" rx="8" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="195" y="116" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">4. Maîtrise &amp; Suivi</text>
+                    <line x1="289" y1="111" x2="324" y2="111" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-pmp)"/>
 
-                    <rect x="646" y="35" width="96" height="42" rx="8" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="694" y="60" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">5. Clôture</text>
+                    <rect x="330" y="90" width="165" height="42" rx="8" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="412" y="116" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">5. Clôture</text>
 
-                    <!-- Bas : Triangle de Fer (Triple Contrainte) -->
-                    <polygon points="380,108 265,242 495,242" fill="rgba(14,165,233,0.10)" stroke="#0ea5e9" stroke-width="3"/>
-                    <circle cx="380" cy="195" r="34" fill="#0ea5e9"/>
-                    <text x="380" y="199" font-family="Poppins, sans-serif" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">QUALITÉ</text>
+                    <polygon points="300,174 185,305 415,305" fill="rgba(14,165,233,0.10)" stroke="#0ea5e9" stroke-width="3"/>
+                    <circle cx="300" cy="258" r="36" fill="#0ea5e9"/>
+                    <text x="300" y="263" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">QUALITÉ</text>
 
-                    <text x="380" y="100" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">PÉRIMÈTRE (Scope)</text>
-                    <text x="200" y="246" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">COÛT (Budget)</text>
-                    <text x="560" y="246" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">DÉLAI (Temps)</text>
+                    <text x="300" y="164" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#0ea5e9" text-anchor="middle">PÉRIMÈTRE (Scope)</text>
+                    <text x="108" y="308" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#f59e0b" text-anchor="middle">COÛT (Budget)</text>
+                    <text x="492" y="308" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#22c55e" text-anchor="middle">DÉLAI (Temps)</text>
                 </svg>
                 <div class="schema-caption">Schéma : Les 5 groupes de processus PMBOK et l'équilibre du Triangle de Fer (Triple Contrainte)</div>
             </div>
@@ -1252,7 +1795,7 @@
                 <h5>Chapitre 2 : La Matrice Processus / Connaissances (Approche v6)</h5>
                 <p>Historiquement, le chef de projet (le PMP) navigue dans une matrice complexe comprenant <strong>49 processus</strong> répartis entre :</p>
                 <ul>
-                    <li><strong>5 Groupes de Processus :</strong> Démarrage (Initiating), Planification (Planning), Exécution (Executing), Contrôle & Maîtrise (Monitoring & Controlling), Clôture (Closing).</li>
+                    <li><strong>5 Groupes de Processus :</strong> Démarrage (Initiating), Planification (Planning), Exécution (Executing), Contrôle &amp; Maîtrise (Monitoring &amp; Controlling), Clôture (Closing).</li>
                     <li><strong>10 Domaines de Connaissances :</strong> Intégration, Périmètre (Scope), Échéancier (Schedule), Coûts, Qualité, Ressources, Communications, Risques, Approvisionnements (Procurement), Parties Prenantes (Stakeholders).</li>
                 </ul>
                 <p>Par exemple, le processus "Estimer les coûts" fait partie du groupe <em>Planification</em> et du domaine <em>Coûts</em>.</p>
@@ -1273,57 +1816,127 @@
                 <h5>Notions Transverses : Matrice RACI &amp; Maîtrise des Risques</h5>
                 <p>En complément des référentiels complets, deux repères transverses structurent au quotidien le pilotage d'infrastructures IT : la clarté des responsabilités (<strong>RACI</strong>) et l'anticipation des aléas (<strong>Probabilité × Impact</strong>).</p>
                 <div class="schema-box">
-                    <svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma de synthèse de la matrice RACI et de la maîtrise des risques">
+                    <svg viewBox="0 0 600 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma de synthèse de la matrice RACI et de la maîtrise des risques">
                         <defs>
                             <marker id="arrow-raci" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                                 <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
                             </marker>
                         </defs>
-                        <!-- Gauche : RACI -->
-                        <rect x="20" y="16" width="345" height="218" rx="14" fill="rgba(14,165,233,0.06)" stroke="#0ea5e9" stroke-width="2"/>
-                        <text x="192" y="42" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#0ea5e9" text-anchor="middle">MATRICE RACI (GOUVERNANCE)</text>
+                        <rect x="16" y="12" width="568" height="216" rx="14" fill="rgba(14,165,233,0.06)" stroke="#0ea5e9" stroke-width="2"/>
+                        <text x="300" y="38" font-family="Poppins, sans-serif" font-size="14.5" font-weight="800" fill="#0ea5e9" text-anchor="middle">1. MATRICE RACI (GOUVERNANCE)</text>
 
-                        <rect x="38" y="56" width="148" height="72" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="1.5"/>
-                        <text x="112" y="79" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#0ea5e9" text-anchor="middle">R — Responsible</text>
-                        <text x="112" y="100" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Exécute la tâche</text>
-                        <text x="112" y="116" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b" text-anchor="middle">(1 ou plusieurs)</text>
+                        <rect x="34" y="52" width="256" height="74" rx="10" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="1.5"/>
+                        <text x="162" y="76" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#0ea5e9" text-anchor="middle">R — Responsible</text>
+                        <text x="162" y="97" font-family="Inter, sans-serif" font-size="12.5" fill="currentColor" text-anchor="middle">Exécute la tâche (1 ou plusieurs)</text>
+                        <text x="162" y="115" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Réalisation opérationnelle</text>
 
-                        <rect x="198" y="56" width="148" height="72" rx="8" fill="rgba(239,68,68,0.14)" stroke="#ef4444" stroke-width="1.5"/>
-                        <text x="272" y="79" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#ef4444" text-anchor="middle">A — Accountable</text>
-                        <text x="272" y="100" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Décide &amp; valide</text>
-                        <text x="272" y="116" font-family="Inter, sans-serif" font-size="10.5" fill="#ef4444" font-weight="600" text-anchor="middle">(1 seul par activité !)</text>
+                        <rect x="310" y="52" width="256" height="74" rx="10" fill="rgba(239,68,68,0.14)" stroke="#ef4444" stroke-width="1.5"/>
+                        <text x="438" y="76" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#ef4444" text-anchor="middle">A — Accountable</text>
+                        <text x="438" y="97" font-family="Inter, sans-serif" font-size="12.5" fill="currentColor" text-anchor="middle">Décide, valide &amp; rend compte</text>
+                        <text x="438" y="115" font-family="Inter, sans-serif" font-size="11.5" fill="#ef4444" font-weight="700" text-anchor="middle">Règle d'or : 1 seul A par activité</text>
 
-                        <rect x="38" y="142" width="148" height="72" rx="8" fill="rgba(245,158,11,0.14)" stroke="#f59e0b" stroke-width="1.5"/>
-                        <text x="112" y="165" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#f59e0b" text-anchor="middle">C — Consulted</text>
-                        <text x="112" y="186" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Apporte son avis</text>
-                        <text x="112" y="202" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b" text-anchor="middle">(Échange bidirectionnel)</text>
+                        <rect x="34" y="138" width="256" height="74" rx="10" fill="rgba(245,158,11,0.14)" stroke="#f59e0b" stroke-width="1.5"/>
+                        <text x="162" y="162" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#f59e0b" text-anchor="middle">C — Consulted</text>
+                        <text x="162" y="183" font-family="Inter, sans-serif" font-size="12.5" fill="currentColor" text-anchor="middle">Apporte son expertise avant action</text>
+                        <text x="162" y="201" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Échange bidirectionnel</text>
 
-                        <rect x="198" y="142" width="148" height="72" rx="8" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="1.5"/>
-                        <text x="272" y="165" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#22c55e" text-anchor="middle">I — Informed</text>
-                        <text x="272" y="186" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Est tenu informé</text>
-                        <text x="272" y="202" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b" text-anchor="middle">(Communication descendante)</text>
+                        <rect x="310" y="138" width="256" height="74" rx="10" fill="rgba(34,197,94,0.14)" stroke="#22c55e" stroke-width="1.5"/>
+                        <text x="438" y="162" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#22c55e" text-anchor="middle">I — Informed</text>
+                        <text x="438" y="183" font-family="Inter, sans-serif" font-size="12.5" fill="currentColor" text-anchor="middle">Est tenu informé de l'avancement</text>
+                        <text x="438" y="201" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Communication descendante</text>
 
-                        <!-- Droite : Gestion des Risques -->
-                        <rect x="395" y="16" width="345" height="218" rx="14" fill="rgba(245,158,11,0.06)" stroke="#f59e0b" stroke-width="2"/>
-                        <text x="567" y="42" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#f59e0b" text-anchor="middle">PILOTAGE DES RISQUES (P × I)</text>
+                        <rect x="16" y="242" width="568" height="216" rx="14" fill="rgba(245,158,11,0.06)" stroke="#f59e0b" stroke-width="2"/>
+                        <text x="300" y="268" font-family="Poppins, sans-serif" font-size="14.5" font-weight="800" fill="#f59e0b" text-anchor="middle">2. PILOTAGE DES RISQUES (CRITICITÉ = P × I)</text>
 
-                        <rect x="415" y="58" width="305" height="44" rx="8" fill="rgba(59,130,246,0.14)" stroke="#3b82f6" stroke-width="1.5"/>
-                        <text x="567" y="77" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="currentColor" text-anchor="middle">1. Identifier &amp; Évaluer (Probabilité × Impact)</text>
-                        <text x="567" y="94" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b" text-anchor="middle">Registre des risques &amp; criticité (Chemin critique)</text>
+                        <rect x="34" y="282" width="532" height="46" rx="8" fill="rgba(59,130,246,0.14)" stroke="#3b82f6" stroke-width="1.5"/>
+                        <text x="300" y="302" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">1. Identifier &amp; Évaluer (Probabilité × Impact)</text>
+                        <text x="300" y="320" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Registre des risques &amp; surveillance du chemin critique</text>
 
-                        <line x1="567" y1="104" x2="567" y2="118" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-raci)"/>
+                        <line x1="300" y1="330" x2="300" y2="344" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-raci)"/>
 
-                        <rect x="415" y="122" width="305" height="44" rx="8" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="1.5"/>
-                        <text x="567" y="141" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="currentColor" text-anchor="middle">2. Répondre (Éviter, Réduire, Transférer, Accepter)</text>
-                        <text x="567" y="158" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b" text-anchor="middle">Plans de mitigation, Rollback &amp; réserves pour aléas</text>
+                        <rect x="34" y="348" width="532" height="46" rx="8" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="1.5"/>
+                        <text x="300" y="368" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">2. Répondre (Éviter, Réduire, Transférer, Accepter)</text>
+                        <text x="300" y="386" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Plans de mitigation, Rollback &amp; réserves pour aléas</text>
 
-                        <line x1="567" y1="168" x2="567" y2="182" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-raci)"/>
+                        <line x1="300" y1="396" x2="300" y2="410" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-raci)"/>
 
-                        <rect x="415" y="186" width="305" height="36" rx="8" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="1.5"/>
-                        <text x="567" y="209" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="#22c55e" text-anchor="middle">3. Surveiller &amp; Réévaluer à chaque jalon</text>
+                        <rect x="34" y="414" width="532" height="32" rx="8" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="1.5"/>
+                        <text x="300" y="435" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">3. Surveiller &amp; Réévaluer à chaque jalon COPIL</text>
                     </svg>
                     <div class="schema-caption">Schéma : Règles clés de gouvernance RACI et boucle de maîtrise des risques projet</div>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modale EVM & Conduite du Changement (ADKAR) -->
+    <div id="details-change-evm" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-change-evm')">&times;</span>
+            <h4>Cours Détaillé : Valeur Acquise (EVM) &amp; Conduite du Changement</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma des indicateurs EVM (SPI/CPI) et des 5 étapes ADKAR">
+                    <rect x="16" y="12" width="568" height="222" rx="14" fill="rgba(14,165,233,0.06)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="300" y="38" font-family="Poppins, sans-serif" font-size="14.5" font-weight="800" fill="#0ea5e9" text-anchor="middle">1. VALEUR ACQUISE (EVM — EARNED VALUE MANAGEMENT)</text>
+
+                    <rect x="34" y="50" width="166" height="58" rx="8" fill="rgba(59,130,246,0.14)" stroke="#3b82f6" stroke-width="1.5"/>
+                    <text x="117" y="75" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#3b82f6" text-anchor="middle">PV</text>
+                    <text x="117" y="96" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Valeur Planifiée</text>
+
+                    <rect x="217" y="50" width="166" height="58" rx="8" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="1.5"/>
+                    <text x="300" y="75" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#22c55e" text-anchor="middle">EV</text>
+                    <text x="300" y="96" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Valeur Acquise (Réalisé)</text>
+
+                    <rect x="400" y="50" width="166" height="58" rx="8" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="1.5"/>
+                    <text x="483" y="75" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#f59e0b" text-anchor="middle">AC</text>
+                    <text x="483" y="96" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Coût Réel Engagé</text>
+
+                    <rect x="34" y="120" width="532" height="50" rx="8" fill="var(--card-bg)" stroke="#0ea5e9" stroke-width="1.5"/>
+                    <text x="300" y="141" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">SPI = EV / PV (Délais)   •   CPI = EV / AC (Coûts)</text>
+                    <text x="300" y="160" font-family="Inter, sans-serif" font-size="12" fill="#ef4444" font-weight="600" text-anchor="middle">Si indice &lt; 1 : alerte retard planning ou dépassement budgétaire</text>
+
+                    <rect x="34" y="180" width="532" height="40" rx="8" fill="rgba(34,197,94,0.12)" stroke="#22c55e" stroke-width="1.5"/>
+                    <text x="300" y="205" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">EAC = BAC / CPI (Projection du Coût Final à l'Achèvement)</text>
+
+                    <rect x="16" y="248" width="568" height="210" rx="14" fill="rgba(168,85,247,0.06)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="300" y="274" font-family="Poppins, sans-serif" font-size="14.5" font-weight="800" fill="#a855f7" text-anchor="middle">2. CONDUITE DU CHANGEMENT (MODÈLE ADKAR)</text>
+
+                    <rect x="38" y="396" width="92" height="46" rx="8" fill="#0ea5e9" opacity="0.45"/>
+                    <text x="84" y="425" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="currentColor" text-anchor="middle">A</text>
+                    <text x="84" y="388" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Awareness</text>
+
+                    <rect x="146" y="370" width="92" height="72" rx="8" fill="#0ea5e9" opacity="0.65"/>
+                    <text x="192" y="412" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="currentColor" text-anchor="middle">D</text>
+                    <text x="192" y="362" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Desire</text>
+
+                    <rect x="254" y="344" width="92" height="98" rx="8" fill="#3b82f6" opacity="0.8"/>
+                    <text x="300" y="399" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">K</text>
+                    <text x="300" y="336" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Knowledge</text>
+
+                    <rect x="362" y="318" width="92" height="124" rx="8" fill="#a855f7" opacity="0.88"/>
+                    <text x="408" y="386" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">A</text>
+                    <text x="408" y="310" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Ability</text>
+
+                    <rect x="470" y="292" width="92" height="150" rx="8" fill="#22c55e"/>
+                    <text x="516" y="373" font-family="Poppins, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">R</text>
+                    <text x="516" y="284" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#22c55e" text-anchor="middle">Reinforce</text>
+                </svg>
+                <div class="schema-caption">Schéma : Pilotage objectif par la Valeur Acquise (EVM) et adoption progressive des utilisateurs (ADKAR)</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : Earned Value Management (EVM)</h5>
+                <p>Comparer uniquement les dépenses réelles au budget initial est trompeur si le projet est en retard. L'<strong>EVM</strong> croise la valeur planifiée (<strong>PV</strong>), la valeur réellement produite (<strong>EV</strong>) et le coût réel engagé (<strong>AC</strong>).</p>
+                <ul>
+                    <li><strong>SPI (Schedule Performance Index) = EV / PV :</strong> Mesure l'efficacité calendaire.</li>
+                    <li><strong>CPI (Cost Performance Index) = EV / AC :</strong> Mesure la rentabilité budgétaire.</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : Conduite du Changement (Modèle ADKAR)</h5>
+                <p>Une bascule technique réussie à 100% échoue si les utilisateurs contournent l'outil. Le modèle <strong>ADKAR</strong> (Prosci) séquentialise l'accompagnement humain : expliquer le pourquoi (<em>Awareness</em>), susciter l'adhésion (<em>Desire</em>), former (<em>Knowledge</em>), accompagner la pratique (<em>Ability</em>) et pérenniser via un réseau d'ambassadeurs et un support <em>Hypercare</em> (<em>Reinforcement</em>).</p>
             </div>
         </div>
     </div>
@@ -1335,37 +1948,34 @@
             <h4>Cours Détaillé : Waterfall (Cascade)</h4>
 
             <div class="schema-box">
-                <svg viewBox="0 0 760 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma séquentiel de la méthode Waterfall en Cascade">
+                <svg viewBox="0 0 600 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma séquentiel de la méthode Waterfall en Cascade">
                     <defs>
                         <marker id="arrow-wf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                             <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
                         </marker>
                     </defs>
-                    <!-- Escalier Cascade -->
-                    <rect x="25" y="20" width="190" height="40" rx="8" fill="rgba(14,165,233,0.16)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="120" y="44" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">1. Exigences (Requirements)</text>
-                    <path d="M 215 40 L 245 40 L 245 68" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
+                    <rect x="20" y="16" width="220" height="40" rx="8" fill="rgba(14,165,233,0.16)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="130" y="41" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">1. Exigences (Requirements)</text>
+                    <path d="M 244 36 L 274 36 L 274 64" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
 
-                    <rect x="150" y="72" width="190" height="40" rx="8" fill="rgba(59,130,246,0.16)" stroke="#3b82f6" stroke-width="2"/>
-                    <text x="245" y="96" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">2. Conception (Design)</text>
-                    <path d="M 340 92 L 370 92 L 370 120" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
+                    <rect x="95" y="68" width="220" height="40" rx="8" fill="rgba(59,130,246,0.16)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="205" y="93" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">2. Conception (Design)</text>
+                    <path d="M 319 88 L 349 88 L 349 116" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
 
-                    <rect x="275" y="124" width="190" height="40" rx="8" fill="rgba(168,85,247,0.16)" stroke="#a855f7" stroke-width="2"/>
-                    <text x="370" y="148" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">3. Réalisation (Build)</text>
-                    <path d="M 465 144 L 495 144 L 495 172" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
+                    <rect x="170" y="120" width="220" height="40" rx="8" fill="rgba(168,85,247,0.16)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="280" y="145" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">3. Réalisation (Build)</text>
+                    <path d="M 394 140 L 424 140 L 424 168" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
 
-                    <rect x="400" y="176" width="190" height="40" rx="8" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2"/>
-                    <text x="495" y="200" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">4. Vérification (Tests)</text>
-                    <path d="M 590 196 L 620 196 L 620 222" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
+                    <rect x="245" y="172" width="220" height="40" rx="8" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="355" y="197" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">4. Vérification (Tests)</text>
+                    <path d="M 469 192 L 499 192 L 499 220" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-wf)"/>
 
-                    <rect x="525" y="226" width="210" height="40" rx="8" fill="rgba(34,197,94,0.18)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="630" y="250" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">5. Déploiement &amp; Maintenance</text>
+                    <rect x="330" y="224" width="250" height="40" rx="8" fill="rgba(34,197,94,0.18)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="455" y="249" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">5. Déploiement &amp; Maintenance</text>
 
-                    <!-- Alerte Effet Tunnel -->
-                    <rect x="25" y="176" width="320" height="78" rx="10" fill="rgba(239,68,68,0.10)" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5 3"/>
-                    <text x="185" y="201" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">⚠️ Risque d'Effet Tunnel</text>
-                    <text x="185" y="222" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Jalon de validation (Sign-off) requis à chaque marche.</text>
-                    <text x="185" y="240" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Visibilité client tardive lors de la phase de tests.</text>
+                    <rect x="20" y="278" width="560" height="64" rx="10" fill="rgba(239,68,68,0.10)" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5 3"/>
+                    <text x="300" y="302" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">⚠️ Vigilance : Risque d'Effet Tunnel</text>
+                    <text x="300" y="324" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Jalon de validation (Sign-off) requis à chaque marche • Visibilité client tardive</text>
                 </svg>
                 <div class="schema-caption">Schéma : Enchaînement séquentiel en Cascade (Waterfall) avec jalons de validation</div>
             </div>
@@ -1396,6 +2006,88 @@
         </div>
     </div>
 
+    <!-- Modale Approche Hybride & PERT/CPM -->
+    <div id="details-hybrid-pert" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-hybrid-pert')">&times;</span>
+            <h4>Cours Détaillé : Approche Hybride &amp; Chemin Critique (PERT/CPM)</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du modèle hybride Water-Scrum-Fall et du réseau PERT/CPM">
+                    <defs>
+                        <marker id="arrow-hyb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
+                        </marker>
+                        <marker id="arrow-crit" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#ef4444"/>
+                        </marker>
+                    </defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#0ea5e9" text-anchor="middle">PILOTAGE HYBRIDE (WATER - SCRUM - FALL)</text>
+
+                    <rect x="16" y="36" width="166" height="74" rx="10" fill="rgba(59,130,246,0.14)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="99" y="63" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#3b82f6" text-anchor="middle">1. Cadrage (Water)</text>
+                    <text x="99" y="85" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">Business Case, COPIL</text>
+
+                    <line x1="185" y1="73" x2="206" y2="73" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-hyb)"/>
+
+                    <rect x="210" y="36" width="180" height="74" rx="10" fill="rgba(14,165,233,0.16)" stroke="#0ea5e9" stroke-width="2.5"/>
+                    <text x="300" y="63" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">2. Vagues (Agile)</text>
+                    <text x="300" y="85" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">Pilote → Ambassadeurs</text>
+
+                    <line x1="393" y1="73" x2="414" y2="73" stroke="#22c55e" stroke-width="2.5" marker-end="url(#arrow-hyb)"/>
+
+                    <rect x="418" y="36" width="166" height="74" rx="10" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="501" y="63" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">3. Bascule (Fall)</text>
+                    <text x="501" y="85" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">VSR, DEX &amp; MCO</text>
+
+                    <rect x="16" y="128" width="568" height="154" rx="12" fill="rgba(239,68,68,0.05)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="300" y="152" font-family="Poppins, sans-serif" font-size="13.5" font-weight="800" fill="#ef4444" text-anchor="middle">RÉSEAU PERT &amp; CHEMIN CRITIQUE (MARGE TOTALE = 0)</text>
+
+                    <circle cx="64" cy="212" r="24" fill="#0f172a" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="64" y="217" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Début</text>
+
+                    <line x1="90" y1="204" x2="196" y2="182" stroke="#ef4444" stroke-width="3" marker-end="url(#arrow-crit)"/>
+                    <text x="142" y="180" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Tâche A (5j)</text>
+
+                    <circle cx="224" cy="180" r="24" fill="#ef4444"/>
+                    <text x="224" y="185" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">CPM</text>
+
+                    <line x1="250" y1="180" x2="356" y2="180" stroke="#ef4444" stroke-width="3" marker-end="url(#arrow-crit)"/>
+                    <text x="303" y="170" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Tâche B (8j)</text>
+
+                    <circle cx="384" cy="180" r="24" fill="#ef4444"/>
+                    <text x="384" y="185" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">CPM</text>
+
+                    <line x1="410" y1="184" x2="508" y2="206" stroke="#ef4444" stroke-width="3" marker-end="url(#arrow-crit)"/>
+
+                    <line x1="90" y1="220" x2="274" y2="246" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrow-hyb)"/>
+                    <circle cx="303" cy="246" r="20" fill="var(--badge-bg)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="303" y="251" font-family="Inter, sans-serif" font-size="11.5" font-weight="700" fill="currentColor" text-anchor="middle">+4j</text>
+                    <line x1="325" y1="244" x2="508" y2="218" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrow-hyb)"/>
+
+                    <circle cx="536" cy="212" r="24" fill="#22c55e"/>
+                    <text x="536" y="217" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Fin</text>
+                </svg>
+                <div class="schema-caption">Schéma : Gouvernance hybride Water-Scrum-Fall et identification du chemin critique PERT/CPM</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : L'Approche Hybride en Entreprise</h5>
+                <p>Dans les grands groupes, la direction financière et les comités de pilotage exigent une visibilité budgétaire annuelle et des jalons contractuels fermes (approche prédictive), tandis que les déploiements utilisateurs gagnent à être livrés par vagues itératives (approche agile).</p>
+                <p>Le modèle <strong>Water-Scrum-Fall</strong> combine le meilleur des deux mondes : cadrage budgétaire rigoureux, réalisation par lots pilotes avec retours terrain, puis bascule encadrée vers l'exploitation (MCO).</p>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : PERT &amp; Chemin Critique (CPM)</h5>
+                <p>Le réseau <strong>PERT</strong> modélise les dépendances logiques entre tâches (Fin-Début, Début-Début, Fin-Fin). Le <strong>Chemin Critique (CPM)</strong> est la chaîne de tâches la plus longue déterminant la durée minimale du projet : sa marge totale est nulle.</p>
+                <ul>
+                    <li><strong>Fast-tracking :</strong> Exécuter en parallèle deux phases initialement séquentielles (augmente le risque de reprise).</li>
+                    <li><strong>Crashing :</strong> Allouer des ressources supplémentaires ciblées sur le chemin critique pour raccourcir sa durée.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
     <!-- Modale ITIL -->
     <div id="details-itil" class="modal">
         <div class="modal-content">
@@ -1403,55 +2095,47 @@
             <h4>Cours Détaillé : ITIL 4</h4>
 
             <div class="schema-box">
-                <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du Système de Valeur des Services ITIL 4 (SVS)">
+                <svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma du Système de Valeur des Services ITIL 4 (SVS)">
                     <defs>
                         <marker id="arrow-itil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                             <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
                         </marker>
                     </defs>
-                    <!-- Entrée : Opportunité / Demande -->
-                    <rect x="18" y="95" width="130" height="80" rx="12" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2"/>
-                    <text x="83" y="130" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#f59e0b" text-anchor="middle">Opportunité</text>
-                    <text x="83" y="150" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#f59e0b" text-anchor="middle">&amp; Demande</text>
+                    <rect x="130" y="14" width="340" height="46" rx="12" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="300" y="42" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#f59e0b" text-anchor="middle">Opportunité &amp; Demande Métier</text>
 
-                    <line x1="150" y1="135" x2="184" y2="135" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-itil)"/>
+                    <line x1="300" y1="62" x2="300" y2="86" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#arrow-itil)"/>
 
-                    <!-- Cadre SVS -->
-                    <rect x="190" y="16" width="380" height="238" rx="16" fill="rgba(14,165,233,0.06)" stroke="#0ea5e9" stroke-width="2.5"/>
-                    <text x="380" y="38" font-family="Poppins, sans-serif" font-size="12" font-weight="800" fill="#0ea5e9" text-anchor="middle">SYSTÈME DE VALEUR DES SERVICES (SVS)</text>
+                    <rect x="20" y="92" width="560" height="236" rx="16" fill="rgba(14,165,233,0.06)" stroke="#0ea5e9" stroke-width="2.5"/>
+                    <text x="300" y="118" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#0ea5e9" text-anchor="middle">SYSTÈME DE VALEUR DES SERVICES (ITIL 4 SVS)</text>
 
-                    <!-- Principes directeurs & Gouvernance -->
-                    <rect x="210" y="48" width="340" height="28" rx="6" fill="rgba(14,165,233,0.15)"/>
-                    <text x="380" y="66" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="currentColor" text-anchor="middle">7 Principes Directeurs &amp; Gouvernance</text>
+                    <rect x="40" y="130" width="520" height="32" rx="8" fill="rgba(14,165,233,0.15)"/>
+                    <text x="300" y="151" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">7 Principes Directeurs &amp; Gouvernance</text>
 
-                    <!-- Service Value Chain (Centre) -->
-                    <rect x="210" y="86" width="340" height="96" rx="10" fill="var(--card-bg)" stroke="#3b82f6" stroke-width="2"/>
-                    <text x="380" y="106" font-family="Poppins, sans-serif" font-size="11" font-weight="700" fill="#3b82f6" text-anchor="middle">SERVICE VALUE CHAIN (Chaîne de Valeur)</text>
-                    <rect x="224" y="116" width="96" height="24" rx="5" fill="rgba(59,130,246,0.15)"/>
-                    <text x="272" y="132" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="currentColor" text-anchor="middle">Planifier</text>
-                    <rect x="332" y="116" width="96" height="24" rx="5" fill="rgba(59,130,246,0.15)"/>
-                    <text x="380" y="132" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="currentColor" text-anchor="middle">Engager</text>
-                    <rect x="440" y="116" width="96" height="24" rx="5" fill="rgba(59,130,246,0.15)"/>
-                    <text x="488" y="132" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="currentColor" text-anchor="middle">Design &amp; Trans.</text>
+                    <rect x="40" y="172" width="520" height="94" rx="10" fill="var(--card-bg)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300" y="193" font-family="Poppins, sans-serif" font-size="12.5" font-weight="800" fill="#3b82f6" text-anchor="middle">SERVICE VALUE CHAIN (Chaîne de Valeur)</text>
+                    
+                    <rect x="56" y="203" width="154" height="24" rx="6" fill="rgba(59,130,246,0.15)"/>
+                    <text x="133" y="219" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Planifier</text>
+                    <rect x="223" y="203" width="154" height="24" rx="6" fill="rgba(59,130,246,0.15)"/>
+                    <text x="300" y="219" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Engager</text>
+                    <rect x="390" y="203" width="154" height="24" rx="6" fill="rgba(59,130,246,0.15)"/>
+                    <text x="467" y="219" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Design &amp; Transition</text>
 
-                    <rect x="224" y="148" width="96" height="24" rx="5" fill="rgba(59,130,246,0.15)"/>
-                    <text x="272" y="164" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="currentColor" text-anchor="middle">Obtenir/Build</text>
-                    <rect x="332" y="148" width="96" height="24" rx="5" fill="rgba(59,130,246,0.15)"/>
-                    <text x="380" y="164" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="currentColor" text-anchor="middle">Livrer &amp; Support</text>
-                    <rect x="440" y="148" width="96" height="24" rx="5" fill="rgba(59,130,246,0.15)"/>
-                    <text x="488" y="164" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="currentColor" text-anchor="middle">Améliorer</text>
+                    <rect x="56" y="233" width="154" height="24" rx="6" fill="rgba(59,130,246,0.15)"/>
+                    <text x="133" y="249" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Obtenir / Build</text>
+                    <rect x="223" y="233" width="154" height="24" rx="6" fill="rgba(59,130,246,0.15)"/>
+                    <text x="300" y="249" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Livrer &amp; Support</text>
+                    <rect x="390" y="233" width="154" height="24" rx="6" fill="rgba(59,130,246,0.15)"/>
+                    <text x="467" y="249" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="currentColor" text-anchor="middle">Améliorer</text>
 
-                    <!-- Pratiques & Amélioration Continue -->
-                    <rect x="210" y="192" width="340" height="48" rx="6" fill="rgba(14,165,233,0.15)"/>
-                    <text x="380" y="212" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="currentColor" text-anchor="middle">34 Pratiques de Gestion &amp; Amélioration Continue</text>
-                    <text x="380" y="230" font-family="Inter, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">(Équilibrées par les 4 Dimensions ITIL 4)</text>
+                    <rect x="40" y="276" width="520" height="40" rx="8" fill="rgba(14,165,233,0.15)"/>
+                    <text x="300" y="301" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">34 Pratiques de Gestion &amp; Amélioration Continue (4 Dimensions)</text>
 
-                    <line x1="572" y1="135" x2="606" y2="135" stroke="#22c55e" stroke-width="2.5" marker-end="url(#arrow-itil)"/>
+                    <line x1="300" y1="330" x2="300" y2="354" stroke="#22c55e" stroke-width="2.5" marker-end="url(#arrow-itil)"/>
 
-                    <!-- Sortie : Valeur -->
-                    <rect x="612" y="95" width="130" height="80" rx="12" fill="rgba(34,197,94,0.18)" stroke="#22c55e" stroke-width="2.5"/>
-                    <text x="677" y="132" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#22c55e" text-anchor="middle">VALEUR</text>
-                    <text x="677" y="152" font-family="Inter, sans-serif" font-size="11" fill="currentColor" text-anchor="middle">Co-créée</text>
+                    <rect x="130" y="360" width="340" height="46" rx="12" fill="rgba(34,197,94,0.18)" stroke="#22c55e" stroke-width="2.5"/>
+                    <text x="300" y="388" font-family="Poppins, sans-serif" font-size="15" font-weight="800" fill="#22c55e" text-anchor="middle">VALEUR CO-CRÉÉE</text>
                 </svg>
                 <div class="schema-caption">Schéma : Le Système de Valeur des Services (SVS) et la Chaîne de Valeur ITIL 4</div>
             </div>
@@ -1466,22 +2150,19 @@
                 <p>ITIL 4 insiste sur une approche holistique. Pour éviter de se concentrer uniquement sur les outils techniques, il faut équilibrer 4 dimensions :</p>
                 <ul>
                     <li><strong>Organisations et personnes :</strong> Culture, rôles, compétences (le facteur humain).</li>
-                    <li><strong>Informations et technologies :</strong> Les outils de gestion, les bases de données (ex: ServiceNow, Jira).</li>
+                    <li><strong>Informations et technologies :</strong> Les outils de gestion, les bases de données (ex: ServiceNow, Jira, EasyVista).</li>
                     <li><strong>Partenaires et fournisseurs :</strong> Les contrats, accords de niveau de service (SLA), outsourcing.</li>
                     <li><strong>Flux de valeur et processus :</strong> La façon dont le travail circule pour aboutir au résultat.</li>
                 </ul>
             </div>
 
             <div class="chapter">
-                <h5>Chapitre 3 : La Service Value Chain (Chaîne de valeur)</h5>
-                <p>Au cœur du Système de Valeur des Services (SVS) se trouve la Chaîne de Valeur, un modèle opératoire flexible (PIEDOD) :</p>
+                <h5>Chapitre 3 : La Service Value Chain &amp; Pratiques Opérationnelles</h5>
+                <p>Au cœur du SVS se trouve la Chaîne de Valeur (<em>Planifier, Améliorer, Engager, Concevoir &amp; Transitionner, Obtenir/Construire, Livrer &amp; Soutenir</em>), appuyée par 34 pratiques clés :</p>
                 <ul>
-                    <li><strong>Planifier (Plan) :</strong> Compréhension partagée de la vision et de la direction.</li>
-                    <li><strong>Améliorer (Improve) :</strong> Amélioration continue des produits.</li>
-                    <li><strong>Engager (Engage) :</strong> Compréhension des besoins des parties prenantes (Point de contact).</li>
-                    <li><strong>Concevoir et Transitionner (Design & Transition) :</strong> S'assurer que les services répondent aux attentes en termes de qualité, coût, délai.</li>
-                    <li><strong>Obtenir / Construire (Obtain/Build) :</strong> Acquérir des composants ou les coder.</li>
-                    <li><strong>Livrer et Soutenir (Deliver & Support) :</strong> Fournir le service et en assurer le support (ex: Helpdesk).</li>
+                    <li><strong>Gestion des Incidents :</strong> Rétablir le service normal le plus rapidement possible (y compris via un contournement).</li>
+                    <li><strong>Gestion des Problèmes :</strong> Rechercher la cause racine (RCA) des incidents récurrents et alimenter la base d'erreurs connues (KEDB).</li>
+                    <li><strong>Habilitation des Changements (Change Enablement) :</strong> Évaluer les risques et autoriser les changements (Standard pré-approuvé, Normal via CAB, Urgent via ECAB).</li>
                 </ul>
             </div>
         </div>
@@ -1494,53 +2175,46 @@
             <h4>Cours Détaillé : Méthodologie PRINCE2</h4>
 
             <div class="schema-box">
-                <svg viewBox="0 0 760 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma de la gouvernance et des séquences PRINCE2">
+                <svg viewBox="0 0 600 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma de la gouvernance et des séquences PRINCE2">
                     <defs>
                         <marker id="arrow-p2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                             <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
                         </marker>
                     </defs>
-                    <!-- Niveau Direction : Project Board -->
-                    <rect x="165" y="16" width="430" height="68" rx="12" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2.5"/>
-                    <text x="380" y="38" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#0ea5e9" text-anchor="middle">COMITÉ DE PILOTAGE (Project Board) — Diriger</text>
-                    <text x="380" y="60" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="currentColor" text-anchor="middle">Exécutif (Business)  •  Utilisateur Principal  •  Fournisseur Principal</text>
+                    <rect x="30" y="14" width="540" height="68" rx="12" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="2.5"/>
+                    <text x="300" y="38" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#0ea5e9" text-anchor="middle">COMITÉ DE PILOTAGE (Project Board) — Diriger</text>
+                    <text x="300" y="62" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="currentColor" text-anchor="middle">Exécutif (Business)  •  Utilisateur Principal  •  Fournisseur Principal</text>
 
-                    <!-- Flèches Tolérances / Exceptions -->
-                    <line x1="310" y1="84" x2="310" y2="124" stroke="#22c55e" stroke-width="2" marker-end="url(#arrow-p2)"/>
-                    <text x="220" y="108" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#22c55e" text-anchor="middle">Délégation &amp; Tolérances</text>
+                    <line x1="220" y1="82" x2="220" y2="124" stroke="#22c55e" stroke-width="2.2" marker-end="url(#arrow-p2)"/>
+                    <text x="122" y="108" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#22c55e" text-anchor="middle">Délégation &amp; Tolérances</text>
 
-                    <line x1="450" y1="124" x2="450" y2="84" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrow-p2)"/>
-                    <text x="545" y="108" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#ef4444" text-anchor="middle">Rapport d'Exception</text>
+                    <line x1="380" y1="124" x2="380" y2="82" stroke="#ef4444" stroke-width="2.2" stroke-dasharray="4 3" marker-end="url(#arrow-p2)"/>
+                    <text x="480" y="108" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Rapport d'Exception</text>
 
-                    <!-- Niveau Management : Chef de Projet -->
-                    <rect x="195" y="128" width="370" height="44" rx="10" fill="rgba(59,130,246,0.15)" stroke="#3b82f6" stroke-width="2"/>
-                    <text x="380" y="155" font-family="Poppins, sans-serif" font-size="12.5" font-weight="700" fill="currentColor" text-anchor="middle">CHEF DE PROJET — Contrôler les Séquences</text>
+                    <rect x="60" y="128" width="480" height="44" rx="10" fill="rgba(59,130,246,0.15)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300" y="155" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="currentColor" text-anchor="middle">CHEF DE PROJET — Contrôler les Séquences</text>
 
-                    <!-- Flèche vers séquences -->
-                    <line x1="380" y1="172" x2="380" y2="198" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-p2)"/>
+                    <line x1="300" y1="172" x2="300" y2="198" stroke="#0ea5e9" stroke-width="2.2" marker-end="url(#arrow-p2)"/>
 
-                    <!-- Séquences de Management (Bas) -->
-                    <rect x="25" y="202" width="155" height="58" rx="10" fill="var(--badge-bg)" stroke="#94a3b8" stroke-width="1.5"/>
-                    <text x="102" y="226" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="currentColor" text-anchor="middle">Pré-projet</text>
-                    <text x="102" y="245" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b" text-anchor="middle">Élaborer (Mandat)</text>
+                    <rect x="30" y="204" width="250" height="62" rx="10" fill="var(--badge-bg)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="155" y="229" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">1. Pré-projet</text>
+                    <text x="155" y="250" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Élaborer le projet (Mandat)</text>
 
-                    <line x1="182" y1="231" x2="206" y2="231" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-p2)"/>
+                    <line x1="284" y1="235" x2="314" y2="235" stroke="#0ea5e9" stroke-width="2.2" marker-end="url(#arrow-p2)"/>
 
-                    <rect x="210" y="202" width="160" height="58" rx="10" fill="rgba(14,165,233,0.12)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="290" y="226" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="#0ea5e9" text-anchor="middle">Séquence 1 : Init.</text>
-                    <text x="290" y="245" font-family="Inter, sans-serif" font-size="10.5" fill="currentColor" text-anchor="middle">PID &amp; Business Case</text>
+                    <rect x="320" y="204" width="250" height="62" rx="10" fill="rgba(14,165,233,0.12)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="445" y="229" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">2. Séquence d'Initialisation</text>
+                    <text x="445" y="250" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">PID &amp; Business Case détaillé</text>
 
-                    <line x1="372" y1="231" x2="396" y2="231" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-p2)"/>
+                    <rect x="30" y="280" width="250" height="62" rx="10" fill="rgba(14,165,233,0.12)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="155" y="305" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">3. Séquences de Livraison</text>
+                    <text x="155" y="326" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Produits &amp; Limites de séquence</text>
 
-                    <rect x="400" y="202" width="175" height="58" rx="10" fill="rgba(14,165,233,0.12)" stroke="#0ea5e9" stroke-width="2"/>
-                    <text x="487" y="226" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="#0ea5e9" text-anchor="middle">Séquences de Livraison</text>
-                    <text x="487" y="245" font-family="Inter, sans-serif" font-size="10.5" fill="currentColor" text-anchor="middle">Produits &amp; Limites</text>
+                    <line x1="284" y1="311" x2="314" y2="311" stroke="#22c55e" stroke-width="2.2" marker-end="url(#arrow-p2)"/>
 
-                    <line x1="577" y1="231" x2="601" y2="231" stroke="#22c55e" stroke-width="2" marker-end="url(#arrow-p2)"/>
-
-                    <rect x="605" y="202" width="135" height="58" rx="10" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="2"/>
-                    <text x="672" y="226" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="#22c55e" text-anchor="middle">Clôture</text>
-                    <text x="672" y="245" font-family="Inter, sans-serif" font-size="10.5" fill="currentColor" text-anchor="middle">Bilan &amp; Bénéfices</text>
+                    <rect x="320" y="280" width="250" height="62" rx="10" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="445" y="305" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">4. Clôture du Projet</text>
+                    <text x="445" y="326" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Bilan, Transfert &amp; Bénéfices</text>
                 </svg>
                 <div class="schema-caption">Schéma : Gouvernance PRINCE2 — Management par exception, tolérances et séquences de livraison</div>
             </div>
@@ -1563,12 +2237,93 @@
                 <ul>
                     <li>1. Élaborer le projet (S'assurer que l'idée de base a du sens).</li>
                     <li>2. Diriger le projet (Rôle exclusif du Comité de Pilotage).</li>
-                    <li>3. Initialiser le projet (Planification détaillée).</li>
+                    <li>3. Initialiser le projet (Planification détaillée et rédaction du PID).</li>
                     <li>4. Contrôler une séquence (Travail quotidien du chef de projet).</li>
                     <li>5. Gérer la livraison des produits (Travail des équipes de réalisation).</li>
                     <li>6. Gérer une limite de séquence (Faire le bilan et demander l'autorisation de continuer).</li>
                     <li>7. Clore le projet (Démobilisation et évaluation finale).</li>
                 </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modale Cloud, DevOps & Cybersécurité -->
+    <div id="details-cloud-cyber" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-cloud-cyber')">&times;</span>
+            <h4>Cours Détaillé : Cloud Hybride, DevOps &amp; Cybersécurité</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma de l'architecture Cloud Hybride, DevSecOps et Résilience">
+                    <defs>
+                        <marker id="arrow-cloud" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/>
+                        </marker>
+                    </defs>
+                    <rect x="16" y="12" width="568" height="134" rx="14" fill="rgba(14,165,233,0.06)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="300" y="36" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#0ea5e9" text-anchor="middle">1. DEVSECOPS, IaC &amp; OBSERVABILITÉ</text>
+
+                    <rect x="32" y="50" width="164" height="80" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="1.5"/>
+                    <text x="114" y="76" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">IaC (Terraform)</text>
+                    <text x="114" y="98" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Zéro dérive config.</text>
+
+                    <line x1="199" y1="90" x2="215" y2="90" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow-cloud)"/>
+
+                    <rect x="218" y="50" width="164" height="80" rx="8" fill="rgba(59,130,246,0.14)" stroke="#3b82f6" stroke-width="1.5"/>
+                    <text x="300" y="76" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="currentColor" text-anchor="middle">Pipeline CI/CD</text>
+                    <text x="300" y="98" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Tests &amp; Scans sécu</text>
+
+                    <line x1="385" y1="90" x2="401" y2="90" stroke="#22c55e" stroke-width="2" marker-end="url(#arrow-cloud)"/>
+
+                    <rect x="404" y="50" width="164" height="80" rx="8" fill="rgba(34,197,94,0.15)" stroke="#22c55e" stroke-width="1.5"/>
+                    <text x="486" y="76" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">Métriques DORA</text>
+                    <text x="486" y="98" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">Logs &amp; MTTR</text>
+
+                    <rect x="16" y="160" width="568" height="134" rx="14" fill="rgba(245,158,11,0.06)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="300" y="184" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#f59e0b" text-anchor="middle">2. SÉCURITÉ ZERO TRUST &amp; GOUVERNANCE FINOPS</text>
+
+                    <rect x="32" y="198" width="258" height="80" rx="8" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="1.5"/>
+                    <text x="161" y="222" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#ef4444" text-anchor="middle">Architecture Zero Trust</text>
+                    <text x="161" y="243" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Identité (MFA/SSO) + État Poste</text>
+                    <text x="161" y="262" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Moindre privilège &amp; Micro-seg.</text>
+
+                    <rect x="310" y="198" width="258" height="80" rx="8" fill="rgba(245,158,11,0.14)" stroke="#f59e0b" stroke-width="1.5"/>
+                    <text x="439" y="222" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">Boucle FinOps Cloud</text>
+                    <text x="439" y="243" font-family="Inter, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">Informer → Optimiser → Opérer</text>
+                    <text x="439" y="262" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b" text-anchor="middle">Tagging, Rightsizing &amp; Hybride</text>
+
+                    <rect x="16" y="308" width="568" height="130" rx="14" fill="rgba(34,197,94,0.06)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="300" y="332" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#22c55e" text-anchor="middle">3. RÉSILIENCE, SAUVEGARDE &amp; MCO</text>
+
+                    <rect x="32" y="346" width="170" height="76" rx="8" fill="rgba(14,165,233,0.14)" stroke="#0ea5e9" stroke-width="1.5"/>
+                    <text x="117" y="372" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">RPO vs RTO</text>
+                    <text x="117" y="394" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">Perte vs Coupure max</text>
+
+                    <rect x="215" y="346" width="170" height="76" rx="8" fill="rgba(168,85,247,0.14)" stroke="#a855f7" stroke-width="1.5"/>
+                    <text x="300" y="372" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#a855f7" text-anchor="middle">Règle 3-2-1-1-0</text>
+                    <text x="300" y="394" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">Hors site &amp; immuable</text>
+
+                    <rect x="398" y="346" width="170" height="76" rx="8" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="1.5"/>
+                    <text x="483" y="372" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="middle">Tests PRA &amp; DEX</text>
+                    <text x="483" y="394" font-family="Inter, sans-serif" font-size="11.5" fill="currentColor" text-anchor="middle">Bascule &amp; Runbooks</text>
+                </svg>
+                <div class="schema-caption">Schéma : Piliers modernes des infrastructures IT — DevSecOps, Zero Trust, FinOps et Résilience PRA/PCA</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : DevOps, CI/CD &amp; Infrastructure as Code</h5>
+                <p>Le mouvement <strong>DevOps</strong> (culture <em>CALMS</em>) brise le cloisonnement entre études et production en automatisant le cycle de vie applicatif et infrastructure. Grâce à l'<strong>Infrastructure as Code (IaC)</strong> (Terraform, Ansible, Bicep), les serveurs, réseaux et politiques de sécurité sont versionnés et déployés de manière reproductible, éliminant les dérives manuelles.</p>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : Cloud Hybride &amp; Gouvernance FinOps</h5>
+                <p>L'hybridation (DataCenter On-Premise interconnecté avec Azure/AWS/M365) nécessite une stratégie de migration adaptée (<strong>6R</strong> : <em>Rehost, Replatform, Refactor, Repurchase, Retire, Retain</em>) et un pilotage <strong>FinOps</strong> continu (<em>Informer, Optimiser, Opérer</em>) pour maîtriser les coûts opérationnels (OPEX).</p>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : Architecture Zero Trust &amp; Résilience (PRA/PCA)</h5>
+                <p>Le modèle <strong>Zero Trust</strong> impose une vérification explicite de chaque identité (MFA, SSO, Conditional Access) et de la conformité du terminal (Intune/MDM) selon le principe du moindre privilège.</p>
+                <p>Côté exploitation (<strong>MCO/MCS</strong>), la résilience repose sur le calibrage du <strong>RPO</strong> et du <strong>RTO</strong>, l'application de la règle de sauvegarde <strong>3-2-1-1-0</strong> (incluant une copie immuable contre les ransomwares) et la réalisation régulière d'exercices de bascule PRA.</p>
             </div>
         </div>
     </div>
@@ -1604,12 +2359,16 @@
 
         // --- GESTION DES MODALES CHAPITRES ---
         function openModal(modalId) {
-            document.getElementById(modalId).classList.add('show');
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            modal.classList.add('show');
             document.body.style.overflow = 'hidden'; 
         }
 
         function closeModal(modalId) {
-            document.getElementById(modalId).classList.remove('show');
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            modal.classList.remove('show');
             document.body.style.overflow = 'auto'; 
         }
 
@@ -1619,6 +2378,13 @@
                 document.body.style.overflow = 'auto';
             }
         };
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                document.querySelectorAll('.modal.show').forEach(m => m.classList.remove('show'));
+                document.body.style.overflow = 'auto';
+            }
+        });
 
         // --- GESTION DU MODE QUIZ (GAMIFICATION DES CARTES) ---
         function updateQuizCounters() {
