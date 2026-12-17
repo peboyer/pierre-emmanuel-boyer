@@ -15,7 +15,7 @@
     <script defer data-domain="pierre-emmanuel-boyer.fr" src="https://plausible.io/js/script.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
     
     <style>
         :root {
@@ -38,7 +38,7 @@
 
         body.dark-mode {
             --primary-color: #38bdf8;
-            --secondary-color: #7dd3fc;
+            --secondary-color: #94a3b8;
             --accent-color: #0ea5e9;
             --bg-color: #0f172a;
             --text-color: #cbd5e1;
@@ -63,7 +63,7 @@
 
         /* Navigation */
         nav { position: sticky; top: 0; z-index: 1000; background-color: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); }
-        .nav-logo { font-weight: 700; color: white; font-family: 'Poppins', sans-serif; letter-spacing: 1px; text-decoration: none; display: inline-flex; align-items: center; }
+        .nav-logo { font-weight: 700; color: white; font-family: 'Poppins', sans-serif; letter-spacing: 1px; text-decoration: none; display: inline-flex; align-items: center; padding: 0.4rem; }
         .nav-actions { display: flex; gap: 0.75rem; align-items: center; }
         .header-btn { background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); color: white; padding: 0.5rem 1rem; border-radius: 20px; cursor: pointer; font-size: 0.85rem; font-family: 'Inter', sans-serif; font-weight: 500; transition: all 0.3s ease; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
         .header-btn:hover { background: rgba(255, 255, 255, 0.2); transform: scale(1.05); }
@@ -373,6 +373,27 @@
         .footer-map-link:hover, .footer-map-link:focus-visible {
             color: #ffffff; border-bottom-color: #ffffff;
         }
+    
+        /* Corrections mode sombre matrice des risques */
+        body.dark-mode .matrix-cell { color: #f8fafc; }
+        body.dark-mode .cell-low { background-color: rgba(34, 197, 94, 0.32); }
+        body.dark-mode .cell-med { background-color: rgba(245, 158, 11, 0.34); }
+        body.dark-mode .cell-high { background-color: rgba(239, 68, 68, 0.34); }
+
+        /* Égalisation des colonnes du Gantt */
+        .gantt-table { table-layout: fixed; }
+
+        /* Repère mobile de défilement horizontal */
+        .gantt-scroll-hint { display: none; font-size: 0.78rem; color: var(--secondary-color); margin-bottom: 0.5rem; text-align: right; }
+        @media (max-width: 768px) {
+            .gantt-scroll-hint { display: block; }
+        }
+
+        /* Matrice 3x3 plus lisible sur petit écran */
+        @media (max-width: 480px) {
+            .matrix-cell { aspect-ratio: auto; min-height: 78px; }
+            .cell-label { font-size: 0.65rem; }
+        }
     </style>
 </head>
 <body>
@@ -561,7 +582,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr class="gantt-row" onclick="selectMilestone('m-build')">
+                        <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-build')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();selectMilestone('m-build')}">
                             <td class="gantt-task-cell">
                                 <span class="gantt-task-name">1. Cadrage, Architecture &amp; Matrices de Flux</span>
                                 <span class="gantt-task-owner">CP Infra + Architectes • Terminé</span>
@@ -572,7 +593,7 @@
                                 </div>
                             </td>
                         </tr>
-                        <tr class="gantt-row" onclick="selectMilestone('m-vabf')">
+                        <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-vabf')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();selectMilestone('m-vabf')}">
                             <td class="gantt-task-cell">
                                 <span class="gantt-task-name">2. Provisioning Serveurs, BDD &amp; Réseaux</span>
                                 <span class="gantt-task-owner">Équipe Production IT • Jalon VABF</span>
@@ -583,7 +604,7 @@
                                 </div>
                             </td>
                         </tr>
-                        <tr class="gantt-row" onclick="selectMilestone('m-secu')">
+                        <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-secu')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();selectMilestone('m-secu')}">
                             <td class="gantt-task-cell">
                                 <span class="gantt-task-name">3. Durcissement, PKI, PAM &amp; Micro-segmentation</span>
                                 <span class="gantt-task-owner">Cybersécurité &amp; NetBox • En cours</span>
@@ -594,7 +615,7 @@
                                 </div>
                             </td>
                         </tr>
-                        <tr class="gantt-row" onclick="selectMilestone('m-uat')">
+                        <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-uat')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();selectMilestone('m-uat')}">
                             <td class="gantt-task-cell">
                                 <span class="gantt-task-name">4. Recette Métier (UAT) &amp; Tests de Charge</span>
                                 <span class="gantt-task-owner">Métiers &amp; QA • Jalon UAT</span>
@@ -605,7 +626,7 @@
                                 </div>
                             </td>
                         </tr>
-                        <tr class="gantt-row" onclick="selectMilestone('m-vsr')">
+                        <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-vsr')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();selectMilestone('m-vsr')}">
                             <td class="gantt-task-cell">
                                 <span class="gantt-task-name">5. Bascule Production &amp; Observation VSR</span>
                                 <span class="gantt-task-owner">COPIL / Run • Jalons Go/No-Go &amp; VSR</span>
@@ -618,14 +639,6 @@
                         </tr>
                     </tbody>
                 </table>
-            </div>
-
-            <div class="milestone-chips" id="milestoneChips">
-                <button type="button" class="milestone-chip active" data-ms="m-build" onclick="selectMilestone('m-build')">🏁 J1 : Build &amp; Architecture</button>
-                <button type="button" class="milestone-chip" data-ms="m-vabf" onclick="selectMilestone('m-vabf')">🛠️ J2 : Recette Technique (VABF)</button>
-                <button type="button" class="milestone-chip" data-ms="m-secu" onclick="selectMilestone('m-secu')">🛡️ J3 : Homologation Sécurité</button>
-                <button type="button" class="milestone-chip" data-ms="m-uat" onclick="selectMilestone('m-uat')">✅ J4 : Recette Utilisateur (UAT)</button>
-                <button type="button" class="milestone-chip" data-ms="m-vsr" onclick="selectMilestone('m-vsr')">🚀 J5 : Go / No-Go &amp; VSR</button>
             </div>
 
             <div class="milestone-detail-box" id="milestoneDetailBox">
@@ -780,7 +793,7 @@
             btn.innerHTML = isDark ? '☀️ Clair' : '🌙 Sombre';
         }
 
-        if (localStorage.getItem('lang') === 'en') { document.documentElement.setAttribute('lang', 'en'); }
+        // Page maintenue 100 % en français pour éviter un pied de page bilingue isolé
         if (localStorage.getItem('theme') === 'dark') {
             document.body.classList.add('dark-mode');
             const darkBtn = document.getElementById('darkModeToggle');

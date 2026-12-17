@@ -15,7 +15,7 @@
     <script defer data-domain="pierre-emmanuel-boyer.fr" src="https://plausible.io/js/script.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
     
     <style>
         :root {
@@ -49,7 +49,6 @@
             scroll-behavior: smooth;
             width: 100%;
             max-width: 100%;
-            overflow-x: hidden;
             overflow-x: clip;
         }
         html[lang="fr"] .en { display: none !important; }
@@ -65,7 +64,6 @@
             min-height: 100vh;
             width: 100%;
             max-width: 100%;
-            overflow-x: hidden;
             overflow-x: clip;
             display: flex;
             flex-direction: column;
@@ -471,8 +469,8 @@
             position: fixed;
             bottom: 1.75rem;
             left: 1.75rem;
-            width: 56px;
-            height: 56px;
+            width: 65px;
+            height: 65px;
             background-color: var(--secondary-color);
             color: white;
             border-radius: 50%;
@@ -594,8 +592,8 @@
             .back-to-top {
                 bottom: 1rem;
                 left: 1rem;
-                width: 46px;
-                height: 46px;
+                width: 52px;
+                height: 52px;
                 font-size: 1.2rem;
             }
             footer { padding: 2rem 1rem 4.25rem; }
@@ -646,6 +644,14 @@
         .footer-map-link:hover, .footer-map-link:focus-visible {
             color: #ffffff;
             border-bottom-color: #ffffff;
+        }
+    
+        @media (max-width: 768px) {
+            .filter-bar {
+                -webkit-mask-image: linear-gradient(to right, black 90%, transparent 100%);
+                mask-image: linear-gradient(to right, black 90%, transparent 100%);
+                padding-right: 1.5rem;
+            }
         }
     </style>
 </head>
@@ -753,7 +759,7 @@
             btn.innerHTML = isDark ? '☀️ Clair' : '🌙 Sombre';
         }
 
-        if (localStorage.getItem('lang') === 'en') { document.documentElement.setAttribute('lang', 'en'); }
+        // Page maintenue 100 % en français pour éviter un pied de page bilingue isolé
         if (localStorage.getItem('theme') === 'dark') {
             document.body.classList.add('dark-mode');
             const darkBtn = document.getElementById('darkModeToggle');
@@ -1476,7 +1482,7 @@
             {
                 cat: "IA & AIOps",
                 q: "Quelle architecture permet de connecter un LLM aux bases documentaires internes d'une DSI (SharePoint, wikis) sans réentraîner le modèle ?",
-                opts: { A: "Le RAG (Retrieval-Augmented Generation)", B: "Le Overclocking GPU", C: "La virtualisation VDI" },
+                opts: { A: "Le RAG (Retrieval-Augmented Generation)", B: "L'overclocking GPU", C: "La virtualisation VDI" },
                 ans: "A",
                 exp: "Le RAG injecte des extraits pertinents issus d'une base documentaire interne dans le contexte du prompt afin d'ancrer les réponses et citer les sources."
             },
@@ -1734,8 +1740,13 @@
 
             const lastUsed = lastQuizIndicesByCat[currentQuizCategory] || [];
             let availableIndices = matchingIndices.filter(idx => !lastUsed.includes(idx));
-            if (availableIndices.length < 10) {
-                availableIndices = [...matchingIndices];
+            let selectedIndices = [];
+            if (availableIndices.length < 10 && matchingIndices.length >= 10) {
+                selectedIndices = shuffleArray([...availableIndices]);
+                const already = new Set(selectedIndices);
+                const refill = shuffleArray(matchingIndices.filter(idx => !already.has(idx)));
+                selectedIndices = [...selectedIndices, ...refill.slice(0, 10 - selectedIndices.length)];
+                availableIndices = selectedIndices;
             }
 
             const shuffledIndices = shuffleArray(availableIndices).slice(0, 10);

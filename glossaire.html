@@ -48,7 +48,7 @@
 
         body.dark-mode {
             --primary-color: #38bdf8;
-            --secondary-color: #7dd3fc;
+            --secondary-color: #94a3b8;
             --accent-color: #0ea5e9;
             --bg-color: #0f172a;
             --text-color: #cbd5e1;
@@ -667,6 +667,21 @@
             .term-card { padding: 1.2rem; }
             .term-title { font-size: 1.08rem; }
         }
+    
+        @media (max-width: 768px) {
+            .alpha-bar {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                padding-bottom: 4px;
+                -webkit-mask-image: linear-gradient(to right, black 90%, transparent 100%);
+                mask-image: linear-gradient(to right, black 90%, transparent 100%);
+                padding-right: 1.25rem;
+            }
+            .alpha-bar::-webkit-scrollbar { display: none; }
+            .alpha-btn { flex-shrink: 0; }
+        }
     </style>
 </head>
 <body>
@@ -845,11 +860,21 @@
         }
 
         function highlightText(text, query) {
-            const safe = escapeHtml(text);
-            if (!query.trim()) return safe;
-            const escapedQuery = query.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-            const regex = new RegExp(`(${escapedQuery})`, 'gi');
-            return safe.replace(regex, '<mark>$1</mark>');
+            if (!query || !query.trim()) return escapeHtml(text);
+            const normText = text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+            const normQuery = query.trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+            if (!normQuery) return escapeHtml(text);
+            let result = '';
+            let lastIdx = 0;
+            let idx = normText.indexOf(normQuery, lastIdx);
+            while (idx !== -1) {
+                result += escapeHtml(text.slice(lastIdx, idx));
+                result += `<mark>${escapeHtml(text.slice(idx, idx + normQuery.length))}</mark>`;
+                lastIdx = idx + normQuery.length;
+                idx = normText.indexOf(normQuery, lastIdx);
+            }
+            result += escapeHtml(text.slice(lastIdx));
+            return result;
         }
 
         function getFilteredTerms(ignoreLetter = false) {
@@ -980,9 +1005,18 @@
                 btn.addEventListener('click', () => {
                     const id = btn.dataset.id;
                     const url = `${window.location.origin}${window.location.pathname}#${id}`;
-                    navigator.clipboard?.writeText(url);
-                    btn.textContent = t.copied_btn;
-                    setTimeout(() => { btn.textContent = t.copy_btn; }, 1600);
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(url).then(() => {
+                            btn.textContent = t.copied_btn;
+                            setTimeout(() => { btn.textContent = t.copy_btn; }, 1600);
+                        }).catch(() => {
+                            btn.textContent = '⚠️ Erreur';
+                            setTimeout(() => { btn.textContent = t.copy_btn; }, 1600);
+                        });
+                    } else {
+                        btn.textContent = '⚠️ Erreur';
+                        setTimeout(() => { btn.textContent = t.copy_btn; }, 1600);
+                    }
                 });
             });
         }
