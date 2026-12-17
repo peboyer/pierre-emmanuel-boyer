@@ -394,7 +394,456 @@
         .footer-map-link:hover, .footer-map-link:focus-visible {
             color: #ffffff; border-bottom-color: #ffffff;
         }
-    </style>
+    
+        /* ========================================== */
+        /* RÉVISION AUDIO (WEB SPEECH API)            */
+        /* ========================================== */
+        .btn-audio-toggle {
+            background: rgba(14, 165, 233, 0.12);
+            color: var(--accent-color);
+            border: 1.5px solid rgba(14, 165, 233, 0.45);
+            padding: 0.72rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.92rem;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            white-space: nowrap;
+        }
+        .btn-audio-toggle:hover,
+        .btn-audio-toggle.active {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
+        }
+
+        /* Bouton audio discret sur chaque carte */
+        .flashcard {
+            scroll-margin-top: 90px;
+            scroll-margin-bottom: 200px;
+        }
+        .flashcard.audio-active .flashcard-front,
+        .flashcard.audio-active .flashcard-back {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.28), 0 14px 30px rgba(14, 165, 233, 0.22);
+        }
+        .flashcard.audio-active.known .flashcard-front,
+        .flashcard.audio-active.known .flashcard-back {
+            border-color: var(--success-color);
+            box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.35), 0 0 22px rgba(34, 197, 94, 0.35);
+        }
+        .flashcard.audio-active.review .flashcard-front,
+        .flashcard.audio-active.review .flashcard-back {
+            border-color: var(--error-color);
+            box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.35), 0 0 22px rgba(239, 68, 68, 0.35);
+        }
+        .card-audio-btn {
+            position: absolute;
+            top: 0.85rem;
+            right: 0.85rem;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: 1px solid var(--border-color);
+            background: var(--badge-bg);
+            color: var(--primary-color);
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            z-index: 3;
+            line-height: 1;
+        }
+        .card-audio-btn:hover {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+            transform: scale(1.08);
+        }
+        .card-audio-btn.speaking {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+            animation: audioPulse 1.4s ease-in-out infinite;
+        }
+        .flashcard-back h4 {
+            padding-right: 2.3rem;
+        }
+        @keyframes audioPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.55); }
+            50% { box-shadow: 0 0 0 8px rgba(14, 165, 233, 0); }
+        }
+
+        /* Lecteur audio intégré dans les modales de cours */
+        .modal-audio-bar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+            margin: -0.75rem 0 1.5rem;
+            padding: 0.65rem 0.9rem;
+            background: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+        }
+        .btn-modal-audio {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.45rem 0.95rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(14, 165, 233, 0.45);
+            background: rgba(14, 165, 233, 0.12);
+            color: var(--accent-color);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .btn-modal-audio:hover,
+        .btn-modal-audio.playing {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+        }
+        .btn-modal-audio-stop {
+            border-color: var(--border-color);
+            background: var(--card-bg);
+            color: var(--secondary-color);
+        }
+        .btn-modal-audio-stop:hover {
+            background: var(--error-color);
+            border-color: var(--error-color);
+            color: #ffffff;
+        }
+        .modal-audio-status {
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--secondary-color);
+            margin-left: auto;
+        }
+        .chapter.audio-reading-chapter {
+            box-shadow: 0 0 0 2px var(--accent-color), 0 8px 20px rgba(14, 165, 233, 0.14);
+            transition: box-shadow 0.25s ease;
+        }
+
+        /* Mini-lecteur audio flottant (Dock) */
+        .audio-dock {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            width: min(500px, calc(100vw - 8.5rem));
+            background: var(--card-bg);
+            border: 1.5px solid var(--border-color);
+            border-radius: 18px;
+            box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.32);
+            z-index: 1500;
+            overflow: hidden;
+            display: none;
+            flex-direction: column;
+            animation: audioDockIn 0.25s ease-out;
+        }
+        .audio-dock.open {
+            display: flex;
+        }
+        body.dark-mode .audio-dock {
+            box-shadow: 0 20px 48px -10px rgba(0, 0, 0, 0.65);
+        }
+        @keyframes audioDockIn {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .audio-settings-panel {
+            display: none;
+            padding: 1rem 1.15rem 0.9rem;
+            background: var(--bg-color);
+            border-bottom: 1px solid var(--border-color);
+            max-height: 46vh;
+            overflow-y: auto;
+        }
+        .audio-settings-panel.open {
+            display: block;
+        }
+        .audio-settings-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.7rem 0.85rem;
+        }
+        .audio-field {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        .audio-field-full {
+            grid-column: 1 / -1;
+        }
+        .audio-field label {
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--secondary-color);
+        }
+        .audio-select {
+            width: 100%;
+            padding: 0.42rem 0.6rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--card-bg);
+            color: var(--text-color);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.83rem;
+        }
+        .audio-select:focus {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 1px;
+        }
+        .audio-voice-row {
+            display: flex;
+            gap: 0.45rem;
+            align-items: center;
+        }
+        .btn-voice-test {
+            padding: 0.42rem 0.75rem;
+            border-radius: 8px;
+            border: 1px solid rgba(14, 165, 233, 0.45);
+            background: rgba(14, 165, 233, 0.12);
+            color: var(--accent-color);
+            font-size: 0.8rem;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s ease;
+        }
+        .btn-voice-test:hover {
+            background: var(--accent-color);
+            color: #ffffff;
+        }
+        .audio-checkboxes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.55rem 1rem;
+            margin-top: 0.75rem;
+            padding-top: 0.65rem;
+            border-top: 1px solid var(--border-color);
+        }
+        .audio-check {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.38rem;
+            font-size: 0.8rem;
+            color: var(--text-color);
+            cursor: pointer;
+        }
+        .audio-check input {
+            accent-color: var(--accent-color);
+            cursor: pointer;
+        }
+        .audio-notice {
+            margin-top: 0.6rem;
+            font-size: 0.76rem;
+            line-height: 1.4;
+            color: var(--secondary-color);
+            background: var(--badge-bg);
+            padding: 0.45rem 0.65rem;
+            border-radius: 8px;
+        }
+        .audio-notice.warn {
+            background: rgba(239, 68, 68, 0.12);
+            color: var(--error-color);
+            border: 1px solid rgba(239, 68, 68, 0.28);
+            font-weight: 500;
+        }
+
+        .audio-progress-track {
+            position: relative;
+            width: 100%;
+            height: 5px;
+            background: var(--badge-bg);
+            overflow: hidden;
+        }
+        .audio-progress-fill {
+            position: absolute;
+            top: 0; left: 0; bottom: 0;
+            width: 0%;
+            background: var(--accent-color);
+            transition: width 0.3s ease;
+        }
+        .audio-countdown-fill {
+            position: absolute;
+            top: 0; left: 0; bottom: 0;
+            width: 0%;
+            background: #f59e0b;
+            transition: width 0.2s linear;
+        }
+
+        .audio-dock-body {
+            padding: 0.85rem 1rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+        .audio-status-row {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            min-width: 0;
+        }
+        .audio-phase-badge {
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            padding: 0.2rem 0.55rem;
+            border-radius: 9999px;
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .audio-phase-badge.phase-question { background: rgba(14, 165, 233, 0.16); color: var(--accent-color); }
+        .audio-phase-badge.phase-thinking { background: rgba(245, 158, 11, 0.2); color: #d97706; }
+        body.dark-mode .audio-phase-badge.phase-thinking { color: #fbbf24; }
+        .audio-phase-badge.phase-answer { background: rgba(34, 197, 94, 0.18); color: #16a34a; }
+        body.dark-mode .audio-phase-badge.phase-answer { color: #4ade80; }
+        .audio-phase-badge.phase-paused { background: rgba(148, 163, 184, 0.22); color: var(--secondary-color); }
+        .audio-phase-badge.phase-done { background: rgba(34, 197, 94, 0.2); color: #16a34a; }
+
+        .audio-now-playing {
+            min-width: 0;
+            flex: 1;
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+        }
+        .audio-counter {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            white-space: nowrap;
+        }
+        .audio-card-title {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            font-family: 'Poppins', sans-serif;
+        }
+        .audio-icon-btn {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 1px solid var(--border-color);
+            background: transparent;
+            color: var(--secondary-color);
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+        }
+        .audio-icon-btn:hover,
+        .audio-icon-btn.active {
+            background: var(--badge-bg);
+            color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        .audio-controls-row {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            flex-wrap: wrap;
+        }
+        .audio-ctrl-btn {
+            height: 36px;
+            min-width: 36px;
+            padding: 0 0.7rem;
+            border-radius: 9999px;
+            border: 1px solid var(--border-color);
+            background: var(--badge-bg);
+            color: var(--primary-color);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .audio-ctrl-btn:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+        .audio-ctrl-btn:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+        .audio-ctrl-primary {
+            background: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+            padding: 0 1.15rem;
+        }
+        .audio-ctrl-primary:hover {
+            background: #0284c7;
+            color: #ffffff;
+        }
+        .audio-meta-chip {
+            margin-left: auto;
+            font-size: 0.75rem;
+            color: var(--secondary-color);
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        body.audio-dock-open {
+            padding-bottom: 10.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .btn-audio-toggle { flex: 1 1 auto; justify-content: center; }
+            .audio-dock {
+                left: 0.65rem;
+                right: 0.65rem;
+                bottom: 0.65rem;
+                width: auto;
+                border-radius: 16px;
+            }
+            .audio-settings-grid {
+                grid-template-columns: 1fr;
+            }
+            .audio-meta-chip {
+                width: 100%;
+                margin-left: 0;
+                font-size: 0.72rem;
+            }
+            body.audio-dock-open .back-to-top {
+                bottom: calc(var(--audio-dock-height, 128px) + 1rem);
+            }
+            .modal-audio-status {
+                margin-left: 0;
+                width: 100%;
+            }
+        }
+</style>
 </head>
 <body>
 
@@ -436,6 +885,7 @@
             
             <div class="command-actions">
                 <span class="quiz-progress-pill" id="quizProgressPill">✅ <span id="knownCounter">0</span> su • ❌ <span id="reviewCounter">0</span> à revoir</span>
+                <button type="button" class="btn-audio-toggle" id="audioToggleBtn" onclick="toggleAudioDock()" aria-expanded="false" aria-controls="audioDock">🎧 Révision audio</button>
                 <button type="button" class="btn-reset-cards" id="resetCardsBtn" onclick="resetAllFlashcards()" title="Replier toutes les cartes et effacer les marquages">↩️ Tout replier / Réinitialiser</button>
                 <a href="quizz.html" class="btn-global-quiz">🧠 Lancer l'Évaluation Globale</a>
             </div>
@@ -2329,6 +2779,96 @@
     </div>
 
     
+    <!-- MINI-LECTEUR AUDIO (WEB SPEECH API) -->
+    <aside id="audioDock" class="audio-dock" aria-label="Lecteur de révision audio des flashcards">
+        <div id="audioSettingsPanel" class="audio-settings-panel">
+            <div class="audio-settings-grid">
+                <div class="audio-field audio-field-full">
+                    <label for="audioScopeSelect">Cartes à écouter</label>
+                    <select id="audioScopeSelect" class="audio-select" onchange="onAudioScopeChange()"></select>
+                </div>
+                <div class="audio-field">
+                    <label for="audioModeSelect">Enchaînement</label>
+                    <select id="audioModeSelect" class="audio-select" onchange="saveAudioPrefs(); updateAudioMetaChip();">
+                        <option value="qa">Question → Pause → Réponse</option>
+                        <option value="q">Question seule</option>
+                        <option value="a">Réponse seule (synthèse)</option>
+                    </select>
+                </div>
+                <div class="audio-field">
+                    <label for="audioPauseSelect">Pause de réflexion</label>
+                    <select id="audioPauseSelect" class="audio-select" onchange="saveAudioPrefs(); updateAudioMetaChip();">
+                        <option value="0">0 s (enchaîné)</option>
+                        <option value="3">3 secondes</option>
+                        <option value="5" selected>5 secondes</option>
+                        <option value="8">8 secondes</option>
+                        <option value="10">10 secondes</option>
+                    </select>
+                </div>
+                <div class="audio-field">
+                    <label for="audioRateSelect">Vitesse de lecture</label>
+                    <select id="audioRateSelect" class="audio-select" onchange="saveAudioPrefs(); updateAudioMetaChip();">
+                        <option value="0.8">0.8× (posée)</option>
+                        <option value="0.9">0.9×</option>
+                        <option value="1" selected>1× (normale)</option>
+                        <option value="1.15">1.15×</option>
+                        <option value="1.25">1.25× (rapide)</option>
+                        <option value="1.5">1.5× (express)</option>
+                    </select>
+                </div>
+                <div class="audio-field audio-field-full">
+                    <label for="audioVoiceSelect">Voix française (navigateur)</label>
+                    <div class="audio-voice-row">
+                        <select id="audioVoiceSelect" class="audio-select" onchange="saveAudioPrefs()"></select>
+                        <button type="button" class="btn-voice-test" onclick="testAudioVoice()">🔊 Tester</button>
+                    </div>
+                </div>
+            </div>
+            <div class="audio-checkboxes">
+                <label class="audio-check">
+                    <input type="checkbox" id="audioAutoNext" checked onchange="saveAudioPrefs()">
+                    <span>Enchaîner les cartes</span>
+                </label>
+                <label class="audio-check">
+                    <input type="checkbox" id="audioAutoFlip" checked onchange="saveAudioPrefs()">
+                    <span>Retournement &amp; scroll auto</span>
+                </label>
+                <label class="audio-check">
+                    <input type="checkbox" id="audioAnnounceCat" checked onchange="saveAudioPrefs()">
+                    <span>Annoncer les catégories</span>
+                </label>
+            </div>
+            <div id="audioNotice" class="audio-notice">
+                Astuce : gardez l'écran allumé sur mobile pendant la session (certains navigateurs coupent la synthèse vocale écran verrouillé). Raccourcis : Espace (lecture/pause), ← / → (carte préc./suiv.).
+            </div>
+        </div>
+
+        <div class="audio-progress-track" aria-hidden="true">
+            <div id="audioProgressFill" class="audio-progress-fill"></div>
+            <div id="audioCountdownFill" class="audio-countdown-fill"></div>
+        </div>
+
+        <div class="audio-dock-body">
+            <div class="audio-status-row">
+                <span id="audioPhaseBadge" class="audio-phase-badge">Prêt</span>
+                <div class="audio-now-playing">
+                    <span id="audioCounter" class="audio-counter">1 / 32</span>
+                    <span id="audioCardTitle" class="audio-card-title">Scrum : Les Rôles</span>
+                </div>
+                <button type="button" id="audioSettingsBtn" class="audio-icon-btn" onclick="toggleAudioSettings()" title="Réglages audio" aria-label="Afficher ou masquer les réglages audio" aria-expanded="false">⚙️</button>
+                <button type="button" class="audio-icon-btn" onclick="closeAudioDock()" title="Fermer le lecteur" aria-label="Fermer le lecteur audio">&times;</button>
+            </div>
+
+            <div class="audio-controls-row">
+                <button type="button" id="audioPrevBtn" class="audio-ctrl-btn" onclick="audioPrevCard()" title="Carte précédente" aria-label="Carte précédente">⏮</button>
+                <button type="button" id="audioPlayPauseBtn" class="audio-ctrl-btn audio-ctrl-primary" onclick="audioTogglePlayPause()" aria-label="Lancer la lecture audio">▶️ Lecture</button>
+                <button type="button" id="audioNextBtn" class="audio-ctrl-btn" onclick="audioNextCard()" title="Carte suivante" aria-label="Carte suivante">⏭</button>
+                <button type="button" id="audioStopBtn" class="audio-ctrl-btn" onclick="audioStop()" title="Arrêter la lecture" aria-label="Arrêter la lecture">⏹</button>
+                <span id="audioMetaChip" class="audio-meta-chip">1× • Pause 5 s</span>
+            </div>
+        </div>
+    </aside>
+
     <!-- PIED DE PAGE -->
     <footer>
         <p>&copy; 2026 Pierre-Emmanuel Boyer.
@@ -2368,12 +2908,18 @@
         function closeModal(modalId) {
             const modal = document.getElementById(modalId);
             if (!modal) return;
+            if (typeof stopModalAudio === 'function' && audioState && audioState.modalId === modalId) {
+                stopModalAudio();
+            }
             modal.classList.remove('show');
             document.body.style.overflow = 'auto'; 
         }
 
         window.onclick = function(event) {
             if (event.target.classList.contains('modal')) {
+                if (typeof stopModalAudio === 'function' && audioState && audioState.modalId === event.target.id) {
+                    stopModalAudio();
+                }
                 event.target.classList.remove('show');
                 document.body.style.overflow = 'auto';
             }
@@ -2381,6 +2927,9 @@
 
         document.addEventListener('keydown', function(event) {
             if (event.key === 'Escape') {
+                if (typeof stopModalAudio === 'function' && audioState && audioState.source === 'modal') {
+                    stopModalAudio();
+                }
                 document.querySelectorAll('.modal.show').forEach(m => m.classList.remove('show'));
                 document.body.style.overflow = 'auto';
             }
@@ -2431,6 +2980,7 @@
                 card.classList.remove('flipped');
             });
             updateQuizCounters();
+            if (typeof refreshAudioReviewCount === 'function') refreshAudioReviewCount();
         }
 
         function markCard(event, button, status) {
@@ -2439,6 +2989,7 @@
             card.classList.remove('known', 'review');
             card.classList.add(status);
             updateQuizCounters();
+            if (typeof refreshAudioReviewCount === 'function') refreshAudioReviewCount();
             setTimeout(() => { card.classList.remove('flipped'); }, 600);
         }
 
@@ -2447,6 +2998,7 @@
                 card.classList.remove('flipped', 'known', 'review');
             });
             updateQuizCounters();
+            if (typeof refreshAudioReviewCount === 'function') refreshAudioReviewCount();
         }
 
         // --- BOUTON RETOUR EN HAUT ---
@@ -2458,6 +3010,1320 @@
                 backToTop.classList.remove('visible');
             }
         });
+    
+        // ==========================================
+        // MOTEUR DE RÉVISION AUDIO (WEB SPEECH API)
+        // ==========================================
+        const AUDIO_PREFS_KEY = 'flashcards_audio_prefs_v1';
+        const SPEECH_SUPPORTED = (typeof window !== 'undefined') && ('speechSynthesis' in window) && ('SpeechSynthesisUtterance' in window);
+
+        const audioState = {
+            initialized: false,
+            dockOpen: false,
+            settingsOpenedOnce: false,
+            source: 'none',       // 'none' | 'card' | 'modal' | 'test'
+            status: 'idle',       // 'idle' | 'playing' | 'paused'
+            phase: 'idle',        // 'idle' | 'question' | 'thinking' | 'answer' | 'modal' | 'done'
+            singleCardOnly: false,
+            scope: 'all',
+            allCards: [],         // [{ index, el, category, title, question, answer }]
+            categories: [],       // [{ id, name, count }]
+            queue: [],            // subset of allCards
+            queuePos: 0,
+            lastSpokenCategory: null,
+            chunks: [],
+            chunkIndex: 0,
+            thinkRemaining: 0,
+            thinkTotal: 0,
+            thinkTimer: null,
+            stepTimer: null,
+            runId: 0,
+            activeUtterance: null,
+            activeCardEl: null,
+            modalId: null,
+            modalItems: [],       // [{ chapterEl, text }]
+            modalItemIndex: 0,
+            voices: [],
+            wakeLock: null
+        };
+
+        // Dictionnaire phonétique pour les sigles IT & symboles en synthèse vocale FR
+        const PHONETIC_PHRASES = [
+            [/\bPRojects IN Controlled Environments\b/g, 'Projects in Controlled Environments'],
+            [/\bISO\s*27001\b/g, 'iso vingt-sept mille un'],
+            [/\b3-2-1-1-0\b/g, '3, 2, 1, 1, 0'],
+            [/\bEV\s*\/\s*PV\b/g, 'E V divisé par P V'],
+            [/\bEV\s*\/\s*AC\b/g, 'E V divisé par A C'],
+            [/\bBAC\s*\/\s*CPI\b/g, 'B A C divisé par C P I'],
+            [/\bWIP\s*\/\s*Débit\b/gi, 'W I P divisé par débit'],
+            [/\bWIP\s*\/\s*Throughput\b/gi, 'W I P divisé par throughput'],
+            [/\bGo\s*\/\s*No-Go\b/gi, 'Go, No Go'],
+            [/\bCI\s*\/\s*CD\b/g, 'C I, C D'],
+            [/\bAWS\s*\/\s*M365\b/g, 'A W S, Microsoft 365'],
+            [/\bPRA\s*\/\s*PCA\b/g, 'P R A, P C A'],
+            [/\bMCO\s*\/\s*MCS\b/g, 'M C O, M C S'],
+            [/\bPAM\s*\/\s*JIT\b/g, 'P A M, juste-à-temps'],
+            [/\bCAPEX\s*\/\s*OPEX\b/g, 'capex, opex'],
+            [/\bOn-Premise\s*\/\s*Cloud\b/gi, 'on-premise et cloud'],
+            [/\bPERT\s*\/\s*CPM\b/g, 'pert, C P M'],
+            [/\bV-Model\b/gi, 'modèle en V'],
+            [/\bDevSecOps\b/g, 'dév-séc-ops'],
+            [/\bDevOps\b/g, 'dév-ops'],
+            [/\bFinOps\b/g, 'fin-ops'],
+            [/\bSecOps\b/g, 'séc-ops'],
+            [/\bPRINCE2\b/g, 'Prince 2'],
+            [/\bPMBOK\b/g, 'P M bok'],
+            [/\bM365\b/g, 'Microsoft 365'],
+            [/\bNIS2\b/g, 'N I S 2'],
+            [/\bN3\b/g, 'niveau 3'],
+            [/\b6R\b/g, '6 R'],
+            [/\b15\s*m\b/gi, '15 minutes'],
+            [/\b15\s*min\b/gi, '15 minutes'],
+            [/\b(\d+)\s*j\b/gi, '$1 jours'],
+            [/\b0\s*jours\b/gi, '0 jour']
+        ];
+
+        const PHONETIC_TERMS = [
+            ['ITIL', 'itil'],
+            ['SAFe', 'safe'],
+            ['ADKAR', 'adkar'],
+            ['CALMS', 'calms'],
+            ['DORA', 'dora'],
+            ['YAGNI', 'yagni'],
+            ['RACI', 'raci'],
+            ['COPIL', 'copil'],
+            ['PERT', 'pert'],
+            ['CAPEX', 'capex'],
+            ['OPEX', 'opex'],
+            ['RUN', 'run'],
+            ['eXtreme', 'extrême'],
+            ['ITSM', 'I T S M'],
+            ['IT', 'I T'],
+            ['PMI', 'P M I'],
+            ['PMP', 'P M P'],
+            ['PO', 'P O'],
+            ['SM', 'S M'],
+            ['DoD', 'D O D'],
+            ['WIP', 'W I P'],
+            ['SVS', 'S V S'],
+            ['EVM', 'E V M'],
+            ['EV', 'E V'],
+            ['PV', 'P V'],
+            ['AC', 'A C'],
+            ['BAC', 'B A C'],
+            ['SPI', 'S P I'],
+            ['CPI', 'C P I'],
+            ['EAC', 'E A C'],
+            ['RPO', 'R P O'],
+            ['RTO', 'R T O'],
+            ['PRA', 'P R A'],
+            ['PCA', 'P C A'],
+            ['MCO', 'M C O'],
+            ['MCS', 'M C S'],
+            ['SLA', 'S L A'],
+            ['OLA', 'O L A'],
+            ['UC', 'U C'],
+            ['CAB', 'C A B'],
+            ['ECAB', 'E C A B'],
+            ['RCA', 'R C A'],
+            ['KEDB', 'K E D B'],
+            ['RFC', 'R F C'],
+            ['UAT', 'U A T'],
+            ['VABF', 'V A B F'],
+            ['VSR', 'V S R'],
+            ['DEX', 'D E X'],
+            ['QA', 'Q A'],
+            ['IaC', 'I A C'],
+            ['TDD', 'T D D'],
+            ['CI', 'C I'],
+            ['XP', 'X P'],
+            ['ART', 'A R T'],
+            ['PI', 'P I'],
+            ['RTE', 'R T E'],
+            ['CPM', 'C P M'],
+            ['FD', 'Fin-Début'],
+            ['DD', 'Début-Début'],
+            ['FF', 'Fin-Fin'],
+            ['MFA', 'M F A'],
+            ['SSO', 'S S O'],
+            ['IAM', 'I A M'],
+            ['MDM', 'M D M'],
+            ['PAM', 'P A M'],
+            ['JIT', 'J I T'],
+            ['MTTR', 'M T T R'],
+            ['PID', 'P I D'],
+            ['SU', 'S U'],
+            ['DP', 'D P'],
+            ['IP', 'I P'],
+            ['CS', 'C S'],
+            ['MP', 'M P'],
+            ['SB', 'S B'],
+            ['CP', 'C P'],
+            ['API', 'A P I'],
+            ['AWS', 'A W S'],
+            ['IaaS', 'I A A S'],
+            ['PaaS', 'P A A S'],
+            ['SaaS', 'S A A S']
+        ];
+
+        function formatForSpeech(raw) {
+            if (!raw) return '';
+            let s = String(raw);
+            // Suppression des emojis / pictogrammes courants
+            try {
+                s = s.replace(/[\p{Extended_Pictographic}\uFE0F]/gu, ' ');
+            } catch (e) {
+                s = s.replace(/[🎯📖🧠👆✅❌⚠️↩️☀️🌙🎧🔊⏸▶️⏭⏮⏹⚙️×←→]/g, ' ');
+            }
+            // Symboles & ponctuation structurante
+            s = s.replace(/[→➔]/g, ', puis ')
+                 .replace(/↔/g, ', aligné avec, ')
+                 .replace(/×/g, ' fois ')
+                 .replace(/≤/g, ' inférieur ou égal à ')
+                 .replace(/≥/g, ' supérieur ou égal à ')
+                 .replace(/</g, ' inférieur à ')
+                 .replace(/>/g, ' supérieur à ')
+                 .replace(/[•|]/g, ', ')
+                 .replace(/[—–]/g, ', ');
+
+            // Formules et expressions multi-mots
+            PHONETIC_PHRASES.forEach(([regex, repl]) => {
+                s = s.replace(regex, repl);
+            });
+
+            // Signe = restant
+            s = s.replace(/=/g, ' égale ');
+
+            // Sigles isolés (sensibles à la casse pour préserver les mots français)
+            PHONETIC_TERMS.forEach(([term, spoken]) => {
+                const re = new RegExp(`(?<![A-Za-zÀ-ÿ])${term}(?![A-Za-zÀ-ÿ])`, 'g');
+                s = s.replace(re, spoken);
+            });
+
+            // Slashes restants entre mots (ex: "Développement/Codage" -> "Développement, Codage")
+            s = s.replace(/([A-Za-zÀ-ÿ0-9]+)\s*\/\s*([A-Za-zÀ-ÿ0-9]+)/g, '$1, $2');
+
+            // Nettoyage typographique pour une diction fluide
+            s = s.replace(/:\s*\./g, ':')
+                 .replace(/\(\s+/g, '(')
+                 .replace(/\s+\)/g, ')')
+                 .replace(/\.+\s*\)/g, ')')
+                 .replace(/,\s*,+/g, ', ')
+                 .replace(/\.(\s*\.)+/g, '.')
+                 .replace(/\s+([,.;:!?])/g, '$1')
+                 .replace(/([,;:!?])([^\s\d])/g, '$1 $2')
+                 .replace(/\s+/g, ' ')
+                 .trim();
+            return s;
+        }
+
+        function extractStructuredText(rootEl, excludeSelector) {
+            if (!rootEl) return '';
+            const clone = rootEl.cloneNode(true);
+            if (excludeSelector) {
+                clone.querySelectorAll(excludeSelector).forEach(el => el.remove());
+            }
+            const blocks = clone.querySelectorAll('h4, h5, p, li');
+            if (blocks.length === 0) {
+                return (clone.textContent || '').replace(/\s+/g, ' ').trim();
+            }
+            const parts = [];
+            blocks.forEach(node => {
+                // Éviter la duplication si un bloc contient un sous-bloc déjà listé
+                const cloneNode = node.cloneNode(true);
+                cloneNode.querySelectorAll('ul, ol').forEach(sub => sub.remove());
+                let t = (cloneNode.textContent || '').replace(/\s+/g, ' ').trim();
+                if (!t) return;
+                if (!/[.!?:;,]$/.test(t)) {
+                    t += '.';
+                }
+                parts.push(t);
+            });
+            return parts.join(' ');
+        }
+
+        function splitIntoChunks(text, maxLen = 190) {
+            const clean = (text || '').trim();
+            if (!clean) return [];
+            if (clean.length <= maxLen) return [clean];
+
+            const sentences = clean.match(/[^.!?:;]+[.!?:;]*\s*/g) || [clean];
+            const chunks = [];
+            let buf = '';
+
+            sentences.forEach(rawSentence => {
+                const s = rawSentence.trim();
+                if (!s) return;
+                if ((buf + ' ' + s).trim().length <= maxLen) {
+                    buf = (buf + ' ' + s).trim();
+                } else {
+                    if (buf) chunks.push(buf);
+                    if (s.length <= maxLen) {
+                        buf = s;
+                    } else {
+                        // Découpe sur virgules / espaces si phrase très longue
+                        const pieces = s.split(/(,\s+)/);
+                        let sub = '';
+                        pieces.forEach(p => {
+                            if ((sub + p).length <= maxLen) {
+                                sub += p;
+                            } else {
+                                if (sub.trim()) chunks.push(sub.trim());
+                                if (p.length <= maxLen) {
+                                    sub = p;
+                                } else {
+                                    const words = p.split(/\s+/);
+                                    let wbuf = '';
+                                    words.forEach(w => {
+                                        if ((wbuf + ' ' + w).trim().length <= maxLen) {
+                                            wbuf = (wbuf + ' ' + w).trim();
+                                        } else {
+                                            if (wbuf) chunks.push(wbuf);
+                                            wbuf = w;
+                                        }
+                                    });
+                                    sub = wbuf;
+                                }
+                            }
+                        });
+                        buf = sub.trim();
+                    }
+                }
+            });
+            if (buf) chunks.push(buf);
+            return chunks;
+        }
+
+        // --- PRÉFÉRENCES ---
+        function loadAudioPrefs() {
+            try {
+                const raw = localStorage.getItem(AUDIO_PREFS_KEY);
+                return raw ? JSON.parse(raw) : {};
+            } catch (e) {
+                return {};
+            }
+        }
+
+        function saveAudioPrefs() {
+            try {
+                const prefs = {
+                    mode: document.getElementById('audioModeSelect').value,
+                    pause: document.getElementById('audioPauseSelect').value,
+                    rate: document.getElementById('audioRateSelect').value,
+                    voiceURI: document.getElementById('audioVoiceSelect').value,
+                    autoNext: document.getElementById('audioAutoNext').checked,
+                    autoFlip: document.getElementById('audioAutoFlip').checked,
+                    announceCat: document.getElementById('audioAnnounceCat').checked
+                };
+                localStorage.setItem(AUDIO_PREFS_KEY, JSON.stringify(prefs));
+            } catch (e) {}
+        }
+
+        function getAudioSettings() {
+            return {
+                mode: document.getElementById('audioModeSelect')?.value || 'qa',
+                pauseSec: parseInt(document.getElementById('audioPauseSelect')?.value || '5', 10),
+                rate: parseFloat(document.getElementById('audioRateSelect')?.value || '1'),
+                voiceURI: document.getElementById('audioVoiceSelect')?.value || '',
+                autoNext: document.getElementById('audioAutoNext')?.checked ?? true,
+                autoFlip: document.getElementById('audioAutoFlip')?.checked ?? true,
+                announceCat: document.getElementById('audioAnnounceCat')?.checked ?? true
+            };
+        }
+
+        function updateAudioMetaChip() {
+            const chip = document.getElementById('audioMetaChip');
+            if (!chip) return;
+            const s = getAudioSettings();
+            const pauseTxt = s.mode === 'qa' ? ` • Pause ${s.pauseSec} s` : (s.mode === 'q' ? ' • Question seule' : ' • Réponse seule');
+            chip.textContent = `${s.rate}×${pauseTxt}`;
+        }
+
+        // --- VOIX FRANÇAISES ---
+        function scoreFrenchVoice(voice) {
+            const lang = (voice.lang || '').toLowerCase();
+            const name = (voice.name || '').toLowerCase();
+            let score = 0;
+            if (lang === 'fr-fr' || lang === 'fr_fr') score += 40;
+            else if (lang.startsWith('fr')) score += 20;
+            if (name.includes('natural') || name.includes('neural') || name.includes('enhanced') || name.includes('premium')) score += 30;
+            if (name.includes('google') || name.includes('microsoft') || name.includes('denise') || name.includes('henri') || name.includes('thomas') || name.includes('amélie') || name.includes('amelie') || name.includes('audrey') || name.includes('hortense')) score += 15;
+            if (voice.localService) score += 5;
+            return score;
+        }
+
+        function populateAudioVoices() {
+            const select = document.getElementById('audioVoiceSelect');
+            if (!select || !SPEECH_SUPPORTED) return;
+            const rawVoices = window.speechSynthesis.getVoices() || [];
+            if (!rawVoices.length) return;
+
+            const prefs = loadAudioPrefs();
+            const currentVal = select.value || prefs.voiceURI || '';
+            const frVoices = rawVoices.filter(v => (v.lang || '').toLowerCase().startsWith('fr'));
+            const pool = frVoices.length > 0 ? frVoices : rawVoices;
+            pool.sort((a, b) => scoreFrenchVoice(b) - scoreFrenchVoice(a) || a.name.localeCompare(b.name));
+            audioState.voices = rawVoices;
+
+            select.innerHTML = '';
+            pool.forEach(v => {
+                const opt = document.createElement('option');
+                opt.value = v.voiceURI || v.name;
+                opt.textContent = `${v.name} (${v.lang})`;
+                select.appendChild(opt);
+            });
+
+            if (currentVal && [...select.options].some(o => o.value === currentVal)) {
+                select.value = currentVal;
+            }
+            if (frVoices.length === 0) {
+                setAudioNotice("Aucune voix française détectée sur cet appareil : la voix par défaut du navigateur sera utilisée.", true);
+            }
+        }
+
+        function getSelectedVoice() {
+            if (!SPEECH_SUPPORTED) return null;
+            const target = document.getElementById('audioVoiceSelect')?.value || '';
+            const voices = audioState.voices.length ? audioState.voices : (window.speechSynthesis.getVoices() || []);
+            if (target) {
+                const match = voices.find(v => (v.voiceURI || v.name) === target);
+                if (match) return match;
+            }
+            return voices.find(v => (v.lang || '').toLowerCase() === 'fr-fr')
+                || voices.find(v => (v.lang || '').toLowerCase().startsWith('fr'))
+                || null;
+        }
+
+        // --- INDEXATION DYNAMIQUE DES CARTES & INJECTION DES BOUTONS ---
+        function initAudioSystem() {
+            if (audioState.initialized) return;
+            audioState.initialized = true;
+
+            const grid = document.querySelector('.flashcard-grid');
+            if (!grid) return;
+
+            let currentCat = 'Méthodologies IT';
+            let currentCatId = 'cat-0';
+            let catIdx = 0;
+            const catMap = new Map();
+
+            Array.from(grid.children).forEach(node => {
+                if (node.classList.contains('category-title')) {
+                    const clone = node.cloneNode(true);
+                    clone.querySelectorAll('svg, .badge-new').forEach(el => el.remove());
+                    currentCat = (clone.textContent || '').replace(/\s+/g, ' ').trim();
+                    currentCatId = `cat-${catIdx++}`;
+                    catMap.set(currentCatId, { id: currentCatId, name: currentCat, count: 0 });
+                } else if (node.classList.contains('flashcard')) {
+                    const titleEl = node.querySelector('.front-default h3');
+                    const qEl = node.querySelector('.quiz-question');
+                    const backEl = node.querySelector('.flashcard-back');
+                    const title = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : `Carte ${audioState.allCards.length + 1}`;
+                    const question = qEl ? qEl.textContent.replace(/\s+/g, ' ').trim() : '';
+                    const answer = extractStructuredText(backEl, '.tag-list, .btn-details, .quiz-actions, .card-audio-btn');
+
+                    const cardObj = {
+                        index: audioState.allCards.length,
+                        el: node,
+                        catId: currentCatId,
+                        category: currentCat,
+                        title,
+                        question,
+                        answer
+                    };
+                    node.dataset.audioIdx = String(cardObj.index);
+                    audioState.allCards.push(cardObj);
+                    if (catMap.has(currentCatId)) catMap.get(currentCatId).count++;
+
+                    // Injecter bouton discret 🔊 sur le recto & le verso
+                    const frontEl = node.querySelector('.flashcard-front');
+                    if (frontEl && !frontEl.querySelector('.card-audio-btn')) {
+                        const btnF = document.createElement('button');
+                        btnF.type = 'button';
+                        btnF.className = 'card-audio-btn';
+                        btnF.textContent = '🔊';
+                        btnF.title = 'Écouter cette carte';
+                        btnF.setAttribute('aria-label', `Écouter la carte ${title}`);
+                        btnF.addEventListener('click', (e) => {
+                            e.stopPropagation();
+                            playSingleCard(cardObj.index, 'front');
+                        });
+                        frontEl.appendChild(btnF);
+                    }
+                    if (backEl && !backEl.querySelector('.card-audio-btn')) {
+                        const btnB = document.createElement('button');
+                        btnB.type = 'button';
+                        btnB.className = 'card-audio-btn';
+                        btnB.textContent = '🔊';
+                        btnB.title = 'Écouter la réponse';
+                        btnB.setAttribute('aria-label', `Écouter la réponse de ${title}`);
+                        btnB.addEventListener('click', (e) => {
+                            e.stopPropagation();
+                            playSingleCard(cardObj.index, 'back');
+                        });
+                        backEl.appendChild(btnB);
+                    }
+                }
+            });
+
+            audioState.categories = Array.from(catMap.values());
+
+            // Injecter barre "🔊 Écouter le cours" dans chaque modale de cours détaillé
+            document.querySelectorAll('.modal[id^="details-"]').forEach(modal => {
+                const content = modal.querySelector('.modal-content');
+                const heading = content ? content.querySelector('h4') : null;
+                if (!content || !heading || content.querySelector('.modal-audio-bar')) return;
+
+                const bar = document.createElement('div');
+                bar.className = 'modal-audio-bar';
+                bar.innerHTML = `
+                    <button type="button" class="btn-modal-audio" data-action="play">🔊 Écouter le cours</button>
+                    <button type="button" class="btn-modal-audio btn-modal-audio-stop" data-action="stop" style="display:none;">⏹ Stop</button>
+                    <span class="modal-audio-status"></span>
+                `;
+                const playBtn = bar.querySelector('[data-action="play"]');
+                const stopBtn = bar.querySelector('[data-action="stop"]');
+                playBtn.addEventListener('click', () => toggleModalAudio(modal.id));
+                stopBtn.addEventListener('click', () => stopModalAudio());
+                heading.insertAdjacentElement('afterend', bar);
+            });
+
+            // Charger préférences enregistrées
+            const prefs = loadAudioPrefs();
+            if (prefs.mode) document.getElementById('audioModeSelect').value = prefs.mode;
+            if (prefs.pause !== undefined) document.getElementById('audioPauseSelect').value = String(prefs.pause);
+            if (prefs.rate) document.getElementById('audioRateSelect').value = String(prefs.rate);
+            if (typeof prefs.autoNext === 'boolean') document.getElementById('audioAutoNext').checked = prefs.autoNext;
+            if (typeof prefs.autoFlip === 'boolean') document.getElementById('audioAutoFlip').checked = prefs.autoFlip;
+            if (typeof prefs.announceCat === 'boolean') document.getElementById('audioAnnounceCat').checked = prefs.announceCat;
+
+            populateScopeSelect();
+            buildAudioQueue(false);
+            updateAudioMetaChip();
+            updateAudioUI();
+
+            if (!SPEECH_SUPPORTED) {
+                setAudioNotice("Votre navigateur ne prend pas en charge la synthèse vocale (Web Speech API). Essayez Chrome, Safari ou Edge.", true);
+                const playBtn = document.getElementById('audioPlayPauseBtn');
+                if (playBtn) playBtn.disabled = true;
+            } else {
+                populateAudioVoices();
+                if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+                    window.speechSynthesis.onvoiceschanged = populateAudioVoices;
+                }
+                setTimeout(populateAudioVoices, 400);
+            }
+
+            // Suivi hauteur du dock sur mobile pour repositionner le bouton "Retour en haut"
+            const dock = document.getElementById('audioDock');
+            if (dock && typeof ResizeObserver !== 'undefined') {
+                const ro = new ResizeObserver(() => {
+                    if (dock.classList.contains('open')) {
+                        document.documentElement.style.setProperty('--audio-dock-height', `${dock.offsetHeight}px`);
+                    }
+                });
+                ro.observe(dock);
+            }
+        }
+
+        function populateScopeSelect() {
+            const select = document.getElementById('audioScopeSelect');
+            if (!select) return;
+            const prev = select.value || 'all';
+            const reviewCount = audioState.allCards.filter(c => c.el.classList.contains('review')).length;
+
+            select.innerHTML = '';
+            const optAll = document.createElement('option');
+            optAll.value = 'all';
+            optAll.textContent = `Toutes les cartes (${audioState.allCards.length})`;
+            select.appendChild(optAll);
+
+            const optRev = document.createElement('option');
+            optRev.value = 'review';
+            optRev.id = 'audioScopeReviewOpt';
+            optRev.textContent = `Cartes « À revoir » (${reviewCount})`;
+            select.appendChild(optRev);
+
+            audioState.categories.forEach(cat => {
+                const opt = document.createElement('option');
+                opt.value = cat.id;
+                opt.textContent = `${cat.name} (${cat.count})`;
+                select.appendChild(opt);
+            });
+
+            if ([...select.options].some(o => o.value === prev)) {
+                select.value = prev;
+            }
+        }
+
+        function refreshAudioReviewCount() {
+            const opt = document.getElementById('audioScopeReviewOpt');
+            if (!opt) return;
+            const count = audioState.allCards.filter(c => c.el.classList.contains('review')).length;
+            opt.textContent = `Cartes « À revoir » (${count})`;
+        }
+
+        function buildAudioQueue(resetPos = true) {
+            const scope = document.getElementById('audioScopeSelect')?.value || 'all';
+            audioState.scope = scope;
+            if (scope === 'all') {
+                audioState.queue = audioState.allCards.slice();
+            } else if (scope === 'review') {
+                audioState.queue = audioState.allCards.filter(c => c.el.classList.contains('review'));
+            } else {
+                audioState.queue = audioState.allCards.filter(c => c.catId === scope);
+            }
+            if (resetPos || audioState.queuePos >= audioState.queue.length) {
+                audioState.queuePos = 0;
+            }
+            audioState.lastSpokenCategory = null;
+        }
+
+        function onAudioScopeChange() {
+            cancelSpeechAndTimers();
+            audioState.source = 'none';
+            audioState.status = 'idle';
+            audioState.phase = 'idle';
+            audioState.singleCardOnly = false;
+            clearActiveCardHighlight();
+            buildAudioQueue(true);
+            if (audioState.scope === 'review' && audioState.queue.length === 0) {
+                setAudioNotice("Aucune carte marquée « À revoir ». Activez le mode Flash Quiz pour en marquer.", true);
+            } else {
+                resetDefaultNotice();
+            }
+            updateAudioUI();
+        }
+
+        function setAudioNotice(msg, isWarn = false) {
+            const el = document.getElementById('audioNotice');
+            if (!el) return;
+            el.textContent = msg;
+            el.classList.toggle('warn', !!isWarn);
+        }
+
+        function resetDefaultNotice() {
+            if (!SPEECH_SUPPORTED) return;
+            setAudioNotice("Astuce : gardez l'écran allumé sur mobile pendant la session (certains navigateurs coupent la synthèse vocale écran verrouillé). Raccourcis : Espace (lecture/pause), ← / → (carte préc./suiv.).", false);
+        }
+
+        // --- WAKE LOCK (GARDER L'ÉCRAN ALLUMÉ SUR MOBILE) ---
+        async function requestWakeLock() {
+            if (!('wakeLock' in navigator) || audioState.wakeLock) return;
+            try {
+                audioState.wakeLock = await navigator.wakeLock.request('screen');
+                audioState.wakeLock.addEventListener('release', () => { audioState.wakeLock = null; });
+            } catch (e) {}
+        }
+
+        function releaseWakeLock() {
+            if (!audioState.wakeLock) return;
+            try { audioState.wakeLock.release(); } catch (e) {}
+            audioState.wakeLock = null;
+        }
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible' && audioState.status === 'playing') {
+                requestWakeLock();
+            }
+        });
+
+        // --- CONTRÔLE DU DOCK ---
+        function toggleAudioDock() {
+            if (audioState.dockOpen) {
+                closeAudioDock();
+            } else {
+                openAudioDock(true);
+            }
+        }
+
+        function openAudioDock(showSettingsOnFirstOpen = false) {
+            initAudioSystem();
+            const dock = document.getElementById('audioDock');
+            const toggleBtn = document.getElementById('audioToggleBtn');
+            dock.classList.add('open');
+            document.body.classList.add('audio-dock-open');
+            audioState.dockOpen = true;
+            if (toggleBtn) {
+                toggleBtn.classList.add('active');
+                toggleBtn.setAttribute('aria-expanded', 'true');
+            }
+            if (showSettingsOnFirstOpen && !audioState.settingsOpenedOnce) {
+                audioState.settingsOpenedOnce = true;
+                setSettingsOpen(true);
+            }
+            document.documentElement.style.setProperty('--audio-dock-height', `${dock.offsetHeight}px`);
+            refreshAudioReviewCount();
+            updateAudioUI();
+        }
+
+        function closeAudioDock() {
+            audioStop();
+            const dock = document.getElementById('audioDock');
+            const toggleBtn = document.getElementById('audioToggleBtn');
+            dock.classList.remove('open');
+            document.body.classList.remove('audio-dock-open');
+            audioState.dockOpen = false;
+            if (toggleBtn) {
+                toggleBtn.classList.remove('active');
+                toggleBtn.setAttribute('aria-expanded', 'false');
+            }
+        }
+
+        function setSettingsOpen(open) {
+            const panel = document.getElementById('audioSettingsPanel');
+            const btn = document.getElementById('audioSettingsBtn');
+            if (!panel || !btn) return;
+            panel.classList.toggle('open', open);
+            btn.classList.toggle('active', open);
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            const dock = document.getElementById('audioDock');
+            if (dock && dock.classList.contains('open')) {
+                document.documentElement.style.setProperty('--audio-dock-height', `${dock.offsetHeight}px`);
+            }
+        }
+
+        function toggleAudioSettings() {
+            const panel = document.getElementById('audioSettingsPanel');
+            setSettingsOpen(!panel.classList.contains('open'));
+        }
+
+        // --- PRIMITIVES SYNTHÈSE VOCALE (FIABLES MULTI-NAVIGATEURS) ---
+        function cancelSpeechAndTimers() {
+            audioState.runId++;
+            if (audioState.thinkTimer) {
+                clearInterval(audioState.thinkTimer);
+                audioState.thinkTimer = null;
+            }
+            if (audioState.stepTimer) {
+                clearTimeout(audioState.stepTimer);
+                audioState.stepTimer = null;
+            }
+            if (SPEECH_SUPPORTED) {
+                try { window.speechSynthesis.cancel(); } catch (e) {}
+            }
+            audioState.activeUtterance = null;
+            const cd = document.getElementById('audioCountdownFill');
+            if (cd) cd.style.width = '0%';
+        }
+
+        function speakChunks(chunks, startIdx, onComplete, allowSyncFirst = false) {
+            if (!SPEECH_SUPPORTED) return;
+            audioState.chunks = chunks;
+            audioState.chunkIndex = startIdx;
+
+            if (!chunks.length || startIdx >= chunks.length) {
+                if (typeof onComplete === 'function') onComplete();
+                return;
+            }
+
+            const myRun = audioState.runId;
+            const settings = getAudioSettings();
+            const voice = getSelectedVoice();
+
+            const speakOne = (idx, isFirst) => {
+                if (myRun !== audioState.runId) return;
+                if (idx >= chunks.length) {
+                    audioState.activeUtterance = null;
+                    if (typeof onComplete === 'function') onComplete();
+                    return;
+                }
+                audioState.chunkIndex = idx;
+                const utt = new SpeechSynthesisUtterance(chunks[idx]);
+                utt.lang = voice ? voice.lang : 'fr-FR';
+                if (voice) utt.voice = voice;
+                utt.rate = Math.min(2, Math.max(0.5, settings.rate || 1));
+                utt.pitch = 1;
+                audioState.activeUtterance = utt;
+
+                utt.onend = () => {
+                    if (myRun !== audioState.runId) return;
+                    speakOne(idx + 1, false);
+                };
+                utt.onerror = (ev) => {
+                    if (myRun !== audioState.runId) return;
+                    if (ev && (ev.error === 'interrupted' || ev.error === 'canceled')) return;
+                    speakOne(idx + 1, false);
+                };
+
+                const trigger = () => {
+                    if (myRun !== audioState.runId) return;
+                    try {
+                        window.speechSynthesis.speak(utt);
+                    } catch (e) {
+                        speakOne(idx + 1, false);
+                    }
+                };
+
+                if (isFirst && !allowSyncFirst) {
+                    audioState.stepTimer = setTimeout(trigger, 60);
+                } else {
+                    trigger();
+                }
+            };
+
+            const needsDelay = !allowSyncFirst || window.speechSynthesis.speaking || window.speechSynthesis.pending;
+            if (needsDelay) {
+                audioState.stepTimer = setTimeout(() => speakOne(startIdx, true), 65);
+            } else {
+                speakOne(startIdx, true);
+            }
+        }
+
+        function testAudioVoice() {
+            if (!SPEECH_SUPPORTED) return;
+            stopModalAudio();
+            const wasActive = audioState.source === 'card' && audioState.status === 'playing';
+            if (wasActive) audioStop();
+            cancelSpeechAndTimers();
+            const sample = formatForSpeech("Bonjour ! Prêt à réviser Scrum, ITIL 4, PRINCE2, DevOps et Zero Trust ?");
+            speakChunks([sample], 0, () => {
+                if (audioState.source === 'test') {
+                    audioState.source = 'none';
+                    updateAudioUI();
+                }
+            }, true);
+            audioState.source = 'test';
+        }
+
+        // --- SURBRILLANCE CARTE ACTIVE ---
+        function clearActiveCardHighlight() {
+            document.querySelectorAll('.flashcard.audio-active').forEach(el => el.classList.remove('audio-active'));
+            document.querySelectorAll('.card-audio-btn.speaking').forEach(el => el.classList.remove('speaking'));
+            audioState.activeCardEl = null;
+        }
+
+        function highlightCard(cardObj, scrollIntoView = true) {
+            clearActiveCardHighlight();
+            if (!cardObj || !cardObj.el) return;
+            audioState.activeCardEl = cardObj.el;
+            cardObj.el.classList.add('audio-active');
+            cardObj.el.querySelectorAll('.card-audio-btn').forEach(btn => btn.classList.add('speaking'));
+            if (scrollIntoView) {
+                cardObj.el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+
+        // --- ENCHAÎNEMENT QUESTION -> PAUSE -> RÉPONSE ---
+        function startCardPlayback(isFreshGesture = false, customStartPhase = null) {
+            if (!SPEECH_SUPPORTED) return;
+            stopModalAudio();
+            if (audioState.queue.length === 0) {
+                buildAudioQueue(true);
+            }
+            if (audioState.queue.length === 0) {
+                audioState.status = 'idle';
+                audioState.phase = 'idle';
+                setAudioNotice("Aucune carte disponible pour ce filtre. Choisissez une autre catégorie ou marquez des cartes « À revoir ».", true);
+                updateAudioUI();
+                return;
+            }
+            resetDefaultNotice();
+
+            if (audioState.queuePos >= audioState.queue.length) {
+                audioState.queuePos = 0;
+            }
+
+            const cardObj = audioState.queue[audioState.queuePos];
+            const settings = getAudioSettings();
+            audioState.source = 'card';
+            audioState.status = 'playing';
+            requestWakeLock();
+
+            highlightCard(cardObj, settings.autoFlip);
+
+            const startPhase = customStartPhase || (settings.mode === 'a' ? 'answer' : 'question');
+            if (startPhase === 'question') {
+                beginQuestionPhase(cardObj, 0, isFreshGesture);
+            } else if (startPhase === 'thinking') {
+                beginThinkingPhase(cardObj, settings.pauseSec);
+            } else {
+                beginAnswerPhase(cardObj, 0, isFreshGesture);
+            }
+        }
+
+        function beginQuestionPhase(cardObj, startChunk = 0, isFreshGesture = false) {
+            const settings = getAudioSettings();
+            audioState.phase = 'question';
+            if (settings.autoFlip) {
+                cardObj.el.classList.remove('flipped');
+            }
+            updateAudioUI();
+
+            let chunks;
+            if (startChunk > 0 && audioState.chunks.length > 0) {
+                chunks = audioState.chunks;
+            } else {
+                let prefix = '';
+                if (!audioState.singleCardOnly && settings.announceCat && audioState.lastSpokenCategory !== cardObj.category) {
+                    prefix = `Catégorie : ${cardObj.category}. `;
+                    audioState.lastSpokenCategory = cardObj.category;
+                }
+                const rawQ = `${prefix}${cardObj.title}. ${cardObj.question || cardObj.title}`;
+                chunks = splitIntoChunks(formatForSpeech(rawQ));
+            }
+
+            const myRun = audioState.runId;
+            speakChunks(chunks, startChunk, () => {
+                if (myRun !== audioState.runId) return;
+                if (settings.mode === 'q') {
+                    finishCurrentCard();
+                } else if (settings.pauseSec > 0) {
+                    beginThinkingPhase(cardObj, settings.pauseSec);
+                } else {
+                    beginAnswerPhase(cardObj, 0, false);
+                }
+            }, isFreshGesture);
+        }
+
+        function beginThinkingPhase(cardObj, seconds) {
+            const myRun = audioState.runId;
+            audioState.phase = 'thinking';
+            audioState.thinkTotal = seconds;
+            audioState.thinkRemaining = seconds;
+            updateAudioUI();
+
+            const cd = document.getElementById('audioCountdownFill');
+            const totalMs = seconds * 1000;
+            const startedAt = Date.now();
+            if (cd) cd.style.width = '100%';
+
+            audioState.thinkTimer = setInterval(() => {
+                if (myRun !== audioState.runId) {
+                    clearInterval(audioState.thinkTimer);
+                    audioState.thinkTimer = null;
+                    return;
+                }
+                const elapsed = Date.now() - startedAt;
+                const remMs = Math.max(0, totalMs - elapsed);
+                audioState.thinkRemaining = Math.ceil(remMs / 1000);
+                if (cd) cd.style.width = `${(remMs / totalMs) * 100}%`;
+                updateAudioPhaseBadgeOnly();
+
+                if (remMs <= 0) {
+                    clearInterval(audioState.thinkTimer);
+                    audioState.thinkTimer = null;
+                    if (cd) cd.style.width = '0%';
+                    beginAnswerPhase(cardObj, 0, false);
+                }
+            }, 100);
+        }
+
+        function beginAnswerPhase(cardObj, startChunk = 0, isFreshGesture = false) {
+            const myRun = audioState.runId;
+            const settings = getAudioSettings();
+            audioState.phase = 'answer';
+            if (settings.autoFlip) {
+                cardObj.el.classList.add('flipped');
+            }
+            updateAudioUI();
+
+            const chunks = (startChunk > 0 && audioState.chunks.length > 0)
+                ? audioState.chunks
+                : splitIntoChunks(formatForSpeech(`Réponse. ${cardObj.answer}`));
+
+            const delayForFlip = (settings.autoFlip && startChunk === 0 && !isFreshGesture) ? 380 : 0;
+            const launch = () => {
+                if (myRun !== audioState.runId) return;
+                speakChunks(chunks, startChunk, () => {
+                    if (myRun !== audioState.runId) return;
+                    finishCurrentCard();
+                }, isFreshGesture && delayForFlip === 0);
+            };
+
+            if (delayForFlip > 0) {
+                audioState.stepTimer = setTimeout(launch, delayForFlip);
+            } else {
+                launch();
+            }
+        }
+
+        function finishCurrentCard() {
+            const settings = getAudioSettings();
+            if (audioState.singleCardOnly || !settings.autoNext) {
+                audioState.singleCardOnly = false;
+                audioState.status = 'idle';
+                audioState.phase = 'idle';
+                releaseWakeLock();
+                clearActiveCardHighlight();
+                updateAudioUI();
+                return;
+            }
+            if (audioState.queuePos < audioState.queue.length - 1) {
+                const myRun = audioState.runId;
+                audioState.stepTimer = setTimeout(() => {
+                    if (myRun !== audioState.runId) return;
+                    audioState.queuePos++;
+                    startCardPlayback(false, null);
+                }, 700);
+            } else {
+                audioState.status = 'idle';
+                audioState.phase = 'done';
+                releaseWakeLock();
+                clearActiveCardHighlight();
+                updateAudioUI();
+            }
+        }
+
+        // --- COMMANDES LECTEUR ---
+        function audioTogglePlayPause() {
+            if (!SPEECH_SUPPORTED) return;
+            initAudioSystem();
+            if (audioState.source === 'card' && audioState.status === 'playing') {
+                // Pause propre compatible iOS/Android
+                cancelSpeechAndTimers();
+                audioState.status = 'paused';
+                releaseWakeLock();
+                updateAudioUI();
+                return;
+            }
+
+            if (audioState.source === 'card' && audioState.status === 'paused') {
+                const cardObj = audioState.queue[audioState.queuePos];
+                if (!cardObj) {
+                    startCardPlayback(true, null);
+                    return;
+                }
+                audioState.status = 'playing';
+                requestWakeLock();
+                highlightCard(cardObj, getAudioSettings().autoFlip);
+                if (audioState.phase === 'question') {
+                    beginQuestionPhase(cardObj, audioState.chunkIndex, true);
+                } else if (audioState.phase === 'thinking') {
+                    beginThinkingPhase(cardObj, Math.max(1, audioState.thinkRemaining));
+                } else if (audioState.phase === 'answer') {
+                    beginAnswerPhase(cardObj, audioState.chunkIndex, true);
+                } else {
+                    startCardPlayback(true, null);
+                }
+                return;
+            }
+
+            // Nouveau démarrage
+            if (audioState.scope === 'review') {
+                buildAudioQueue(audioState.phase === 'done');
+            } else if (audioState.phase === 'done') {
+                audioState.queuePos = 0;
+            }
+            audioState.singleCardOnly = false;
+            cancelSpeechAndTimers();
+            startCardPlayback(true, null);
+        }
+
+        function audioStop() {
+            cancelSpeechAndTimers();
+            if (audioState.source === 'modal') {
+                clearModalAudioUI();
+            }
+            audioState.source = 'none';
+            audioState.status = 'idle';
+            audioState.phase = 'idle';
+            audioState.singleCardOnly = false;
+            audioState.chunks = [];
+            audioState.chunkIndex = 0;
+            releaseWakeLock();
+            clearActiveCardHighlight();
+            updateAudioUI();
+        }
+
+        function audioNextCard() {
+            initAudioSystem();
+            if (audioState.queue.length === 0) buildAudioQueue(true);
+            if (audioState.queue.length === 0) return;
+            const shouldPlay = audioState.source === 'card' && (audioState.status === 'playing' || audioState.status === 'paused');
+            cancelSpeechAndTimers();
+            audioState.singleCardOnly = false;
+            audioState.queuePos = (audioState.queuePos + 1) % audioState.queue.length;
+            audioState.chunks = [];
+            audioState.chunkIndex = 0;
+            if (shouldPlay && audioState.status === 'playing') {
+                startCardPlayback(true, null);
+            } else {
+                audioState.status = 'idle';
+                audioState.phase = 'idle';
+                highlightCard(audioState.queue[audioState.queuePos], true);
+                updateAudioUI();
+            }
+        }
+
+        function audioPrevCard() {
+            initAudioSystem();
+            if (audioState.queue.length === 0) buildAudioQueue(true);
+            if (audioState.queue.length === 0) return;
+            const shouldPlay = audioState.source === 'card' && (audioState.status === 'playing' || audioState.status === 'paused');
+            cancelSpeechAndTimers();
+            audioState.singleCardOnly = false;
+            audioState.queuePos = (audioState.queuePos - 1 + audioState.queue.length) % audioState.queue.length;
+            audioState.chunks = [];
+            audioState.chunkIndex = 0;
+            if (shouldPlay && audioState.status === 'playing') {
+                startCardPlayback(true, null);
+            } else {
+                audioState.status = 'idle';
+                audioState.phase = 'idle';
+                highlightCard(audioState.queue[audioState.queuePos], true);
+                updateAudioUI();
+            }
+        }
+
+        function playSingleCard(cardIndex, side) {
+            if (!SPEECH_SUPPORTED) {
+                openAudioDock(true);
+                return;
+            }
+            initAudioSystem();
+            stopModalAudio();
+            cancelSpeechAndTimers();
+
+            // Si la carte n'est pas dans le filtre courant, basculer proprement sur "Toutes"
+            let pos = audioState.queue.findIndex(c => c.index === cardIndex);
+            if (pos === -1) {
+                document.getElementById('audioScopeSelect').value = 'all';
+                buildAudioQueue(true);
+                pos = audioState.queue.findIndex(c => c.index === cardIndex);
+            }
+            if (pos === -1) return;
+
+            audioState.queuePos = pos;
+            audioState.singleCardOnly = true;
+            audioState.chunks = [];
+            audioState.chunkIndex = 0;
+            openAudioDock(false);
+
+            const customPhase = side === 'back' ? 'answer' : 'question';
+            startCardPlayback(true, customPhase);
+        }
+
+        // --- LECTURE AUDIO DES MODALES DE COURS DÉTAILLÉS ---
+        function clearModalAudioUI() {
+            document.querySelectorAll('.chapter.audio-reading-chapter').forEach(el => el.classList.remove('audio-reading-chapter'));
+            document.querySelectorAll('.modal-audio-bar').forEach(bar => {
+                const playBtn = bar.querySelector('[data-action="play"]');
+                const stopBtn = bar.querySelector('[data-action="stop"]');
+                const statusEl = bar.querySelector('.modal-audio-status');
+                if (playBtn) {
+                    playBtn.textContent = '🔊 Écouter le cours';
+                    playBtn.classList.remove('playing');
+                }
+                if (stopBtn) stopBtn.style.display = 'none';
+                if (statusEl) statusEl.textContent = '';
+            });
+            audioState.modalId = null;
+            audioState.modalItems = [];
+            audioState.modalItemIndex = 0;
+        }
+
+        function stopModalAudio() {
+            if (audioState.source === 'modal') {
+                cancelSpeechAndTimers();
+                audioState.source = 'none';
+                audioState.status = 'idle';
+                audioState.phase = 'idle';
+                releaseWakeLock();
+            }
+            clearModalAudioUI();
+        }
+
+        function toggleModalAudio(modalId) {
+            if (!SPEECH_SUPPORTED) {
+                const bar = document.querySelector(`#${modalId} .modal-audio-bar .modal-audio-status`);
+                if (bar) bar.textContent = 'Synthèse vocale non supportée sur ce navigateur.';
+                return;
+            }
+            initAudioSystem();
+
+            // Toggle Pause / Reprendre si même modale
+            if (audioState.source === 'modal' && audioState.modalId === modalId) {
+                if (audioState.status === 'playing') {
+                    cancelSpeechAndTimers();
+                    audioState.status = 'paused';
+                    releaseWakeLock();
+                    updateModalAudioBar(modalId, '⏸ En pause', true, true);
+                    return;
+                }
+                if (audioState.status === 'paused') {
+                    audioState.status = 'playing';
+                    requestWakeLock();
+                    speakModalItem(modalId, audioState.modalItemIndex, audioState.chunkIndex, true);
+                    return;
+                }
+            }
+
+            // Sinon, arrêter toute lecture carte ou autre modale puis démarrer
+            audioStop();
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            const heading = modal.querySelector('.modal-content h4');
+            const chapters = Array.from(modal.querySelectorAll('.chapter'));
+            const items = [];
+            if (heading) {
+                items.push({ chapterEl: null, label: 'Introduction', text: (heading.textContent || '').trim() });
+            }
+            chapters.forEach((ch, idx) => {
+                const h5 = ch.querySelector('h5');
+                const txt = extractStructuredText(ch, '.schema-box, svg, .schema-caption, button, script, style');
+                if (txt) {
+                    items.push({
+                        chapterEl: ch,
+                        label: `Chapitre ${idx + 1}/${chapters.length}` + (h5 ? '' : ''),
+                        text: txt
+                    });
+                }
+            });
+
+            if (!items.length) return;
+            audioState.source = 'modal';
+            audioState.status = 'playing';
+            audioState.phase = 'modal';
+            audioState.modalId = modalId;
+            audioState.modalItems = items;
+            audioState.modalItemIndex = 0;
+            requestWakeLock();
+            speakModalItem(modalId, 0, 0, true);
+        }
+
+        function speakModalItem(modalId, itemIdx, startChunk = 0, isFreshGesture = false) {
+            if (audioState.source !== 'modal' || audioState.modalId !== modalId) return;
+            if (itemIdx >= audioState.modalItems.length) {
+                stopModalAudio();
+                const statusEl = document.querySelector(`#${modalId} .modal-audio-status`);
+                if (statusEl) statusEl.textContent = '✅ Lecture du cours terminée';
+                return;
+            }
+            audioState.modalItemIndex = itemIdx;
+            const item = audioState.modalItems[itemIdx];
+
+            document.querySelectorAll('.chapter.audio-reading-chapter').forEach(el => el.classList.remove('audio-reading-chapter'));
+            if (item.chapterEl) {
+                item.chapterEl.classList.add('audio-reading-chapter');
+                item.chapterEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+
+            updateModalAudioBar(modalId, item.label, false, true);
+
+            const chunks = (startChunk > 0 && audioState.chunks.length > 0)
+                ? audioState.chunks
+                : splitIntoChunks(formatForSpeech(item.text));
+            const myRun = audioState.runId;
+
+            speakChunks(chunks, startChunk, () => {
+                if (myRun !== audioState.runId) return;
+                speakModalItem(modalId, itemIdx + 1, 0, false);
+            }, isFreshGesture);
+        }
+
+        function updateModalAudioBar(modalId, statusText, isPaused, isActive) {
+            const bar = document.querySelector(`#${modalId} .modal-audio-bar`);
+            if (!bar) return;
+            const playBtn = bar.querySelector('[data-action="play"]');
+            const stopBtn = bar.querySelector('[data-action="stop"]');
+            const statusEl = bar.querySelector('.modal-audio-status');
+            if (playBtn) {
+                if (!isActive) {
+                    playBtn.textContent = '🔊 Écouter le cours';
+                    playBtn.classList.remove('playing');
+                } else if (isPaused) {
+                    playBtn.textContent = '▶️ Reprendre';
+                    playBtn.classList.remove('playing');
+                } else {
+                    playBtn.textContent = '⏸ Pause';
+                    playBtn.classList.add('playing');
+                }
+            }
+            if (stopBtn) stopBtn.style.display = isActive ? 'inline-flex' : 'none';
+            if (statusEl) statusEl.textContent = statusText || '';
+        }
+
+        // --- MISE À JOUR INTERFACE DU DOCK ---
+        function updateAudioPhaseBadgeOnly() {
+            const badge = document.getElementById('audioPhaseBadge');
+            if (!badge) return;
+            if (audioState.source === 'card' && audioState.status === 'playing' && audioState.phase === 'thinking') {
+                badge.className = 'audio-phase-badge phase-thinking';
+                badge.textContent = `Pause ${audioState.thinkRemaining} s`;
+            }
+        }
+
+        function updateAudioUI() {
+            const badge = document.getElementById('audioPhaseBadge');
+            const counter = document.getElementById('audioCounter');
+            const titleEl = document.getElementById('audioCardTitle');
+            const playBtn = document.getElementById('audioPlayPauseBtn');
+            const prevBtn = document.getElementById('audioPrevBtn');
+            const nextBtn = document.getElementById('audioNextBtn');
+            const stopBtn = document.getElementById('audioStopBtn');
+            const progFill = document.getElementById('audioProgressFill');
+
+            const total = audioState.queue.length;
+            const cur = total > 0 ? audioState.queue[audioState.queuePos] : null;
+
+            if (counter) counter.textContent = total > 0 ? `${audioState.queuePos + 1} / ${total}` : '0 / 0';
+            if (titleEl) titleEl.textContent = cur ? cur.title : 'Aucune carte sélectionnée';
+            if (progFill) {
+                const pct = total === 0 ? 0 : (audioState.phase === 'done' ? 100 : ((audioState.queuePos + (audioState.status === 'playing' ? 1 : 0)) / total) * 100);
+                progFill.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+            }
+
+            if (badge) {
+                badge.className = 'audio-phase-badge';
+                if (audioState.status === 'paused' && audioState.source === 'card') {
+                    badge.classList.add('phase-paused');
+                    badge.textContent = 'En pause';
+                } else if (audioState.phase === 'question') {
+                    badge.classList.add('phase-question');
+                    badge.textContent = 'Question';
+                } else if (audioState.phase === 'thinking') {
+                    badge.classList.add('phase-thinking');
+                    badge.textContent = `Pause ${audioState.thinkRemaining} s`;
+                } else if (audioState.phase === 'answer') {
+                    badge.classList.add('phase-answer');
+                    badge.textContent = 'Réponse';
+                } else if (audioState.phase === 'done') {
+                    badge.classList.add('phase-done');
+                    badge.textContent = 'Terminé';
+                } else {
+                    badge.textContent = 'Prêt';
+                }
+            }
+
+            if (playBtn && SPEECH_SUPPORTED) {
+                if (audioState.source === 'card' && audioState.status === 'playing') {
+                    playBtn.textContent = '⏸ Pause';
+                } else if (audioState.source === 'card' && audioState.status === 'paused') {
+                    playBtn.textContent = '▶️ Reprendre';
+                } else {
+                    playBtn.textContent = '▶️ Lecture';
+                }
+            }
+            if (prevBtn) prevBtn.disabled = total <= 1;
+            if (nextBtn) nextBtn.disabled = total <= 1;
+            if (stopBtn) stopBtn.disabled = audioState.source !== 'card' && audioState.status === 'idle';
+            updateAudioMetaChip();
+        }
+
+        // --- RACCOURCIS CLAVIER LORSQUE LE LECTEUR EST OUVERT ---
+        document.addEventListener('keydown', function(event) {
+            if (!audioState.dockOpen) return;
+            const tag = (event.target && event.target.tagName) ? event.target.tagName.toLowerCase() : '';
+            if (tag === 'input' || tag === 'select' || tag === 'textarea' || tag === 'button') return;
+            if (document.querySelector('.modal.show')) return;
+
+            if (event.code === 'Space') {
+                event.preventDefault();
+                audioTogglePlayPause();
+            } else if (event.code === 'ArrowRight') {
+                event.preventDefault();
+                audioNextCard();
+            } else if (event.code === 'ArrowLeft') {
+                event.preventDefault();
+                audioPrevCard();
+            }
+        });
+
+        // Initialisation légère au chargement de la page (injecte les boutons 🔊 sur cartes & modales)
+        document.addEventListener('DOMContentLoaded', initAudioSystem);
+        if (document.readyState !== 'loading') initAudioSystem();
+
     </script>
 </body>
 </html>
