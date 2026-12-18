@@ -6,11 +6,11 @@
     <title>Pierre-Emmanuel Boyer — Chef de Projet Infrastructures IT (25 ans d'exp.)</title>
     
     <!-- SEO & Open Graph Tags -->
-    <meta name="description" content="Portail de Pierre-Emmanuel Boyer, Chef de Projet Infrastructures IT (25 ans d'exp., 7 ans en gestion de projet). Accédez au Portfolio, au Dashboard projet, aux Flashcards, au Glossaire et au Quizz IT.">
+    <meta name="description" content="Portail de Pierre-Emmanuel Boyer, Chef de Projet Infrastructures IT (25 ans d'exp., 7 ans en gestion de projet). Accédez au Portfolio, au Dashboard projet, aux Flashcards (avec révision audio), au Glossaire et au Quizz IT.">
     <meta name="author" content="Pierre-Emmanuel Boyer">
     <link rel="canonical" href="https://www.pierre-emmanuel-boyer.fr/">
     <meta property="og:title" content="Pierre-Emmanuel Boyer — Chef de Projet Infrastructures IT">
-    <meta property="og:description" content="25 ans d'expertise en infrastructures systèmes IT et 7 ans en gestion de projet : Portfolio, Dashboard Control Tower, Flashcards, Glossaire (136 termes) et Quizz IT (120 questions).">
+    <meta property="og:description" content="25 ans d'expertise en infrastructures systèmes IT et 7 ans en gestion de projet : Portfolio, Dashboard Control Tower, Flashcards avec révision audio (32 fiches), Glossaire (136 termes) et Quizz IT (120 questions).">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.pierre-emmanuel-boyer.fr/">
     <meta property="og:image" content="https://www.pierre-emmanuel-boyer.fr/banniere-linkedin.png">
@@ -22,7 +22,7 @@
       "@type": "WebSite",
       "name": "Pierre-Emmanuel Boyer - Chef de Projet Infrastructures IT",
       "url": "https://www.pierre-emmanuel-boyer.fr/",
-      "description": "Portail professionnel de Pierre-Emmanuel Boyer : Portfolio de Chef de Projet Infrastructures IT, Dashboard de pilotage, Flashcards méthodologiques, Glossaire et Quizz IT.",
+      "description": "Portail professionnel de Pierre-Emmanuel Boyer : Portfolio de Chef de Projet Infrastructures IT, Dashboard de pilotage, Flashcards méthodologiques avec révision audio (32 fiches), Glossaire (136 termes) et Quizz IT (120 questions).",
       "author": {
         "@type": "Person",
         "name": "Pierre-Emmanuel Boyer",
@@ -209,10 +209,10 @@
 
         .hub-card-top {
             display: flex; align-items: center; justify-content: space-between;
-            margin-bottom: 1.2rem;
+            gap: 0.75rem; margin-bottom: 1.2rem;
         }
         .hub-icon {
-            width: 56px; height: 56px; border-radius: 14px;
+            width: 56px; height: 56px; border-radius: 14px; flex-shrink: 0;
             background: rgba(14, 165, 233, 0.12);
             color: var(--accent-color);
             display: flex; align-items: center; justify-content: center;
@@ -227,13 +227,30 @@
             background: var(--accent-color);
             color: #ffffff;
         }
+
+        .hub-pills {
+            display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center;
+            gap: 0.4rem;
+        }
         .hub-pill {
             font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px;
-            padding: 0.28rem 0.75rem; border-radius: 9999px;
+            padding: 0.28rem 0.75rem; border-radius: 9999px; white-space: nowrap;
             background: var(--badge-bg); color: var(--badge-text); border: 1px solid var(--border-color);
         }
         .hub-card.featured .hub-pill {
             background: rgba(14, 165, 233, 0.14); color: var(--accent-color); border-color: rgba(14, 165, 233, 0.3);
+        }
+        .hub-pill-audio {
+            display: inline-flex; align-items: center; gap: 0.3rem;
+            background: rgba(14, 165, 233, 0.12);
+            color: #0369a1;
+            border-color: rgba(14, 165, 233, 0.35);
+        }
+        .hub-pill-audio svg { flex-shrink: 0; }
+        body.dark-mode .hub-pill-audio {
+            background: rgba(56, 189, 248, 0.16);
+            color: #7dd3fc;
+            border-color: rgba(56, 189, 248, 0.4);
         }
 
         .hub-card h3 {
@@ -245,6 +262,27 @@
         .hub-card p {
             font-size: 0.94rem; color: var(--text-color); line-height: 1.6; margin-bottom: 1.4rem; flex-grow: 1;
         }
+        .hub-card p.has-feature-note {
+            margin-bottom: 0.95rem;
+        }
+        .hub-feature-note {
+            display: inline-flex; align-items: center; gap: 0.45rem;
+            font-size: 0.81rem; font-weight: 600; line-height: 1.35;
+            color: #0369a1;
+            background: rgba(14, 165, 233, 0.09);
+            border: 1px solid rgba(14, 165, 233, 0.28);
+            border-radius: 10px;
+            padding: 0.45rem 0.72rem;
+            margin-bottom: 1.15rem;
+            width: fit-content; max-width: 100%;
+        }
+        .hub-feature-note svg { flex-shrink: 0; }
+        body.dark-mode .hub-feature-note {
+            color: #7dd3fc;
+            background: rgba(56, 189, 248, 0.13);
+            border-color: rgba(56, 189, 248, 0.34);
+        }
+
         .hub-cta {
             display: inline-flex; align-items: center; gap: 0.45rem;
             font-weight: 600; font-size: 0.92rem; color: var(--accent-color);
@@ -294,7 +332,10 @@
             padding: 2.25rem; width: 92%; max-width: 560px; position: relative; max-height: 90vh; overflow-y: auto;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
         }
-        .close { position: absolute; top: 1.25rem; right: 1.5rem; font-size: 1.6rem; cursor: pointer; color: var(--secondary-color); }
+        .close {
+            position: absolute; top: 1.25rem; right: 1.5rem; font-size: 1.6rem; line-height: 1;
+            cursor: pointer; color: var(--secondary-color); background: none; border: none; padding: 0.15rem 0.35rem;
+        }
         .close:hover { color: var(--accent-color); }
         .modal-content h4 { font-size: 1.4rem; color: var(--primary-color); margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem; }
         .form-group { margin-bottom: 1.15rem; }
@@ -365,6 +406,7 @@
             .container { padding: 0 1rem; margin-top: -2.5rem; }
             .hub-card, .hub-card.featured { padding: 1.25rem; }
             .hub-card-top { flex-wrap: wrap; gap: 0.5rem; }
+            .hub-pills { justify-content: flex-start; }
             .modal-content { padding: 1.5rem 1.15rem; width: 95%; }
             .close { top: 0.85rem; right: 1rem; }
         }
@@ -382,7 +424,7 @@
         </a>
         <div class="nav-actions">
             <button type="button" class="header-btn" onclick="openModal('contactModal')">✉️ <span class="fr">Contact</span><span class="en">Contact</span></button>
-            <button type="button" class="header-btn" onclick="toggleLanguage()" id="langToggle">🇬🇧 EN</button>
+            <button type="button" class="header-btn" onclick="toggleLanguage()" id="langToggle" aria-label="Switch to English">🇬🇧 EN</button>
             <button type="button" class="header-btn" onclick="toggleDarkMode()" id="darkModeToggle" aria-label="Activer le mode sombre">🌙 Sombre</button>
         </div>
     </nav>
@@ -397,10 +439,10 @@
         </h2>
 
         <div class="welcome-box fr">
-            Bienvenue sur mon site internet ! Fort de <strong>25 ans d'expertise dans les infrastructures systèmes IT</strong> et de <strong>7 ans en direction de projets techniques</strong>, j'ai conçu cet espace pour vous présenter mon parcours ainsi que des outils interactifs dédiés au pilotage de projet. Commencez par mon portfolio ou mon tableau de bord projet ci-dessous, puis explorez les flashcards, le glossaire et le quizz :
+            Bienvenue sur mon site internet ! Fort de <strong>25 ans d'expertise dans les infrastructures systèmes IT</strong> et de <strong>7 ans en direction de projets techniques</strong>, j'ai conçu cet espace pour vous présenter mon parcours ainsi que des outils interactifs dédiés au pilotage de projet. Commencez par mon portfolio ou mon tableau de bord projet ci-dessous, puis explorez les flashcards (avec révision audio), le glossaire et le quizz :
         </div>
         <div class="welcome-box en">
-            Welcome to my website! With <strong>25 years of expertise in IT systems infrastructure</strong> and <strong>7 years in technical project management</strong>, I designed this hub to showcase my career alongside interactive project management tools. Start with my portfolio or project dashboard below, then explore the flashcards, glossary, and quiz:
+            Welcome to my website! With <strong>25 years of expertise in IT systems infrastructure</strong> and <strong>7 years in technical project management</strong>, I designed this hub to showcase my career alongside interactive project management tools. Start with my portfolio or project dashboard below, then explore the flashcards (with audio review), glossary, and quiz:
         </div>
     </header>
 
@@ -415,7 +457,9 @@
                 <a href="portfolio.html" class="hub-card featured">
                     <div class="hub-card-top">
                         <div class="hub-icon" aria-hidden="true">💼</div>
-                        <span class="hub-pill"><span class="fr">CV &amp; Réalisations</span><span class="en">Resume &amp; Cases</span></span>
+                        <div class="hub-pills">
+                            <span class="hub-pill"><span class="fr">CV &amp; Réalisations</span><span class="en">Resume &amp; Cases</span></span>
+                        </div>
                     </div>
                     <h3>
                         <span class="fr">Portfolio &amp; Parcours IT</span>
@@ -437,7 +481,9 @@
                 <a href="dashboard.html" class="hub-card featured">
                     <div class="hub-card-top">
                         <div class="hub-icon" aria-hidden="true">📊</div>
-                        <span class="hub-pill"><span class="fr">Pilotage &amp; KPI</span><span class="en">Control Tower</span></span>
+                        <div class="hub-pills">
+                            <span class="hub-pill"><span class="fr">Pilotage &amp; KPI</span><span class="en">Control Tower</span></span>
+                        </div>
                     </div>
                     <h3>
                         <span class="fr">Dashboard Projet (Control Tower)</span>
@@ -464,20 +510,40 @@
                 <a href="flashcards.html" class="hub-card">
                     <div class="hub-card-top">
                         <div class="hub-icon" aria-hidden="true">🃏</div>
-                        <span class="hub-pill"><span class="fr">32 Cartes &amp; Cours</span><span class="en">32 Study Cards</span></span>
+                        <div class="hub-pills">
+                            <span class="hub-pill hub-pill-audio">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                                </svg>
+                                <span class="fr">Audio</span>
+                                <span class="en">Audio</span>
+                            </span>
+                            <span class="hub-pill"><span class="fr">32 Cartes &amp; Cours</span><span class="en">32 Study Cards</span></span>
+                        </div>
                     </div>
                     <h3>
                         <span class="fr">Flashcards Méthodologiques</span>
                         <span class="en">Methodology Flashcards</span>
                     </h3>
-                    <p class="fr">
-                        Révisez 32 cartes et cours détaillés avec 11 schémas vectoriels sur les référentiels IT &amp; gestion de projet (Scrum, Kanban, SAFe, XP, PMI/PMBOK, EVM, ADKAR, ITIL 4, PRINCE2, Cycle en V, Waterfall, Hybride, PERT/CPM, DevOps, FinOps, Zero Trust et PRA/PCA) avec mode Flash Quiz.
+                    <p class="fr has-feature-note">
+                        Révisez 32 cartes et cours détaillés avec 11 schémas vectoriels sur les référentiels IT &amp; gestion de projet (Scrum, Kanban, SAFe, XP, PMI/PMBOK, EVM, ADKAR, ITIL 4, PRINCE2, Cycle en V, Waterfall, Hybride, PERT/CPM, DevOps, FinOps, Zero Trust et PRA/PCA), avec mode Flash Quiz et révision audio intégrée.
                     </p>
-                    <p class="en">
-                        Review 32 study cards and detailed chapters with 11 vector diagrams covering IT &amp; project frameworks (Scrum, Kanban, SAFe, XP, PMI/PMBOK, EVM, ADKAR, ITIL 4, PRINCE2, V-Model, Waterfall, Hybrid, PERT/CPM, DevOps, FinOps, Zero Trust, and DRP/BCP) with Flash Quiz mode.
+                    <p class="en has-feature-note">
+                        Review 32 study cards and detailed chapters with 11 vector diagrams covering IT &amp; project frameworks (Scrum, Kanban, SAFe, XP, PMI/PMBOK, EVM, ADKAR, ITIL 4, PRINCE2, V-Model, Waterfall, Hybrid, PERT/CPM, DevOps, FinOps, Zero Trust, and DRP/BCP), with Flash Quiz mode and built-in audio review.
                     </p>
+                    <div class="hub-feature-note">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                        </svg>
+                        <span class="fr">Nouveau : écoute vocale mains libres (sans MP3)</span>
+                        <span class="en">New: hands-free voice playback (no MP3 needed)</span>
+                    </div>
                     <div class="hub-cta">
-                        <span class="fr">Réviser avec les cartes</span><span class="en">Start revising</span>
+                        <span class="fr">Réviser ou écouter</span><span class="en">Revise or listen</span>
                         <span class="arrow">➔</span>
                     </div>
                 </a>
@@ -486,7 +552,9 @@
                 <a href="glossaire.html" class="hub-card">
                     <div class="hub-card-top">
                         <div class="hub-icon" aria-hidden="true">📖</div>
-                        <span class="hub-pill"><span class="fr">136 Définitions</span><span class="en">136 Terms</span></span>
+                        <div class="hub-pills">
+                            <span class="hub-pill"><span class="fr">136 Définitions</span><span class="en">136 Terms</span></span>
+                        </div>
                     </div>
                     <h3>
                         <span class="fr">Glossaire IT, Cloud &amp; IA</span>
@@ -508,7 +576,9 @@
                 <a href="quizz.html" class="hub-card">
                     <div class="hub-card-top">
                         <div class="hub-icon" aria-hidden="true">🎯</div>
-                        <span class="hub-pill"><span class="fr">120 Questions</span><span class="en">120 Questions</span></span>
+                        <div class="hub-pills">
+                            <span class="hub-pill"><span class="fr">120 Questions</span><span class="en">120 Questions</span></span>
+                        </div>
                     </div>
                     <h3>
                         <span class="fr">Quizz &amp; Évaluation IT</span>
@@ -548,10 +618,10 @@
     </main>
 
     <!-- MODALE CONTACT (Web3Forms) -->
-    <div id="contactModal" class="modal">
+    <div id="contactModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
         <div class="modal-content">
-            <span class="close" onclick="closeModal('contactModal')">&times;</span>
-            <h4><span class="fr">Me contacter</span><span class="en">Contact Me</span></h4>
+            <button type="button" class="close" onclick="closeModal('contactModal')" aria-label="Fermer">&times;</button>
+            <h4 id="contactModalTitle"><span class="fr">Me contacter</span><span class="en">Contact Me</span></h4>
             <form action="https://api.web3forms.com/submit" method="POST">
                 <input type="hidden" name="access_key" value="1ebea79c-c790-458b-8089-9d2670cc134e">
                 <div class="form-group">
@@ -571,7 +641,7 @@
     </div>
 
     <!-- Bouton Retour en haut -->
-    <button class="back-to-top" id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Retour en haut">
+    <button type="button" class="back-to-top" id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Retour en haut">
         ↑
     </button>
 
@@ -660,6 +730,15 @@
                 document.body.style.overflow = 'auto';
             }
         };
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                document.querySelectorAll('.modal.show').forEach(modal => {
+                    modal.classList.remove('show');
+                    document.body.style.overflow = 'auto';
+                });
+            }
+        });
 
         // --- BOUTON RETOUR EN HAUT ---
         window.addEventListener('scroll', () => {
