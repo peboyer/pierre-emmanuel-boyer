@@ -29,6 +29,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="common.css">
     <style>
         :root {
             --primary-color: #0f172a;
@@ -79,57 +80,6 @@
             flex-direction: column;
         }
         h1, h2, h3, h4, h5 { font-family: 'Poppins', sans-serif; overflow-wrap: break-word; }
-
-        /* Navigation Globale */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background-color: var(--nav-bg);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-        }
-        .nav-logo {
-            font-weight: 700;
-            color: white;
-            font-family: 'Poppins', sans-serif;
-            letter-spacing: 1px;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            flex-shrink: 0;
-        }
-        .nav-actions {
-            display: flex;
-            gap: 0.75rem;
-            align-items: center;
-        }
-        .header-btn {
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            cursor: pointer;
-            font-size: 0.85rem;
-            font-family: 'Inter', sans-serif;
-            font-weight: 500;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.45rem;
-            white-space: nowrap;
-        }
-        .header-btn:hover {
-            background: rgba(255, 255, 255, 0.2);
-            transform: scale(1.05);
-        }
 
         /* Header / Hero Global */
         header {
@@ -586,62 +536,10 @@
         .back-to-top.visible { opacity: 1; visibility: visible; }
         .back-to-top:hover { transform: translateY(-5px); background-color: var(--primary-color); }
 
-        /* Pied de page Global Unifié */
-        footer {
-            text-align: center;
-            padding: 2.25rem 1.5rem;
-            background: var(--header-bg);
-            color: rgba(255, 255, 255, 0.78);
-            font-size: 0.9rem;
-            margin-top: auto;
-        }
-        footer p {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: center;
-            gap: 0.35rem 0.5rem;
-            line-height: 1.5;
-        }
-        .footer-map-link {
-            color: #38bdf8;
-            text-decoration: none;
-            border-bottom: 1px dotted rgba(56, 189, 248, 0.55);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            padding: 0.15rem 0.1rem;
-            transition: color 0.2s ease, border-color 0.2s ease;
-        }
-        .footer-map-link:hover, .footer-map-link:focus-visible {
-            color: #ffffff;
-            border-bottom-color: #ffffff;
-        }
-
         /* ========================================== */
         /* OPTIMISATION MOBILE & TABLETTE             */
         /* ========================================== */
         @media (max-width: 768px) {
-            nav { padding: 0.75rem 1rem; gap: 0.5rem; }
-            .nav-actions {
-                display: flex;
-                flex: 1;
-                min-width: 0;
-                justify-content: flex-start;
-                gap: 0.4rem;
-                overflow-x: auto;
-                padding-bottom: 2px;
-                -webkit-overflow-scrolling: touch;
-                scrollbar-width: none;
-            }
-            .nav-actions::-webkit-scrollbar { display: none; }
-            .nav-actions .header-btn {
-                display: inline-flex !important;
-                white-space: nowrap;
-                padding: 0.4rem 0.75rem;
-                font-size: 0.8rem;
-                flex-shrink: 0;
-            }
             header { padding: 3rem 1rem 4rem; }
             header h1 { font-size: 2.1rem; }
             header p { font-size: 1rem; }
@@ -658,7 +556,6 @@
             .filter-bar::-webkit-scrollbar { display: none; }
             .filter-btn { white-space: nowrap; flex-shrink: 0; }
             .back-to-top { bottom: 1.25rem; left: 1.25rem; width: 52px; height: 52px; font-size: 1.3rem; }
-            footer { padding: 2rem 1rem 4.25rem; }
         }
 
         @media (max-width: 480px) {
@@ -686,22 +583,8 @@
 </head>
 <body>
     <!-- NAVIGATION GLOBALE -->
-    <nav>
-        <a href="index.html" class="nav-logo" aria-label="Accueil">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                <polyline points="9 22 9 12 15 12 15 22"></polyline>
-            </svg>
-        </a>
-        <div class="nav-actions">
-            <a href="portfolio.html" class="header-btn">⬅️ <span class="fr">Portfolio</span><span class="en">Portfolio</span></a>
-            <a href="flashcards.html" class="header-btn">🃏 <span class="fr">Flashcards</span><span class="en">Flashcards</span></a>
-            <a href="quizz.html" class="header-btn">🎯 <span class="fr">Quizz</span><span class="en">Quiz</span></a>
-            <a href="dashboard.html" class="header-btn">📊 <span class="fr">Dashboard</span><span class="en">Dashboard</span></a>
-            <button type="button" class="header-btn" onclick="toggleLanguage()" id="langToggle" aria-label="Changer de langue">🇬🇧 EN</button>
-            <button type="button" class="header-btn" onclick="toggleDarkMode()" id="darkModeToggle" aria-label="Basculer le mode sombre">🌙 Sombre</button>
-        </div>
-    </nav>
+    <nav id="site-nav"></nav>
+    <script src="common.js"></script>
 
     <!-- HEADER / HERO GLOBAL -->
     <header>
@@ -757,15 +640,7 @@
     </button>
 
     <!-- PIED DE PAGE UNIFIÉ -->
-    <footer>
-        <p>&copy; 2026 Pierre-Emmanuel Boyer.
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Magny-les-Hameaux%2C+78114%2C+France" target="_blank" rel="noopener noreferrer" class="footer-map-link" title="Localiser Magny-les-Hameaux sur Google Maps">
-                <span aria-hidden="true">📍</span>
-                <span class="fr">Magny-les-Hameaux, Île-de-France</span>
-                <span class="en">Magny-les-Hameaux, Île-de-France, France</span>
-            </a>
-        </p>
-    </footer>
+    <footer id="site-footer"></footer>
 
     <script>
         const CATEGORIES_DATA = [{"id": "ia", "icon": "🤖", "color": "#8b5cf6", "isNew": false, "fr": "Intelligence Artificielle & Data Science", "en": "Artificial Intelligence & Data Science"}, {"id": "systemes", "icon": "🖥️", "color": "#0284c7", "isNew": false, "fr": "Systèmes & Virtualisation", "en": "Systems & Virtualization"}, {"id": "reseau", "icon": "🌐", "color": "#0d9488", "isNew": false, "fr": "Réseaux & Télécoms", "en": "Networking & Telecoms"}, {"id": "cloud", "icon": "☁️", "color": "#2563eb", "isNew": false, "fr": "Cloud & Hybridation", "en": "Cloud & Hybrid Infrastructure"}, {"id": "cyber", "icon": "🛡️", "color": "#dc2626", "isNew": false, "fr": "Cybersécurité & IAM", "en": "Cybersecurity & IAM"}, {"id": "projet", "icon": "📊", "color": "#d97706", "isNew": false, "fr": "Gestion de Projet & Agilité", "en": "Project Management & Agility"}, {"id": "itsm", "icon": "⚙️", "color": "#059669", "isNew": false, "fr": "ITSM & Exploitation (ITIL)", "en": "ITSM & Operations (ITIL)"}, {"id": "workplace", "icon": "💻", "color": "#4f46e5", "isNew": false, "fr": "Poste de Travail & Mobilité", "en": "Modern Workplace & Mobility"}, {"id": "devops", "icon": "🚀", "color": "#e11d48", "isNew": false, "fr": "DevOps & CI/CD", "en": "DevOps & CI/CD"}, {"id": "finops", "icon": "💰", "color": "#16a34a", "isNew": true, "fr": "FinOps, Licensing & Achats IT", "en": "FinOps, Licensing & IT Procurement"}, {"id": "grc", "icon": "⚖️", "color": "#7c3aed", "isNew": true, "fr": "Conformité, Réglementation & GRC", "en": "Compliance, Regulation & GRC"}, {"id": "greenit", "icon": "🌱", "color": "#15803d", "isNew": true, "fr": "Green IT & Numérique Responsable", "en": "Green IT & Sustainable Digital"}, {"id": "data", "icon": "🗄️", "color": "#0369a1", "isNew": true, "fr": "Bases de Données, Data & Middleware", "en": "Databases, Data & Middleware"}, {"id": "sre", "icon": "📈", "color": "#ea580c", "isNew": true, "fr": "Observabilité & SRE", "en": "Observability & SRE"}, {"id": "archi", "icon": "🏛️", "color": "#475569", "isNew": true, "fr": "Architecture & Urbanisation SI", "en": "Enterprise Architecture & IS Urbanization"}];
@@ -827,29 +702,9 @@
         const catMap = Object.fromEntries(CATEGORIES_DATA.map(c => [c.id, c]));
 
         // Synchronisation du thème global (body.dark-mode comme sur le reste du site)
-        function updateDarkModeButton() {
-            const isDark = document.body.classList.contains('dark-mode');
-            const t = I18N[currentLang];
-            const btn = document.getElementById('darkModeToggle');
-            if (btn) btn.textContent = isDark ? t.theme_light : t.theme_dark;
-        }
 
-        function toggleDarkMode() {
-            document.body.classList.toggle('dark-mode');
-            const isDark = document.body.classList.contains('dark-mode');
-            localStorage.setItem('theme', isDark ? 'dark' : 'light');
-            updateDarkModeButton();
-        }
 
-        if (localStorage.getItem('theme') === 'dark') {
-            document.body.classList.add('dark-mode');
-        }
 
-        function toggleLanguage() {
-            currentLang = currentLang === 'fr' ? 'en' : 'fr';
-            localStorage.setItem('lang', currentLang);
-            renderAll();
-        }
 
         function normalizeStr(str) {
             return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -1029,8 +884,6 @@
                 if (t[key]) el.textContent = t[key];
             });
             document.getElementById('searchInput').placeholder = t.search_placeholder;
-            document.getElementById('langToggle').textContent = t.lang_btn;
-            updateDarkModeButton();
         }
 
         function renderAll() {
@@ -1050,6 +903,8 @@
             document.getElementById('newOnlyToggle').classList.remove('active');
             renderAll();
         }
+
+        document.addEventListener('langchange', e => { currentLang = e.detail; renderAll(); });
 
         // Event Listeners
         const searchInput = document.getElementById('searchInput');

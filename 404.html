@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>Erreur 404 - Page introuvable | Pierre-Emmanuel Boyer</title>
-    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <script defer data-domain="pierre-emmanuel-boyer.fr" src="https://plausible.io/js/script.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/common.css">
     <style>
         :root {
             --primary-color: #0f172a; --accent-color: #0ea5e9;
@@ -32,24 +33,6 @@
         p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 3rem auto; opacity: 0.9; }
         .btn { background-color: var(--accent-color); color: white; padding: 1rem 2.5rem; border-radius: 9999px; text-decoration: none; font-weight: 600; transition: all 0.3s; display: inline-flex; align-items: center; gap: 0.5rem; }
         .btn:hover { transform: translateY(-3px); background-color: #0284c7; box-shadow: 0 10px 20px rgba(14, 165, 233, 0.3); }
-    
-        footer {
-            text-align: center; padding: 2.25rem 1.5rem; background: var(--header-bg);
-            color: rgba(255, 255, 255, 0.78); font-size: 0.9rem; margin-top: auto;
-        }
-        footer p {
-            display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-            gap: 0.35rem 0.5rem; line-height: 1.5;
-        }
-        .footer-map-link {
-            color: #38bdf8; text-decoration: none;
-            border-bottom: 1px dotted rgba(56, 189, 248, 0.55);
-            display: inline-flex; align-items: center; gap: 0.3rem;
-            padding: 0.15rem 0.1rem; transition: color 0.2s ease, border-color 0.2s ease;
-        }
-        .footer-map-link:hover, .footer-map-link:focus-visible {
-            color: #ffffff; border-bottom-color: #ffffff;
-        }
         @media (max-width: 768px) {
             header { padding: 4rem 1.25rem; }
             h1 { font-size: 5.25rem; }
@@ -60,29 +43,18 @@
     </style>
 </head>
 <body>
+    <nav id="site-nav"></nav>
+    <script src="/common.js"></script>
     <header>
         <h1>404</h1>
         <h2>Infrastructure introuvable</h2>
         <p>Le serveur n'a pas pu trouver la page que vous cherchez. La route réseau a probablement changé ou le service a été décommissionné.</p>
-        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;"><a href="index.html" class="btn">🏠 Revenir à l'Accueil</a><a href="portfolio.html" class="btn" style="background-color:#334155;">💼 Voir le Portfolio</a></div>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;"><a href="/index.html" class="btn">🏠 Revenir à l'Accueil</a><a href="/portfolio.html" class="btn" style="background-color:#334155;">💼 Voir le Portfolio</a></div>
     </header>
     
     <!-- PIED DE PAGE -->
-    <footer>
-        <p>&copy; 2026 Pierre-Emmanuel Boyer.
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Magny-les-Hameaux%2C+78114%2C+France" target="_blank" rel="noopener noreferrer" class="footer-map-link" title="Localiser Magny-les-Hameaux sur Google Maps">
-                <span aria-hidden="true">📍</span>
-                <span class="fr">Magny-les-Hameaux, Île-de-France</span>
-                <span class="en">Magny-les-Hameaux, Île-de-France, France</span>
-            </a>
-        </p>
-    </footer>
+    <footer id="site-footer"></footer>
 
-    <script>
-        if (localStorage.getItem('lang') === 'en') { document.documentElement.setAttribute('lang', 'en'); }
-        if (localStorage.getItem('theme') === 'dark') {
-            document.body.classList.add('dark-mode');
-        }
-    </script>
+    
 </body>
 </html>

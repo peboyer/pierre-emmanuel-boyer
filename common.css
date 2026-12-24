@@ -1,0 +1,43 @@
+/* Styles communs : menu, pied de page, langue, thème, clavier */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --primary-color: #0f172a; --secondary-color: #334155; --accent-color: #0ea5e9; --bg-color: #f8fafc; --text-color: #334155; --card-bg: #ffffff; --border-color: #e2e8f0; --badge-bg: #f1f5f9; --badge-text: #475569; --header-bg: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); --nav-bg: rgba(15, 23, 42, 0.95); }
+body.dark-mode { --primary-color: #38bdf8; --secondary-color: #94a3b8; --accent-color: #0ea5e9; --bg-color: #0f172a; --text-color: #cbd5e1; --card-bg: #1e293b; --border-color: #334155; --badge-bg: #334155; --badge-text: #e2e8f0; --header-bg: linear-gradient(135deg, #020617 0%, #0f172a 100%); --nav-bg: rgba(2, 6, 23, 0.95); }
+html[lang="fr"] .en { display: none !important; }
+html[lang="en"] .fr { display: none !important; }
+
+/* Menu */
+#site-nav { position: sticky; top: 0; z-index: 1000; width: 100%; background-color: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 0.85rem 2rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12); }
+.nav-logo { color: #fff; display: inline-flex; align-items: center; padding: 0.4rem; flex-shrink: 0; transition: color 0.2s ease; }
+.nav-logo:hover { color: var(--accent-color); }
+.nav-center { display: flex; flex-direction: column; align-items: center; gap: 0.55rem; min-width: 0; }
+.nav-row { display: flex; list-style: none; align-items: center; justify-content: center; gap: 0.7rem; }
+.nav-row-top { gap: 1.75rem; }
+.nav-row-top a { color: #fff; text-decoration: none; font: 500 0.95rem 'Inter', sans-serif; white-space: nowrap; }
+.nav-row-top a:hover { color: var(--accent-color); }
+.nav-row-top + .nav-row { padding-top: 0.45rem; border-top: 1px solid rgba(255,255,255,0.12); }
+.nav-tools a { color: #e2e8f0; text-decoration: none; font: 600 0.85rem 'Inter', sans-serif; background: rgba(14,165,233,0.15); border: 1px solid rgba(14,165,233,0.35); padding: 0.3rem 0.9rem; border-radius: 9999px; white-space: nowrap; display: inline-flex; gap: 0.35rem; transition: background 0.2s ease; }
+.nav-tools a:hover, .nav-tools a[aria-current="page"] { background: var(--accent-color); color: #fff; border-color: var(--accent-color); }
+.nav-actions { display: flex; gap: 0.6rem; align-items: center; flex-shrink: 0; }
+.header-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; padding: 0.5rem 1rem; border-radius: 20px; cursor: pointer; font: 500 0.85rem 'Inter', sans-serif; white-space: nowrap; display: inline-flex; align-items: center; gap: 0.4rem; transition: background 0.2s ease; }
+.header-btn:hover { background: rgba(255,255,255,0.2); }
+@media (max-width: 1000px) {
+  #site-nav { padding: 0.65rem 0.9rem; flex-wrap: wrap; }
+  .nav-center { order: 3; width: 100%; gap: 0.45rem; }
+  .nav-row { width: 100%; justify-content: flex-start; overflow-x: auto; gap: 0.45rem; padding-bottom: 2px; scrollbar-width: none; }
+  .nav-row li { flex-shrink: 0; }
+  .nav-row-top a { display: inline-block; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); padding: 0.3rem 0.8rem; border-radius: 9999px; font-size: 0.8rem; }
+  .nav-tools a, .header-btn { padding: 0.35rem 0.75rem; font-size: 0.8rem; }
+}
+
+/* Pied de page */
+#site-footer { width: 100%; text-align: center; padding: 2.25rem 1.5rem; background: var(--header-bg); color: rgba(255,255,255,0.78); font-size: 0.9rem; margin-top: auto; }
+#site-footer p { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.35rem 0.5rem; line-height: 1.5; }
+.footer-map-link { color: #38bdf8; text-decoration: none; border-bottom: 1px dotted rgba(56,189,248,0.55); display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.15rem 0.1rem; }
+.footer-map-link:hover, .footer-map-link:focus-visible { color: #fff; border-bottom-color: #fff; }
+@media (max-width: 768px) { #site-footer { padding: 2rem 1rem 4.25rem; } }
+
+/* Clavier */
+:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; }
+/* le contour doit rester visible sur une carte retournée */
+.flashcard:focus-visible, .case-card:focus-visible { outline: 3px solid #38bdf8; outline-offset: 4px; border-radius: 16px; }
+@media print { #site-nav { display: none; } }

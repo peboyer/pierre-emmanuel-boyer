@@ -6,7 +6,7 @@
     <title>Portfolio & Parcours IT — Pierre-Emmanuel Boyer (Chef de Projet Infra)</title>
     
     <!-- SEO & Open Graph Tags -->
-    <meta name="description" content="Parcours de Pierre-Emmanuel Boyer, Chef de Projet Infrastructures IT : expériences BoursoBank et Ubisoft, projets Windows Hello for Business, Office 365 et WeRo, Azure, M365, MDM et CV PDF.">
+    <meta name="description" content="Parcours de Pierre-Emmanuel Boyer, Chef de Projet Infrastructures IT : expériences BoursoBank et Ubisoft, projets Windows Hello for Business, Office 365 et Wero, Azure, M365, MDM et CV PDF.">
     <meta name="author" content="Pierre-Emmanuel Boyer">
     <link rel="canonical" href="https://www.pierre-emmanuel-boyer.fr/portfolio.html">
     <meta property="og:title" content="Portfolio & Parcours IT — Pierre-Emmanuel Boyer">
@@ -24,7 +24,7 @@
       "jobTitle": "Chef de Projet Infrastructures IT",
       "description": "Chef de Projet Infrastructures IT avec 25 ans d'expertise en administration des infrastructures systèmes IT, support utilisateur et direction de projets techniques internationaux.",
       "url": "https://www.pierre-emmanuel-boyer.fr/",
-      "image": "https://www.pierre-emmanuel-boyer.fr/photo.jpg",
+      "image": "https://www.pierre-emmanuel-boyer.fr/Photo.jpg",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Magny-les-Hameaux",
@@ -74,6 +74,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
     
+    <link rel="stylesheet" href="common.css">
     <style>
         :root {
             --primary-color: #0f172a;
@@ -124,59 +125,6 @@
         a:focus-visible, button:focus-visible {
             outline: 2px dashed var(--accent-color); outline-offset: 4px; border-radius: 4px;
         }
-
-        /* Navigation fixe sur 2 niveaux */
-        nav {
-            position: sticky; top: 0; z-index: 1000;
-            background-color: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-            padding: 0.85rem 2rem; display: flex; justify-content: space-between; align-items: center;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-        }
-        .nav-logo {
-            font-weight: 700; color: white; font-family: 'Poppins', sans-serif;
-            letter-spacing: 1px; text-decoration: none; display: inline-flex; align-items: center;
-            padding: 0.4rem;
-        }
-        .nav-center {
-            display: flex; flex-direction: column; align-items: center; gap: 0.55rem;
-        }
-        .nav-row {
-            display: flex; list-style: none; align-items: center; justify-content: center;
-        }
-        .nav-row-top {
-            gap: 1.75rem;
-        }
-        .nav-row-top a {
-            color: #ffffff; text-decoration: none; font-weight: 500; font-size: 0.95rem;
-            transition: color 0.2s ease; letter-spacing: 0.4px; white-space: nowrap;
-        }
-        .nav-row-top a:hover, .nav-row-top a:focus { color: var(--accent-color); }
-
-        .nav-row-bottom {
-            gap: 0.85rem;
-            padding-top: 0.45rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.12);
-        }
-        .nav-row-bottom a {
-            color: #e2e8f0; text-decoration: none; font-weight: 600; font-size: 0.85rem;
-            background: rgba(14, 165, 233, 0.15); border: 1px solid rgba(14, 165, 233, 0.35);
-            padding: 0.3rem 0.9rem; border-radius: 9999px; transition: all 0.2s ease;
-            white-space: nowrap; display: inline-flex; align-items: center; gap: 0.35rem;
-        }
-        .nav-row-bottom a:hover, .nav-row-bottom a:focus {
-            background: var(--accent-color); color: #ffffff; border-color: var(--accent-color);
-            transform: translateY(-2px);
-        }
-
-        .nav-actions { display: flex; gap: 0.75rem; align-items: center; }
-
-        .header-btn {
-            background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2);
-            color: white; padding: 0.5rem 1rem; border-radius: 20px; cursor: pointer;
-            font-size: 0.85rem; font-family: 'Inter', sans-serif; font-weight: 500; transition: all 0.3s ease;
-            white-space: nowrap;
-        }
-        .header-btn:hover { background: rgba(255, 255, 255, 0.2); transform: scale(1.05); }
 
         /* Header */
         header {
@@ -368,69 +316,10 @@
         .back-to-top.visible { opacity: 1; visibility: visible; }
         .back-to-top:hover { transform: translateY(-5px); background-color: var(--primary-color); }
 
-        /* Pied de page */
-        footer {
-            text-align: center; padding: 2.25rem 1.5rem; background: var(--header-bg);
-            color: rgba(255, 255, 255, 0.78); font-size: 0.9rem; margin-top: auto;
-        }
-        footer p {
-            display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-            gap: 0.35rem 0.5rem; line-height: 1.5;
-        }
-        .footer-map-link {
-            color: #38bdf8; text-decoration: none;
-            border-bottom: 1px dotted rgba(56, 189, 248, 0.55);
-            display: inline-flex; align-items: center; gap: 0.3rem;
-            padding: 0.15rem 0.1rem; transition: color 0.2s ease, border-color 0.2s ease;
-        }
-        .footer-map-link:hover, .footer-map-link:focus-visible {
-            color: #ffffff; border-bottom-color: #ffffff;
-        }
-
         /* ========================================== */
         /* OPTIMISATION MOBILE & TABLETTE             */
         /* ========================================== */
         @media (max-width: 950px) {
-            nav {
-                padding: 0.75rem 1rem;
-                flex-wrap: wrap;
-                gap: 0.5rem;
-            }
-            .nav-center {
-                order: 3;
-                width: 100%;
-                gap: 0.45rem;
-                padding-top: 0.5rem;
-                border-top: 1px solid rgba(255, 255, 255, 0.12);
-            }
-            .nav-row {
-                width: 100%;
-                justify-content: flex-start;
-                overflow-x: auto;
-                gap: 0.45rem;
-                padding-bottom: 2px;
-                -webkit-overflow-scrolling: touch;
-                scrollbar-width: none;
-            }
-            .nav-row::-webkit-scrollbar { display: none; }
-            .nav-row li { flex-shrink: 0; }
-            .nav-row-top a {
-                display: inline-block;
-                background: rgba(255, 255, 255, 0.08);
-                border: 1px solid rgba(255, 255, 255, 0.15);
-                padding: 0.3rem 0.8rem;
-                border-radius: 9999px;
-                font-size: 0.8rem;
-            }
-            .nav-row-bottom {
-                border-top: none;
-                padding-top: 0;
-            }
-            .nav-row-bottom a {
-                padding: 0.3rem 0.8rem;
-                font-size: 0.8rem;
-            }
-            .header-btn { padding: 0.4rem 0.8rem; font-size: 0.8rem; }
             section { scroll-margin-top: 10.5rem; }
         }
 
@@ -468,7 +357,6 @@
             .modal-content { padding: 1.5rem; width: 94%; }
             .fab { bottom: 1.25rem; right: 1.25rem; width: 52px; height: 52px; font-size: 1.3rem; }
             .back-to-top { bottom: 1.25rem; left: 1.25rem; width: 52px; height: 52px; font-size: 1.3rem; }
-            footer { padding: 2rem 1rem 4.25rem; }
         }
 
         @media (max-width: 480px) {
@@ -497,43 +385,12 @@
 <body>
 
     <!-- NAVIGATION SUR 2 LIGNES -->
-    <nav>
-        <a href="index.html" class="nav-logo" aria-label="Accueil">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                <polyline points="9 22 9 12 15 12 15 22"></polyline>
-            </svg>
-        </a>
-
-        <div class="nav-center">
-            <!-- Ligne supérieure : Sections du Portfolio -->
-            <ul class="nav-row nav-row-top">
-                <li><a href="portfolio.html#summary"><span class="fr">Profil</span><span class="en">Profile</span></a></li>
-                <li><a href="portfolio.html#skills"><span class="fr">Compétences</span><span class="en">Skills</span></a></li>
-                <li><a href="portfolio.html#case-studies"><span class="fr">Projets</span><span class="en">Projects</span></a></li>
-                <li><a href="portfolio.html#experiences"><span class="fr">Expériences</span><span class="en">Experience</span></a></li>
-                <li><a href="portfolio.html#education"><span class="fr">Formations</span><span class="en">Education</span></a></li>
-            </ul>
-            <!-- Ligne inférieure : Outils Interactifs -->
-            <ul class="nav-row nav-row-bottom">
-                <li><a href="flashcards.html">🃏 <span class="fr">Flashcards</span><span class="en">Flashcards</span></a></li>
-                <li><a href="quizz.html">🎯 <span class="fr">Quizz IT</span><span class="en">IT Quiz</span></a></li>
-                <li><a href="glossaire.html">📖 <span class="fr">Glossaire</span><span class="en">Glossary</span></a></li>
-                <li><a href="dashboard.html">📊 <span class="fr">Dashboard</span><span class="en">Dashboard</span></a></li>
-            </ul>
-        </div>
-
-        <div class="nav-actions">
-            <!-- Bouton Langue -->
-            <button class="header-btn" onclick="toggleLanguage()" id="langToggle">🇬🇧 EN</button>
-            <!-- Bouton Mode Sombre -->
-            <button class="header-btn" onclick="toggleDarkMode()" id="darkModeToggle" aria-label="Activer le mode sombre">🌙 Sombre</button>
-        </div>
-    </nav>
+    <nav id="site-nav"></nav>
+    <script src="common.js"></script>
 
     <!-- HEADER -->
     <header>
-        <img src="photo.jpg" alt="Photo de profil de Pierre-Emmanuel Boyer" class="profile-photo" id="profile-img">
+        <img src="Photo.jpg" alt="Photo de profil de Pierre-Emmanuel Boyer" class="profile-photo" id="profile-img">
         <h1 class="reveal">Pierre-Emmanuel Boyer</h1>
         <h2 class="reveal">
             <span class="fr">Chef de Projet Infrastructures IT</span>
@@ -680,7 +537,7 @@
                 </div>
 
                 <div class="case-card" onclick="openModal('modalWeRo')">
-                    <h4>Projet Européen WeRo</h4>
+                    <h4>Projet Européen Wero</h4>
                     <p>
                         <span class="fr">Architecture et mise à disposition rapide des environnements de paiement.</span>
                         <span class="en">Architecture and rapid provisioning of payment environments.</span>
@@ -726,7 +583,7 @@
                             
                             <p class="section-title" style="margin-bottom: 1rem;">Exemples de projets réalisés :</p>
                             <ul>
-                                <li><strong>Projet WeRo</strong>
+                                <li><strong>Projet Wero</strong>
                                     <ul>
                                         <li>Objectifs : Préparation et déploiement de tous les environnements techniques (serveurs, bases de données, flux réseaux).</li>
                                         <li>Résultats : Mise à disposition des environnements techniques aux équipes de développement dans le respect du planning initial</li>
@@ -735,7 +592,7 @@
                                 <li><strong>Sécurité CRM</strong>
                                     <ul>
                                         <li>Objectifs : Mise en place de la micro-segmentation pour améliorer la sécurité d'une application critique.</li>
-                                        <li>Résultats : Audit des flux réseaux puis mise en place de la micro-segmentation sur le CRM via le logiciel open source Netbox avant le décommissionnement des règles de firewall</li>
+                                        <li>Résultats : Audit des flux réseaux puis mise en place de la micro-segmentation sur le CRM via le logiciel open source NetBox avant le décommissionnement des règles de firewall</li>
                                     </ul>
                                 </li>
                                 <li><strong>Déploiement d’une solution unique de PAM (Privileged Access Management)</strong>
@@ -752,7 +609,7 @@
                                 </li>
                             </ul>
                             <div class="env-box">
-                                <strong>Environnement :</strong> Office 365, Windows Server 2016-2019 (Active Directory, GPO, DNS, DHCP, DFS, SSO), Linux, Powershell, PKI, MFA, Microsoft Azure, SCCM, Intune, VMWare Vsphere, Jira, Confluence, Device42, IronPort, Netbox.
+                                <strong>Environnement :</strong> Office 365, Windows Server 2016-2019 (Active Directory, GPO, DNS, DHCP, DFS, SSO), Linux, Powershell, PKI, MFA, Microsoft Azure, SCCM, Intune, VMWare Vsphere, Jira, Confluence, Device42, IronPort, NetBox.
                             </div>
                         </div>
 
@@ -761,7 +618,7 @@
                             
                             <p class="section-title" style="margin-bottom: 1rem;">Examples of completed projects:</p>
                             <ul>
-                                <li><strong>WeRo Project</strong>
+                                <li><strong>Wero Project</strong>
                                     <ul>
                                         <li>Objectives: Preparation and deployment of all technical environments (servers, databases, network flows).</li>
                                         <li>Results: Provision of technical environments to development teams in compliance with the initial schedule.</li>
@@ -770,7 +627,7 @@
                                 <li><strong>CRM Security</strong>
                                     <ul>
                                         <li>Objectives: Implementation of micro-segmentation to improve the security of a critical application.</li>
-                                        <li>Results: Network flow audit then implementation of micro-segmentation on the CRM via the open source software Netbox before decommissioning firewall rules.</li>
+                                        <li>Results: Network flow audit then implementation of micro-segmentation on the CRM via the open source software NetBox before decommissioning firewall rules.</li>
                                     </ul>
                                 </li>
                                 <li><strong>Deployment of a unified PAM (Privileged Access Management) solution</strong>
@@ -787,7 +644,7 @@
                                 </li>
                             </ul>
                             <div class="env-box">
-                                <strong>Environment:</strong> Office 365, Windows Server 2016-2019 (Active Directory, GPO, DNS, DHCP, DFS, SSO), Linux, Powershell, PKI, MFA, Microsoft Azure, SCCM, Intune, VMWare Vsphere, Jira, Confluence, Device42, IronPort, Netbox.
+                                <strong>Environment:</strong> Office 365, Windows Server 2016-2019 (Active Directory, GPO, DNS, DHCP, DFS, SSO), Linux, Powershell, PKI, MFA, Microsoft Azure, SCCM, Intune, VMWare Vsphere, Jira, Confluence, Device42, IronPort, NetBox.
                             </div>
                         </div>
                     </div>
@@ -1573,14 +1430,14 @@
         </div>
     </div>
 
-    <!-- Modal Projet 3 : WeRo -->
+    <!-- Modal Projet 3 : Wero -->
     <div id="modalWeRo" class="modal">
         <div class="modal-content">
             <span class="close" onclick="closeModal('modalWeRo')">&times;</span>
-            <h4>Projet Européen WeRo</h4>
+            <h4>Projet Européen Wero</h4>
             <div class="modal-section fr">
                 <h5>Contexte</h5>
-                <p>Lancement stratégique par BoursoBank de la nouvelle application de paiement européen (WeRo).</p>
+                <p>Intégration stratégique par BoursoBank de Wero, la solution de paiement européenne.</p>
             </div>
             <div class="modal-section fr">
                 <h5>Le Défi Technique</h5>
@@ -1596,7 +1453,7 @@
             </div>
             <div class="modal-section en">
                 <h5>Context & Challenge</h5>
-                <p>Strategic launch of the new European payment application (WeRo). The challenge was building and deploying all technical environments from scratch within a strict 6-month timeframe.</p>
+                <p>Strategic integration of Wero, the European payment solution, by BoursoBank. The challenge was building and deploying all technical environments from scratch within a strict 6-month timeframe.</p>
             </div>
             <div class="modal-section en">
                 <h5>Results</h5>
@@ -1621,79 +1478,18 @@
     <!-- PIED DE PAGE                               -->
     <!-- ========================================== -->
     <!-- PIED DE PAGE -->
-    <footer>
-        <p>&copy; 2026 Pierre-Emmanuel Boyer.
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Magny-les-Hameaux%2C+78114%2C+France" target="_blank" rel="noopener noreferrer" class="footer-map-link" title="Localiser Magny-les-Hameaux sur Google Maps">
-                <span aria-hidden="true">📍</span>
-                <span class="fr">Magny-les-Hameaux, Île-de-France</span>
-                <span class="en">Magny-les-Hameaux, Île-de-France, France</span>
-            </a>
-        </p>
-    </footer>
+    <footer id="site-footer"></footer>
 
     <!-- ========================================== -->
     <!-- SCRIPTS JAVASCRIPT                         -->
     <!-- ========================================== -->
     <script>
         // --- GESTION DU MULTILINGUISME (AVEC MÉMORISATION) ---
-        function updateDarkModeButtonLabel() {
-            const btn = document.getElementById('darkModeToggle');
-            if (!btn) return;
-            const isDark = document.body.classList.contains('dark-mode');
-            const isEn = document.documentElement.getAttribute('lang') === 'en';
-            if (isDark) {
-                btn.innerHTML = isEn ? '☀️ Light' : '☀️ Clair';
-                btn.setAttribute('aria-label', isEn ? 'Disable dark mode' : 'Désactiver le mode sombre');
-            } else {
-                btn.innerHTML = isEn ? '🌙 Dark' : '🌙 Sombre';
-                btn.setAttribute('aria-label', isEn ? 'Enable dark mode' : 'Activer le mode sombre');
-            }
-        }
 
-        function applyLanguage(lang) {
-            const targetLang = (lang === 'en') ? 'en' : 'fr';
-            document.documentElement.setAttribute('lang', targetLang);
-            localStorage.setItem('lang', targetLang);
 
-            const langBtn = document.getElementById('langToggle');
-            if (langBtn) {
-                langBtn.innerHTML = targetLang === 'en' ? '🇫🇷 FR' : '🇬🇧 EN';
-                langBtn.setAttribute('aria-label', targetLang === 'en' ? 'Passer en français' : 'Switch to English');
-            }
-
-            document.querySelectorAll('[data-placeholder-fr]').forEach(el => {
-                const ph = el.getAttribute(targetLang === 'en' ? 'data-placeholder-en' : 'data-placeholder-fr');
-                if (ph) el.setAttribute('placeholder', ph);
-            });
-
-            updateDarkModeButtonLabel();
-        }
-
-        function toggleLanguage() {
-            const currentLang = document.documentElement.getAttribute('lang');
-            const nextLang = currentLang === 'fr' ? 'en' : 'fr';
-            applyLanguage(nextLang);
-            if (window.plausible) plausible('Switch Language', {props: {to: nextLang}});
-        }
 
         // --- GESTION DU MODE SOMBRE (AVEC MÉMORISATION) ---
-        function toggleDarkMode() {
-            document.body.classList.toggle('dark-mode');
-            const isDark = document.body.classList.contains('dark-mode');
-            localStorage.setItem('theme', isDark ? 'dark' : 'light');
-            updateDarkModeButtonLabel();
-        }
 
-        // Restauration des préférences (Thème & Langue) au chargement
-        if (localStorage.getItem('theme') === 'dark') {
-            document.body.classList.add('dark-mode');
-        }
-        const savedLang = localStorage.getItem('lang');
-        if (savedLang === 'en' || savedLang === 'fr') {
-            applyLanguage(savedLang);
-        } else {
-            updateDarkModeButtonLabel();
-        }
 
         // --- GESTION DES MODALES ---
         function openModal(modalId) {
