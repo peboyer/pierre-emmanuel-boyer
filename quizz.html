@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quizz & Évaluation IT — 120 Questions Scrum, PMP, ITIL 4, PRINCE2 & IA</title>
-    <meta name="description" content="Simulateur d'évaluation IT de 120 questions filtrables par domaine (Agile & Scrum, PMI/PMBOK, ITIL 4, Cycle en V/Waterfall, PRINCE2, Infra, IA & AIOps) avec suivi du record personnel.">
+    <title>Quizz & Évaluation IT — 170 Questions Scrum, PMP, ITIL 4, PRINCE2 & IA</title>
+    <meta name="description" content="Simulateur d'évaluation IT de 170 questions filtrables par domaine (Agile & Scrum, PMI/PMBOK, ITIL 4, Cycle en V/Waterfall, PRINCE2, Infra, IA & AIOps, Posture, Conformité, M365, FinOps, SRE) avec suivi du record personnel.">
     <link rel="icon" type="image/png" href="favicon.png">
-    <meta property="og:title" content="Quizz & Évaluation IT (120 questions) — Pierre-Emmanuel Boyer">
-    <meta property="og:description" content="120 questions certifiantes en gestion de projet, infrastructures IT et IA avec correction détaillée et suivi de record.">
+    <meta property="og:title" content="Quizz & Évaluation IT (170 questions) — Pierre-Emmanuel Boyer">
+    <meta property="og:description" content="170 questions certifiantes en gestion de projet, infrastructures IT et IA avec correction détaillée et suivi de record.">
     <link rel="canonical" href="https://www.pierre-emmanuel-boyer.fr/quizz.html">
     <meta property="og:url" content="https://www.pierre-emmanuel-boyer.fr/quizz.html">
     <meta property="og:type" content="website">
@@ -565,14 +565,14 @@
 
     <header>
         <h1>Évaluation Globale IT</h1>
-        <p>Simulateur d'examen aléatoire : 120 questions certifiantes (Scrum, PMP, ITIL 4, PRINCE2, Cycle en V, Infra &amp; IA).</p>
+        <p>Simulateur d'examen aléatoire : 170 questions certifiantes (Scrum, PMP, ITIL 4, PRINCE2, Cycle en V, Infra, IA, Posture, Conformité, M365, FinOps &amp; SRE).</p>
     </header>
 
     <main class="container">
         <div class="quiz-box">
             <div class="quiz-header-bar">
                 <h2>Testez vos connaissances</h2>
-                <span class="bank-badge" id="bankCounter">Banque : 120 questions</span>
+                <span class="bank-badge" id="bankCounter">Banque : 170 questions</span>
             </div>
 
             <!-- Barre Record Personnel & Historique -->
@@ -586,7 +586,7 @@
 
             <!-- Filtres par Domaine -->
             <div class="filter-bar" id="quizFilterBar" role="tablist" aria-label="Filtrer par domaine">
-                <button type="button" class="filter-btn active" onclick="setQuizCategory('ALL', this)">Toutes catégories (120)</button>
+                <button type="button" class="filter-btn active" onclick="setQuizCategory('ALL', this)">Toutes catégories (170)</button>
                 <button type="button" class="filter-btn" onclick="setQuizCategory('Agile & Scrum', this)">🔄 Agile &amp; Scrum (20)</button>
                 <button type="button" class="filter-btn" onclick="setQuizCategory('PMI / PMBOK', this)">📐 PMI / PMBOK (20)</button>
                 <button type="button" class="filter-btn" onclick="setQuizCategory('ITIL 4 & ITSM', this)">🛡️ ITIL 4 &amp; ITSM (20)</button>
@@ -594,6 +594,11 @@
                 <button type="button" class="filter-btn" onclick="setQuizCategory('PRINCE2', this)">👑 PRINCE2 (15)</button>
                 <button type="button" class="filter-btn" onclick="setQuizCategory('Gouvernance & Infra', this)">🖥️ Gouvernance &amp; Infra (10)</button>
                 <button type="button" class="filter-btn" onclick="setQuizCategory('IA & AIOps', this)">🤖 IA &amp; AIOps (20)</button>
+                <button type="button" class="filter-btn" onclick="setQuizCategory('Posture Chef de Projet', this)">🧭 Posture Chef de Projet (10)</button>
+                <button type="button" class="filter-btn" onclick="setQuizCategory('Cybersécurité & Conformité', this)">🔐 Cybersécurité &amp; Conformité (10)</button>
+                <button type="button" class="filter-btn" onclick="setQuizCategory('Poste de Travail & M365', this)">💻 Poste de Travail &amp; M365 (10)</button>
+                <button type="button" class="filter-btn" onclick="setQuizCategory('FinOps & Achats IT', this)">💶 FinOps &amp; Achats IT (10)</button>
+                <button type="button" class="filter-btn" onclick="setQuizCategory('SRE & Observabilité', this)">📡 SRE &amp; Observabilité (10)</button>
             </div>
 
             <p style="color: var(--secondary-color); margin-bottom: 1.25rem; font-size: 0.98rem;">Tirage aléatoire intelligent de 10 questions avec système anti-répétition entre deux sessions consécutives.</p>
@@ -1488,6 +1493,356 @@
                 opts: { A: "Définir dès le cadrage un cas d'usage métier mesurable (ROI), associer la Sécurité/DSI dès le début et prévoir le budget Run/LLMOps", B: "Développer le modèle sans jamais consulter les utilisateurs finaux", C: "Ignorer les coûts d'inférence jusqu'à la première facture" },
                 ans: "A",
                 exp: "L'industrialisation d'un projet IA exige d'intégrer dès la phase Build la qualité des données, la sécurité, la conduite du changement et le coût d'exploitation."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Dans la matrice Pouvoir / Intérêt, comment traiter un acteur à fort pouvoir mais faible intérêt ?",
+                opts: { A: "Le satisfaire avec des points courts et ciblés, sans le noyer de détails", B: "Le gérer de près en l'invitant à chaque atelier technique", C: "Le surveiller de loin sans lui adresser d'information" },
+                ans: "A",
+                exp: "Son pouvoir peut bloquer le projet : il doit rester satisfait, avec une communication adaptée à son faible intérêt."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Que doit contenir en priorité un dossier d'arbitrage présenté au COPIL ?",
+                opts: { A: "Le problème et son impact, les options, une recommandation et la date limite", B: "L'historique complet des échanges techniques entre les équipes", C: "La liste exhaustive des tâches terminées depuis le lancement" },
+                ans: "A",
+                exp: "Un COPIL décide vite quand le choix à faire, ses conséquences et l'échéance sont explicites."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Un métier demande une nouvelle fonctionnalité en cours de réalisation. Quelle est la bonne réaction ?",
+                opts: { A: "Analyser l'impact coût, délai et risque, puis faire arbitrer la demande", B: "L'accepter immédiatement pour préserver la relation avec le métier", C: "La refuser d'office parce que le périmètre est déjà validé" },
+                ans: "A",
+                exp: "La maîtrise des changements évite la dérive du périmètre sans fermer la porte à un besoin légitime."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Que désignent les trois lettres de la méthode de feedback SBI ?",
+                opts: { A: "Situation, Comportement (Behavior), Impact", B: "Synthèse, Bilan, Intention", C: "Objectif (Scope), Budget, Indicateurs" },
+                ans: "A",
+                exp: "La méthode SBI décrit des faits observables et leurs effets, sans juger la personne."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Dans le modèle Thomas-Kilmann, quel mode recherche une solution satisfaisant pleinement les deux parties ?",
+                opts: { A: "Collaborer", B: "Compromettre", C: "Accommoder" },
+                ans: "A",
+                exp: "La collaboration vise le gagnant-gagnant ; le compromis demande à chacun de céder une partie."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Une mise en production critique échoue et les critères de retour arrière sont atteints. Que faire ?",
+                opts: { A: "Déclencher le rollback prévu, puis analyser la cause une fois le service rétabli", B: "Poursuivre la mise en production en corrigeant directement au fil de l'eau", C: "Attendre le prochain COPIL pour décider de la conduite à tenir" },
+                ans: "A",
+                exp: "Des critères fixés avant la bascule permettent de décider vite ; le rétablissement du service passe en premier."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Qu'est-ce qu'un retour d'expérience « sans reproche » (blameless) ?",
+                opts: { A: "Une analyse des causes et du système, suivie d'actions d'amélioration datées", B: "Une réunion qui évite d'aborder les erreurs pour préserver l'ambiance", C: "Un rapport désignant la personne responsable de l'incident" },
+                ans: "A",
+                exp: "Sans recherche de coupable, les faits remontent mieux et les causes profondes sont traitées."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Comment mobiliser des contributeurs sur lesquels vous n'avez pas d'autorité hiérarchique ?",
+                opts: { A: "Donner du sens, convenir des engagements avec leurs managers et lever les obstacles", B: "Escalader chaque retard à la direction dès le premier jour", C: "Leur attribuer des tâches sans expliquer les objectifs du projet" },
+                ans: "A",
+                exp: "En organisation matricielle, l'influence repose sur l'adhésion et des engagements clairs."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "Quel est le meilleur moment pour signaler au sponsor un risque sérieux de retard ?",
+                opts: { A: "Dès qu'il est identifié, avec son impact et des options pour le réduire", B: "Une fois le retard confirmé et la date du jalon dépassée", C: "À la clôture du projet, dans le bilan final" },
+                ans: "A",
+                exp: "Un risque remonté tôt laisse au sponsor le temps et le choix d'agir."
+            },
+            {
+                cat: "Posture Chef de Projet",
+                q: "À quoi sert principalement un plan de communication projet ?",
+                opts: { A: "Définir pour chaque public le message, le canal, la fréquence et l'émetteur", B: "Archiver l'ensemble des courriels échangés pendant le projet", C: "Remplacer les réunions de pilotage par une lettre mensuelle" },
+                ans: "A",
+                exp: "Il adapte l'information à chaque partie prenante et évite les oublis."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Sous NIS2, dans quel délai doit partir l'alerte précoce pour un incident important ?",
+                opts: { A: "Sous 24 heures après en avoir eu connaissance", B: "Sous 72 heures après en avoir eu connaissance", C: "Sous un mois après en avoir eu connaissance" },
+                ans: "A",
+                exp: "NIS2 prévoit une alerte sous 24 h, une notification sous 72 h puis un rapport final sous un mois."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "À quel secteur s'applique en priorité le règlement DORA ?",
+                opts: { A: "Le secteur financier et ses prestataires TIC critiques", B: "Le secteur de la santé et ses fabricants de dispositifs", C: "Le secteur de l'énergie et ses gestionnaires de réseaux" },
+                ans: "A",
+                exp: "DORA, applicable depuis le 17 janvier 2025, vise la résilience opérationnelle numérique de la finance."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Dans quel délai une violation de données personnelles doit-elle en principe être notifiée à la CNIL ?",
+                opts: { A: "72 heures après en avoir pris connaissance, sauf risque improbable", B: "7 jours après la fin de l'analyse technique complète", C: "30 jours après l'information des personnes concernées" },
+                ans: "A",
+                exp: "L'article 33 du RGPD fixe ce délai ; les personnes sont aussi informées si le risque est élevé."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Quand une analyse d'impact (AIPD) est-elle obligatoire au titre du RGPD ?",
+                opts: { A: "Lorsqu'un traitement est susceptible d'engendrer un risque élevé pour les personnes", B: "Pour toute application hébergée dans un Cloud public", C: "Uniquement après qu'une violation de données a eu lieu" },
+                ans: "A",
+                exp: "L'AIPD (article 35) se mène avant la mise en œuvre du traitement."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Que certifie la norme ISO/IEC 27001 ?",
+                opts: { A: "Un système de management de la sécurité de l'information", B: "La conformité d'un logiciel à une liste de tests d'intrusion", C: "L'absence de vulnérabilités sur l'infrastructure auditée" },
+                ans: "A",
+                exp: "La certification porte sur l'organisation et l'amélioration continue, pas sur l'invulnérabilité."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Combien d'ateliers compte la méthode EBIOS Risk Manager ?",
+                opts: { A: "5", B: "3", C: "7" },
+                ans: "A",
+                exp: "Cadrage, sources de risque, scénarios stratégiques, scénarios opérationnels, traitement du risque."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Quel est le principe central du modèle Zero Trust ?",
+                opts: { A: "Vérifier explicitement chaque accès, avec le moindre privilège", B: "Faire confiance à tout équipement connecté au réseau interne", C: "Concentrer la protection sur le pare-feu périmétrique" },
+                ans: "A",
+                exp: "Le réseau interne n'est pas considéré comme sûr : identité, appareil et contexte sont contrôlés."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Que mesure le RPO dans un plan de reprise d'activité ?",
+                opts: { A: "La perte de données maximale acceptable, exprimée en temps", B: "La durée maximale acceptable de remise en service", C: "Le nombre de sauvegardes conservées hors site" },
+                ans: "A",
+                exp: "Le RPO porte sur les données perdues ; le RTO sur le délai de rétablissement."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "Quelle mesure réduit le plus directement le risque lié au vol d'un mot de passe ?",
+                opts: { A: "L'authentification multifacteur, idéalement résistante au phishing", B: "Le changement obligatoire du mot de passe tous les mois", C: "Le masquage des caractères lors de la saisie" },
+                ans: "A",
+                exp: "Un second facteur, comme une clé FIDO2 ou Windows Hello, rend le mot de passe volé insuffisant."
+            },
+            {
+                cat: "Cybersécurité & Conformité",
+                q: "À quel moment intégrer les exigences de sécurité dans un projet IT ?",
+                opts: { A: "Dès le cadrage, avec un jalon de validation avant la mise en production", B: "Après la mise en production, à partir des incidents constatés", C: "Pendant la recette utilisateurs, une fois le développement terminé" },
+                ans: "A",
+                exp: "La sécurité dès la conception coûte moins cher et évite de bloquer la mise en production."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Quelle approche protège les données professionnelles sur un téléphone personnel sans enrôler l'appareil ?",
+                opts: { A: "La protection des applications (MAM) avec Intune", B: "La gestion complète de l'appareil (MDM) avec Intune", C: "Le déploiement du téléphone avec Windows Autopilot" },
+                ans: "A",
+                exp: "Le MAM protège les données des applications professionnelles sans prendre la main sur tout le téléphone."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Quel est le principal apport de Windows Autopilot ?",
+                opts: { A: "Préparer un poste neuf sans créer ni appliquer d'image personnalisée", B: "Sauvegarder automatiquement les fichiers des utilisateurs", C: "Remplacer l'antivirus installé sur les postes de travail" },
+                ans: "A",
+                exp: "Le poste est configuré à la première connexion à partir de politiques, sans masterisation."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Dans Windows Hello for Business, où reste protégée la clé privée ?",
+                opts: { A: "Sur l'appareil, de préférence dans la puce TPM", B: "Dans la messagerie de l'utilisateur", C: "Sur un serveur, sous forme de mot de passe chiffré" },
+                ans: "A",
+                exp: "La clé privée ne quitte pas l'appareil ; le PIN ou la biométrie la déverrouillent localement."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Avant d'appliquer une nouvelle politique d'accès conditionnel, quelle précaution prendre ?",
+                opts: { A: "La tester en mode rapport seul et vérifier les comptes d'urgence", B: "L'activer directement pour tous les utilisateurs un vendredi soir", C: "Désactiver l'authentification multifacteur le temps du test" },
+                ans: "A",
+                exp: "Le mode rapport seul montre les effets sans bloquer ; les comptes d'urgence évitent de s'enfermer dehors."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Quelle méthode de migration permet la coexistence entre Exchange sur site et Exchange Online ?",
+                opts: { A: "La migration hybride", B: "La migration cutover", C: "La migration IMAP" },
+                ans: "A",
+                exp: "L'hybride permet de déplacer les boîtes par vagues en conservant une messagerie unifiée."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Pourquoi déployer les mises à jour par anneaux ?",
+                opts: { A: "Détecter les problèmes sur un petit groupe avant de généraliser", B: "Installer les mises à jour sur tous les postes au même instant", C: "Réduire le nombre de licences nécessaires" },
+                ans: "A",
+                exp: "Un pilote puis des vagues plus larges limitent l'impact d'une mise à jour défaillante."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Qu'indique un appareil « non conforme » dans Intune ?",
+                opts: { A: "Il ne respecte pas les exigences définies, comme le chiffrement", B: "Il n'a jamais été acheté par l'organisation", C: "Il est hors garantie auprès du constructeur" },
+                ans: "A",
+                exp: "La conformité peut ensuite conditionner l'accès aux données via l'accès conditionnel."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Qu'est-ce que le Zero Touch dans le déploiement des postes ?",
+                opts: { A: "L'utilisateur reçoit le matériel et la configuration se fait à distance", B: "Le support prépare chaque poste à la main avant livraison", C: "Le poste est utilisé sans aucune authentification" },
+                ans: "A",
+                exp: "Le matériel va directement à l'utilisateur, sans intervention physique de l'équipe IT."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Depuis le 14 octobre 2025, quelle est la situation de Windows 10 ?",
+                opts: { A: "Son support standard est terminé", B: "Il est devenu une version payante de Windows 11", C: "Il a cessé de démarrer sur les postes non migrés" },
+                ans: "A",
+                exp: "Les postes restent utilisables mais doivent être migrés ou couverts par un support étendu."
+            },
+            {
+                cat: "Poste de Travail & M365",
+                q: "Quel élément faut-il définir avant de lancer chaque vague de migration ?",
+                opts: { A: "Les critères de passage et la solution de repli", B: "La date de fin de support du futur système", C: "Le nom de la personne responsable en cas d'échec" },
+                ans: "A",
+                exp: "Des critères objectifs permettent de décider de continuer, corriger ou revenir en arrière."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Quelle dépense correspond le plus souvent à de l'OPEX ?",
+                opts: { A: "Un abonnement Cloud facturé à l'usage", B: "L'achat de serveurs amortis sur cinq ans", C: "La construction d'une salle informatique" },
+                ans: "A",
+                exp: "L'usage facturé est une charge de fonctionnement ; les achats amortis relèvent du CAPEX."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Que mesure le coût total de possession (TCO) ?",
+                opts: { A: "L'ensemble des coûts sur la durée de vie, de l'achat à la sortie", B: "Le seul prix d'achat du matériel et des licences", C: "Le bénéfice attendu du projet sur trois ans" },
+                ans: "A",
+                exp: "Exploitation, support, formation, migration et décommissionnement comptent autant que l'achat."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Quelle consultation sert principalement à explorer le marché ?",
+                opts: { A: "La RFI (demande d'information)", B: "La RFQ (demande de prix)", C: "Le bon de commande" },
+                ans: "A",
+                exp: "La RFI précède en général la RFP et la RFQ, quand le besoin reste à préciser."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Quand faut-il fixer la grille de notation d'un appel d'offres ?",
+                opts: { A: "Avant la réception des offres", B: "Après la lecture de l'offre la moins chère", C: "Une fois le fournisseur retenu" },
+                ans: "A",
+                exp: "Des critères fixés à l'avance garantissent une comparaison équitable et défendable."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Quelles sont les trois phases du cycle FinOps ?",
+                opts: { A: "Informer, Optimiser, Opérer", B: "Acheter, Amortir, Revendre", C: "Planifier, Développer, Tester" },
+                ans: "A",
+                exp: "Le cycle est continu : rendre visible, réduire le gaspillage, puis ancrer les pratiques."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Qu'est-ce que le « rightsizing » ?",
+                opts: { A: "Ajuster la taille des ressources à l'usage réel", B: "Acheter la plus grande capacité pour anticiper", C: "Regrouper toutes les factures chez un seul fournisseur" },
+                ans: "A",
+                exp: "Des ressources surdimensionnées coûtent sans apporter de service."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Pour quelles charges une réservation ou un engagement est-il le plus adapté ?",
+                opts: { A: "Les charges stables et prévisibles", B: "Les environnements de test utilisés quelques heures", C: "Les projets dont la durée est inconnue" },
+                ans: "A",
+                exp: "La remise s'obtient contre un engagement : il faut être sûr de consommer."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "À quoi sert principalement le tagging des ressources Cloud ?",
+                opts: { A: "Affecter les coûts à une application, un environnement ou un responsable", B: "Chiffrer les données stockées dans les ressources", C: "Accélérer le démarrage des machines virtuelles" },
+                ans: "A",
+                exp: "Sans affectation, personne ne se sent responsable de la dépense."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Que couvre une clause de réversibilité ?",
+                opts: { A: "La restitution des données et l'aide au transfert en fin de contrat", B: "La possibilité d'annuler une facture déjà payée", C: "Le remplacement d'un membre de l'équipe du prestataire" },
+                ans: "A",
+                exp: "Elle précise délais, formats et assistance ; elle se négocie avant la signature."
+            },
+            {
+                cat: "FinOps & Achats IT",
+                q: "Qu'est-ce que le « showback » ?",
+                opts: { A: "Montrer à chaque équipe ses coûts sans les lui refacturer", B: "Refacturer les coûts au budget de chaque équipe", C: "Publier le prix des fournisseurs sur le site web" },
+                ans: "A",
+                exp: "Le chargeback va plus loin en imputant réellement les coûts."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Quelle notion désigne un engagement contractuel de niveau de service ?",
+                opts: { A: "Le SLA", B: "Le SLI", C: "Le SLO" },
+                ans: "A",
+                exp: "Le SLI est la mesure, le SLO l'objectif interne et le SLA l'engagement avec conséquences."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Pour un SLO de disponibilité de 99,9 % sur 30 jours, quel est le budget d'erreur ?",
+                opts: { A: "Environ 43 minutes", B: "Environ 4 minutes", C: "Environ 7 heures" },
+                ans: "A",
+                exp: "0,1 % des 43 200 minutes d'une période de 30 jours, soit 43,2 minutes."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Que faire en priorité quand le budget d'erreur est épuisé ?",
+                opts: { A: "Donner la priorité à la fiabilité selon la politique convenue", B: "Relever le SLO pour obtenir un nouveau budget", C: "Accélérer les livraisons pour compenser le retard" },
+                ans: "A",
+                exp: "La politique de budget d'erreur, décidée à l'avance, arbitre entre nouveautés et stabilité."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Quels sont les trois piliers classiques de l'observabilité ?",
+                opts: { A: "Métriques, journaux et traces", B: "Serveurs, réseau et stockage", C: "Incidents, problèmes et changements" },
+                ans: "A",
+                exp: "Ces trois types de télémétrie se complètent pour comprendre le comportement d'un système."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Quel ensemble correspond aux quatre signaux d'or ?",
+                opts: { A: "Latence, trafic, erreurs, saturation", B: "Coût, délai, qualité, périmètre", C: "Disponibilité, intégrité, confidentialité, traçabilité" },
+                ans: "A",
+                exp: "Ces signaux, issus des pratiques SRE de Google, résument la santé d'un service."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Qu'est-ce que le « toil » ?",
+                opts: { A: "Un travail manuel, répétitif et automatisable, sans valeur durable", B: "Le temps consacré à concevoir une nouvelle architecture", C: "Le délai de rétablissement après un incident majeur" },
+                ans: "A",
+                exp: "Le réduire libère du temps pour l'ingénierie et la fiabilité."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Qu'est-ce qui caractérise une bonne alerte ?",
+                opts: { A: "Elle signale un impact réel ou proche et appelle une action", B: "Elle se déclenche à chaque variation d'une métrique", C: "Elle est envoyée à toute la DSI pour information" },
+                ans: "A",
+                exp: "Les alertes sans action attendue créent du bruit et fatiguent les équipes."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Que permet une trace distribuée ?",
+                opts: { A: "Suivre le parcours d'une requête à travers plusieurs services", B: "Conserver une copie de sauvegarde des bases de données", C: "Identifier les licences installées sur chaque serveur" },
+                ans: "A",
+                exp: "Elle aide à localiser le service responsable d'une lenteur ou d'une erreur."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Quel est le rôle d'OpenTelemetry ?",
+                opts: { A: "Fournir un standard ouvert pour produire et collecter la télémétrie", B: "Remplacer le système de gestion des tickets", C: "Chiffrer les flux réseau entre les services" },
+                ans: "A",
+                exp: "Ce standard évite de dépendre du format d'un seul outil de supervision."
+            },
+            {
+                cat: "SRE & Observabilité",
+                q: "Dans un post-mortem sans reproche, sur quoi porte l'analyse ?",
+                opts: { A: "Sur les causes systémiques et les actions pour les corriger", B: "Sur la sanction à appliquer à l'auteur de l'erreur", C: "Sur la justification de ne rien changer" },
+                ans: "A",
+                exp: "Chaque action d'amélioration reçoit un responsable et une échéance."
             }
         ];
 
@@ -1556,7 +1911,7 @@
 
         function catName(cat) {
             if (document.documentElement.lang !== 'en') return cat;
-            return ({ 'Cycle en V & Waterfall': 'V-Model & Waterfall', 'Gouvernance & Infra': 'Governance & Infra', 'IA & AIOps': 'AI & AIOps' })[cat] || cat;
+            return ({ 'Cycle en V & Waterfall': 'V-Model & Waterfall', 'Gouvernance & Infra': 'Governance & Infra', 'IA & AIOps': 'AI & AIOps', 'Posture Chef de Projet': 'PM Mindset', 'Cybersécurité & Conformité': 'Cybersecurity & Compliance', 'Poste de Travail & M365': 'Workplace & M365', 'FinOps & Achats IT': 'FinOps & IT Procurement', 'SRE & Observabilité': 'SRE & Observability' })[cat] || cat;
         }
 
         // Question dans la langue affichée, avec le même ordre de réponses

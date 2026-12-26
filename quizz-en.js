@@ -1079,5 +1079,455 @@ window.QUIZ_EN = [
    "C": "Ignore inference costs until the first bill"
   },
   "exp": "Industrializing an AI project requires addressing data quality, security, change management and operating cost from the Build phase."
+ },
+ {
+  "q": "In the Power / Interest matrix, how should you handle a stakeholder with high power but low interest?",
+  "opts": {
+   "A": "Keep them satisfied with short, targeted updates, without drowning them in detail",
+   "B": "Manage them closely by inviting them to every technical workshop",
+   "C": "Monitor them from afar without sending them any information"
+  },
+  "exp": "Their power can block the project: they must stay satisfied, with communication suited to their low interest."
+ },
+ {
+  "q": "What should a decision paper for the SteerCo contain first and foremost?",
+  "opts": {
+   "A": "The problem and its impact, the options, a recommendation and the deadline",
+   "B": "The full history of technical exchanges between the teams",
+   "C": "The exhaustive list of tasks completed since kick-off"
+  },
+  "exp": "A SteerCo decides quickly when the choice, its consequences and the deadline are explicit."
+ },
+ {
+  "q": "A business team asks for a new feature during delivery. What is the right reaction?",
+  "opts": {
+   "A": "Assess the impact on cost, time and risk, then have the request arbitrated",
+   "B": "Accept it immediately to preserve the relationship with the business",
+   "C": "Reject it outright because the scope has already been approved"
+  },
+  "exp": "Change control prevents scope creep without closing the door on a legitimate need."
+ },
+ {
+  "q": "What do the three letters of the SBI feedback method stand for?",
+  "opts": {
+   "A": "Situation, Behavior, Impact",
+   "B": "Summary, Balance, Intention",
+   "C": "Scope, Budget, Indicators"
+  },
+  "exp": "SBI describes observable facts and their effects without judging the person."
+ },
+ {
+  "q": "In the Thomas-Kilmann model, which mode seeks a solution that fully satisfies both parties?",
+  "opts": {
+   "A": "Collaborating",
+   "B": "Compromising",
+   "C": "Accommodating"
+  },
+  "exp": "Collaborating aims for a win-win; compromising asks each side to give something up."
+ },
+ {
+  "q": "A critical go-live fails and the rollback criteria are met. What should you do?",
+  "opts": {
+   "A": "Trigger the planned rollback, then analyze the cause once service is restored",
+   "B": "Carry on with the go-live, fixing problems directly as they appear",
+   "C": "Wait for the next SteerCo to decide what to do"
+  },
+  "exp": "Criteria set before the cutover allow a quick decision; restoring service comes first."
+ },
+ {
+  "q": "What is a “blameless” post-mortem?",
+  "opts": {
+   "A": "An analysis of causes and of the system, followed by dated improvement actions",
+   "B": "A meeting that avoids discussing mistakes to preserve the atmosphere",
+   "C": "A report naming the person responsible for the incident"
+  },
+  "exp": "Without a search for culprits, facts surface more easily and root causes get addressed."
+ },
+ {
+  "q": "How do you mobilize contributors over whom you have no line authority?",
+  "opts": {
+   "A": "Give meaning, agree commitments with their managers and remove obstacles",
+   "B": "Escalate every delay to senior management from day one",
+   "C": "Assign them tasks without explaining the project's objectives"
+  },
+  "exp": "In a matrix organization, influence rests on buy-in and clear commitments."
+ },
+ {
+  "q": "When is the best time to alert the sponsor to a serious risk of delay?",
+  "opts": {
+   "A": "As soon as it is identified, with its impact and options to reduce it",
+   "B": "Once the delay is confirmed and the milestone date has passed",
+   "C": "At project closure, in the final report"
+  },
+  "exp": "A risk raised early leaves the sponsor time and options to act."
+ },
+ {
+  "q": "What is the main purpose of a project communication plan?",
+  "opts": {
+   "A": "To define the message, channel, frequency and sender for each audience",
+   "B": "To archive all the emails exchanged during the project",
+   "C": "To replace steering meetings with a monthly newsletter"
+  },
+  "exp": "It tailors information to each stakeholder and prevents gaps."
+ },
+ {
+  "q": "Under NIS2, by when must the early warning for a significant incident be sent?",
+  "opts": {
+   "A": "Within 24 hours of becoming aware of it",
+   "B": "Within 72 hours of becoming aware of it",
+   "C": "Within one month of becoming aware of it"
+  },
+  "exp": "NIS2 requires an early warning within 24 h, a notification within 72 h and a final report within one month."
+ },
+ {
+  "q": "Which sector does the DORA regulation primarily apply to?",
+  "opts": {
+   "A": "The financial sector and its critical ICT providers",
+   "B": "The health sector and its device manufacturers",
+   "C": "The energy sector and its network operators"
+  },
+  "exp": "DORA, applicable since 17 January 2025, targets the digital operational resilience of finance."
+ },
+ {
+  "q": "By when must a personal data breach normally be notified to the CNIL?",
+  "opts": {
+   "A": "72 hours after becoming aware of it, unless a risk is unlikely",
+   "B": "7 days after the full technical analysis is complete",
+   "C": "30 days after the affected individuals have been informed"
+  },
+  "exp": "Article 33 of the GDPR sets this deadline; individuals are also informed when the risk is high."
+ },
+ {
+  "q": "When is a data protection impact assessment (DPIA) mandatory under the GDPR?",
+  "opts": {
+   "A": "When processing is likely to result in a high risk to individuals",
+   "B": "For any application hosted in a public cloud",
+   "C": "Only after a data breach has occurred"
+  },
+  "exp": "The DPIA (Article 35) is carried out before processing starts."
+ },
+ {
+  "q": "What does ISO/IEC 27001 certify?",
+  "opts": {
+   "A": "An information security management system",
+   "B": "A software product's compliance with a list of penetration tests",
+   "C": "The absence of vulnerabilities in the audited infrastructure"
+  },
+  "exp": "Certification covers the organization and continual improvement, not invulnerability."
+ },
+ {
+  "q": "How many workshops does the EBIOS Risk Manager method have?",
+  "opts": {
+   "A": "5",
+   "B": "3",
+   "C": "7"
+  },
+  "exp": "Scoping, risk origins, strategic scenarios, operational scenarios, risk treatment."
+ },
+ {
+  "q": "What is the core principle of the Zero Trust model?",
+  "opts": {
+   "A": "Explicitly verify every access, with least privilege",
+   "B": "Trust any device connected to the internal network",
+   "C": "Concentrate protection on the perimeter firewall"
+  },
+  "exp": "The internal network is not considered safe: identity, device and context are checked."
+ },
+ {
+  "q": "What does the RPO measure in a disaster recovery plan?",
+  "opts": {
+   "A": "The maximum acceptable data loss, expressed as time",
+   "B": "The maximum acceptable time to restore service",
+   "C": "The number of backups kept off site"
+  },
+  "exp": "RPO is about data lost; RTO is about recovery time."
+ },
+ {
+  "q": "Which measure most directly reduces the risk from a stolen password?",
+  "opts": {
+   "A": "Multi-factor authentication, ideally phishing-resistant",
+   "B": "Mandatory monthly password changes",
+   "C": "Masking characters while they are typed"
+  },
+  "exp": "A second factor, such as a FIDO2 key or Windows Hello, makes a stolen password insufficient."
+ },
+ {
+  "q": "When should security requirements be built into an IT project?",
+  "opts": {
+   "A": "From scoping, with a sign-off milestone before go-live",
+   "B": "After go-live, based on the incidents observed",
+   "C": "During user acceptance testing, once development is finished"
+  },
+  "exp": "Security by design costs less and avoids blocking the go-live."
+ },
+ {
+  "q": "Which approach protects work data on a personal phone without enrolling the device?",
+  "opts": {
+   "A": "App protection (MAM) with Intune",
+   "B": "Full device management (MDM) with Intune",
+   "C": "Provisioning the phone with Windows Autopilot"
+  },
+  "exp": "MAM protects data in work apps without taking control of the whole phone."
+ },
+ {
+  "q": "What is the main benefit of Windows Autopilot?",
+  "opts": {
+   "A": "Preparing a new computer without building or applying a custom image",
+   "B": "Automatically backing up users' files",
+   "C": "Replacing the antivirus installed on workstations"
+  },
+  "exp": "The device is configured from policies at first sign-in, without imaging."
+ },
+ {
+  "q": "In Windows Hello for Business, where does the private key stay protected?",
+  "opts": {
+   "A": "On the device, preferably in the TPM chip",
+   "B": "In the user's mailbox",
+   "C": "On a server, as an encrypted password"
+  },
+  "exp": "The private key never leaves the device; the PIN or biometrics unlock it locally."
+ },
+ {
+  "q": "Before enforcing a new Conditional Access policy, what precaution should you take?",
+  "opts": {
+   "A": "Test it in report-only mode and check the emergency access accounts",
+   "B": "Enable it directly for all users on a Friday evening",
+   "C": "Turn off multi-factor authentication during the test"
+  },
+  "exp": "Report-only mode shows the effects without blocking; emergency accounts prevent lock-out."
+ },
+ {
+  "q": "Which migration method allows coexistence between on-premises Exchange and Exchange Online?",
+  "opts": {
+   "A": "Hybrid migration",
+   "B": "Cutover migration",
+   "C": "IMAP migration"
+  },
+  "exp": "Hybrid lets you move mailboxes in waves while keeping a unified mail system."
+ },
+ {
+  "q": "Why roll out updates in rings?",
+  "opts": {
+   "A": "To catch problems on a small group before going wider",
+   "B": "To install updates on every computer at the same moment",
+   "C": "To reduce the number of licences required"
+  },
+  "exp": "A pilot followed by larger waves limits the impact of a faulty update."
+ },
+ {
+  "q": "What does a “non-compliant” device mean in Intune?",
+  "opts": {
+   "A": "It does not meet the defined requirements, such as encryption",
+   "B": "It was never purchased by the organization",
+   "C": "It is out of warranty with the manufacturer"
+  },
+  "exp": "Compliance can then gate access to data through Conditional Access."
+ },
+ {
+  "q": "What is Zero Touch device deployment?",
+  "opts": {
+   "A": "The user receives the hardware and configuration happens remotely",
+   "B": "Support prepares each computer by hand before delivery",
+   "C": "The computer is used without any authentication"
+  },
+  "exp": "Hardware goes straight to the user, with no hands-on work by IT."
+ },
+ {
+  "q": "Since 14 October 2025, what is the status of Windows 10?",
+  "opts": {
+   "A": "Its standard support has ended",
+   "B": "It has become a paid edition of Windows 11",
+   "C": "It stopped booting on computers that were not migrated"
+  },
+  "exp": "Computers still work but should be migrated or covered by extended support."
+ },
+ {
+  "q": "What should be defined before launching each migration wave?",
+  "opts": {
+   "A": "The go criteria and the fallback plan",
+   "B": "The end-of-support date of the future system",
+   "C": "The name of the person to blame if it fails"
+  },
+  "exp": "Objective criteria support the decision to continue, fix or roll back."
+ },
+ {
+  "q": "Which expense is most often OPEX?",
+  "opts": {
+   "A": "A pay-as-you-go cloud subscription",
+   "B": "Buying servers depreciated over five years",
+   "C": "Building a server room"
+  },
+  "exp": "Usage-based charges are operating expenses; depreciated purchases are CAPEX."
+ },
+ {
+  "q": "What does total cost of ownership (TCO) measure?",
+  "opts": {
+   "A": "All costs over the lifetime, from purchase to exit",
+   "B": "Only the purchase price of hardware and licences",
+   "C": "The expected benefit of the project over three years"
+  },
+  "exp": "Operation, support, training, migration and decommissioning matter as much as the purchase."
+ },
+ {
+  "q": "Which request is mainly used to explore the market?",
+  "opts": {
+   "A": "The RFI (request for information)",
+   "B": "The RFQ (request for quotation)",
+   "C": "The purchase order"
+  },
+  "exp": "An RFI usually precedes the RFP and RFQ, while the need is still being refined."
+ },
+ {
+  "q": "When should the scoring grid of a tender be set?",
+  "opts": {
+   "A": "Before the bids are received",
+   "B": "After reading the cheapest bid",
+   "C": "Once the supplier has been chosen"
+  },
+  "exp": "Criteria set in advance ensure a fair and defensible comparison."
+ },
+ {
+  "q": "What are the three phases of the FinOps cycle?",
+  "opts": {
+   "A": "Inform, Optimize, Operate",
+   "B": "Buy, Depreciate, Resell",
+   "C": "Plan, Develop, Test"
+  },
+  "exp": "The cycle is continuous: create visibility, cut waste, then embed the practices."
+ },
+ {
+  "q": "What is “rightsizing”?",
+  "opts": {
+   "A": "Matching resource size to actual usage",
+   "B": "Buying the largest capacity to stay ahead",
+   "C": "Consolidating all invoices with a single supplier"
+  },
+  "exp": "Oversized resources cost money without adding service."
+ },
+ {
+  "q": "For which workloads is a reservation or commitment best suited?",
+  "opts": {
+   "A": "Stable, predictable workloads",
+   "B": "Test environments used a few hours",
+   "C": "Projects of unknown duration"
+  },
+  "exp": "The discount comes with a commitment: you must be sure to consume it."
+ },
+ {
+  "q": "What is the main purpose of tagging cloud resources?",
+  "opts": {
+   "A": "Allocating costs to an application, environment or owner",
+   "B": "Encrypting the data stored in the resources",
+   "C": "Speeding up virtual machine start-up"
+  },
+  "exp": "Without allocation, nobody feels accountable for the spend."
+ },
+ {
+  "q": "What does an exit (reversibility) clause cover?",
+  "opts": {
+   "A": "Returning the data and assisting the transfer at contract end",
+   "B": "The ability to cancel an invoice already paid",
+   "C": "Replacing a member of the supplier's team"
+  },
+  "exp": "It sets timelines, formats and assistance; negotiate it before signing."
+ },
+ {
+  "q": "What is “showback”?",
+  "opts": {
+   "A": "Showing each team its costs without charging them back",
+   "B": "Charging costs to each team's budget",
+   "C": "Publishing suppliers' prices on the website"
+  },
+  "exp": "Chargeback goes further by actually allocating the costs."
+ },
+ {
+  "q": "Which notion is a contractual service level commitment?",
+  "opts": {
+   "A": "The SLA",
+   "B": "The SLI",
+   "C": "The SLO"
+  },
+  "exp": "The SLI is the measurement, the SLO the internal target and the SLA the commitment with consequences."
+ },
+ {
+  "q": "For a 99.9% availability SLO over 30 days, what is the error budget?",
+  "opts": {
+   "A": "About 43 minutes",
+   "B": "About 4 minutes",
+   "C": "About 7 hours"
+  },
+  "exp": "0.1% of the 43,200 minutes in 30 days, or 43.2 minutes."
+ },
+ {
+  "q": "What comes first when the error budget is spent?",
+  "opts": {
+   "A": "Prioritizing reliability according to the agreed policy",
+   "B": "Raising the SLO to get a new budget",
+   "C": "Speeding up releases to make up for lost time"
+  },
+  "exp": "The error budget policy, agreed in advance, arbitrates between features and stability."
+ },
+ {
+  "q": "What are the three classic pillars of observability?",
+  "opts": {
+   "A": "Metrics, logs and traces",
+   "B": "Servers, network and storage",
+   "C": "Incidents, problems and changes"
+  },
+  "exp": "These three kinds of telemetry complement each other to explain system behavior."
+ },
+ {
+  "q": "Which set matches the four golden signals?",
+  "opts": {
+   "A": "Latency, traffic, errors, saturation",
+   "B": "Cost, time, quality, scope",
+   "C": "Availability, integrity, confidentiality, traceability"
+  },
+  "exp": "These signals, from Google's SRE practices, summarize a service's health."
+ },
+ {
+  "q": "What is “toil”?",
+  "opts": {
+   "A": "Manual, repetitive, automatable work with no lasting value",
+   "B": "Time spent designing a new architecture",
+   "C": "The recovery time after a major incident"
+  },
+  "exp": "Reducing it frees time for engineering and reliability."
+ },
+ {
+  "q": "What characterizes a good alert?",
+  "opts": {
+   "A": "It flags a real or imminent impact and calls for action",
+   "B": "It fires on every change in a metric",
+   "C": "It is sent to the whole IT department for information"
+  },
+  "exp": "Alerts with no expected action create noise and tire teams out."
+ },
+ {
+  "q": "What does a distributed trace let you do?",
+  "opts": {
+   "A": "Follow a request's path across several services",
+   "B": "Keep a backup copy of databases",
+   "C": "Identify the licences installed on each server"
+  },
+  "exp": "It helps locate the service causing a slowdown or an error."
+ },
+ {
+  "q": "What is the role of OpenTelemetry?",
+  "opts": {
+   "A": "Providing an open standard to generate and collect telemetry",
+   "B": "Replacing the ticketing system",
+   "C": "Encrypting network traffic between services"
+  },
+  "exp": "The standard avoids dependence on a single monitoring tool's format."
+ },
+ {
+  "q": "In a blameless post-mortem, what does the analysis focus on?",
+  "opts": {
+   "A": "Systemic causes and the actions to fix them",
+   "B": "The penalty for whoever made the mistake",
+   "C": "The reasons for changing nothing"
+  },
+  "exp": "Each improvement action gets an owner and a due date."
  }
 ];

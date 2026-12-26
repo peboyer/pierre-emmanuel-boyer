@@ -6,10 +6,10 @@
     <title>Flashcards Méthodologiques IT — Scrum, Kanban, SAFe, PMP, ITIL 4, PRINCE2, DevOps &amp; Cloud</title>
     
     <!-- SEO & Analytics -->
-    <meta name="description" content="32 flashcards et cours détaillés avec 11 schémas vectoriels sur Scrum, Kanban, SAFe, XP, PMI/PMBOK, EVM, ADKAR, ITIL 4, PRINCE2, Cycle en V, Waterfall, Hybride, PERT/CPM, DevOps, FinOps, Zero Trust et PRA/PCA.">
+    <meta name="description" content="62 flashcards et cours détaillés avec 23 schémas vectoriels sur Scrum, Kanban, SAFe, XP, PMI/PMBOK, EVM, ADKAR, ITIL 4, PRINCE2, Cycle en V, Waterfall, Hybride, PERT/CPM, DevOps, FinOps, Zero Trust et PRA/PCA.">
     <link rel="icon" type="image/png" href="favicon.png">
     <meta property="og:title" content="Flashcards Méthodologiques IT — Pierre-Emmanuel Boyer">
-    <meta property="og:description" content="Révision interactive de 32 référentiels IT & Gestion de Projet (Scrum, SAFe, PMBOK, ITIL 4, PRINCE2, Cycle en V, DevOps, FinOps, Zero Trust) avec schémas vectoriels et mode Flash Quiz.">
+    <meta property="og:description" content="Révision interactive de 62 fiches IT & Gestion de Projet (Scrum, SAFe, PMBOK, ITIL 4, PRINCE2, Cycle en V, DevOps, FinOps, Zero Trust) avec schémas vectoriels et mode Flash Quiz.">
     <link rel="canonical" href="https://www.pierre-emmanuel-boyer.fr/flashcards.html">
     <meta property="og:url" content="https://www.pierre-emmanuel-boyer.fr/flashcards.html">
     <meta property="og:type" content="website">
@@ -821,7 +821,7 @@
     <!-- HEADER -->
     <header>
         <h1>Méthodologies IT</h1>
-        <p>32 Flashcards &amp; Chapitres de révision : Frameworks Agiles, Gouvernance ITIL/PRINCE2, Pilotage PMI, Cloud &amp; Cybersécurité.</p>
+        <p>62 Flashcards &amp; Chapitres de révision : Agile, ITIL/PRINCE2, PMI, Posture projet, IA, Cyber, M365, FinOps &amp; SRE.</p>
     </header>
 
     <main class="container">
@@ -1866,6 +1866,978 @@
                 </div>
             </div>
 
+        
+            <!-- ===== POSTURE ===== -->
+            <h2 class="category-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg>
+                Posture du Chef de Projet
+                <span class="badge-new">Nouveau</span>
+            </h2>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2"/><path d="M3 20a6 6 0 0 1 12 0M15 20a4 4 0 0 1 6-3"/></svg>
+                            </div>
+                            <h3>Parties Prenantes</h3>
+                        </div>
+                        <h3 class="quiz-question">Comment priorisez-vous vos parties prenantes et adaptez-vous votre communication à chacune ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Cartographie Pouvoir / Intérêt</h4>
+                        <p>Identifier tôt qui influence le projet évite les blocages tardifs :</p>
+                        <ul>
+                            <li><strong>Pouvoir fort, intérêt fort :</strong> gérer de près (sponsor, métier clé).</li>
+                            <li><strong>Pouvoir fort, intérêt faible :</strong> satisfaire, sans noyer de détails.</li>
+                            <li><strong>Pouvoir faible, intérêt fort :</strong> tenir informé (utilisateurs, support).</li>
+                            <li><strong>Pouvoir faible, intérêt faible :</strong> surveiller.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Mendelow</span><span class="tag">RACI</span><span class="tag">Communication</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-posture')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg>
+                            </div>
+                            <h3>COPIL &amp; Arbitrage</h3>
+                        </div>
+                        <h3 class="quiz-question">Que doit contenir un dossier d'arbitrage pour que le COPIL décide en séance ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Faire décider, pas seulement informer</h4>
+                        <p>Le COPIL sert à trancher ce que l'équipe projet ne peut pas résoudre seule :</p>
+                        <ul>
+                            <li><strong>Le problème :</strong> en une phrase, avec son impact chiffré.</li>
+                            <li><strong>Les options :</strong> 2 ou 3 scénarios (coût, délai, risque).</li>
+                            <li><strong>La recommandation :</strong> votre choix, argumenté.</li>
+                            <li><strong>La date butoir :</strong> ce que coûte l'absence de décision.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">COPIL</span><span class="tag">COPROJ</span><span class="tag">Décision</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-posture')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/></svg>
+                            </div>
+                            <h3>Leadership au Service de l'Équipe</h3>
+                        </div>
+                        <h3 class="quiz-question">Comment mobiliser une équipe projet sur laquelle vous n'avez aucune autorité hiérarchique ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Leadership d'influence</h4>
+                        <p>En organisation matricielle, l'adhésion compte plus que le statut :</p>
+                        <ul>
+                            <li><strong>Donner du sens :</strong> relier chaque lot à un bénéfice métier.</li>
+                            <li><strong>Lever les obstacles :</strong> protéger l'équipe des interruptions.</li>
+                            <li><strong>Feedback SBI :</strong> Situation, Comportement, Impact.</li>
+                            <li><strong>Reconnaître :</strong> créditer publiquement les contributions.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Servant Leader</span><span class="tag">SBI</span><span class="tag">Matriciel</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-posture')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M4 5h10v8H8l-4 3zM16 9h4v10l-3-2h-6v-2"/></svg>
+                            </div>
+                            <h3>Gestion des Conflits</h3>
+                        </div>
+                        <h3 class="quiz-question">Quels sont les 5 modes de gestion des conflits du modèle Thomas-Kilmann ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Modèle Thomas-Kilmann</h4>
+                        <p>Aucun mode n'est bon partout : on choisit selon l'enjeu et la relation.</p>
+                        <ul>
+                            <li><strong>Collaborer :</strong> chercher une solution gagnant-gagnant.</li>
+                            <li><strong>Compromettre :</strong> chacun cède une partie.</li>
+                            <li><strong>Imposer :</strong> urgence ou sécurité en jeu.</li>
+                            <li><strong>Accommoder ou éviter :</strong> enjeu mineur ou besoin de recul.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Négociation</span><span class="tag">Médiation</span><span class="tag">Posture</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-posture')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17h.01"/></svg>
+                            </div>
+                            <h3>Gestion de Crise</h3>
+                        </div>
+                        <h3 class="quiz-question">Une mise en production échoue un vendredi soir : quelles sont vos premières actions ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Garder le contrôle sous pression</h4>
+                        <p>Rétablir le service d'abord, analyser ensuite :</p>
+                        <ul>
+                            <li><strong>Qualifier :</strong> qui est touché, quel impact, quelle évolution.</li>
+                            <li><strong>Décider :</strong> rollback selon les critères fixés avant la bascule.</li>
+                            <li><strong>Communiquer :</strong> points réguliers, faits établis, prochaine échéance.</li>
+                            <li><strong>Apprendre :</strong> retour d'expérience sans recherche de coupable.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Rollback</span><span class="tag">Cellule de crise</span><span class="tag">REX</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-posture')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== IA ===== -->
+            <h2 class="category-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg>
+                IA &amp; AIOps
+                <span class="badge-new">Nouveau</span>
+            </h2>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4zM8 9h8M8 12h5"/></svg>
+                            </div>
+                            <h3>IA Générative &amp; LLM</h3>
+                        </div>
+                        <h3 class="quiz-question">Qu'est-ce qu'un LLM et pourquoi peut-il « halluciner » ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Comprendre avant de déployer</h4>
+                        <p>Un grand modèle de langage prédit la suite la plus probable d'un texte :</p>
+                        <ul>
+                            <li><strong>Tokens :</strong> fragments de texte, base du calcul et du coût.</li>
+                            <li><strong>Fenêtre de contexte :</strong> volume lu en une fois.</li>
+                            <li><strong>Hallucination :</strong> réponse plausible mais fausse.</li>
+                            <li><strong>Parades :</strong> sources fournies, évaluation, relecture humaine.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">LLM</span><span class="tag">Tokens</span><span class="tag">Prompt</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-ia')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M6 2h8l4 4v6M6 2v18h6M14 2v4h4"/><circle cx="16" cy="17" r="3"/><path d="M18.5 19.5 21 22"/></svg>
+                            </div>
+                            <h3>RAG : l'IA sur vos Documents</h3>
+                        </div>
+                        <h3 class="quiz-question">À quoi sert le RAG et en quoi diffère-t-il du fine-tuning ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Retrieval-Augmented Generation</h4>
+                        <p>Le modèle répond à partir d'extraits retrouvés dans vos sources :</p>
+                        <ul>
+                            <li><strong>Indexer :</strong> découper les documents et calculer des <em>embeddings</em>.</li>
+                            <li><strong>Retrouver :</strong> sélectionner les passages proches de la question.</li>
+                            <li><strong>Générer :</strong> répondre en citant les sources.</li>
+                            <li><strong>Fine-tuning :</strong> ajuste le comportement, pas la base de connaissances à jour.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Embeddings</span><span class="tag">Base vectorielle</span><span class="tag">Sources</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-ia')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M2 13h3M19 13h3"/><circle cx="12" cy="3" r="1"/></svg>
+                            </div>
+                            <h3>Agents IA</h3>
+                        </div>
+                        <h3 class="quiz-question">Qu'est-ce qui distingue un agent IA d'un chatbot, et comment l'encadrer ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>De la réponse à l'action</h4>
+                        <p>Un agent enchaîne des étapes et utilise des outils pour atteindre un objectif :</p>
+                        <ul>
+                            <li><strong>Outils :</strong> API, scripts, connecteurs (ex. protocole MCP).</li>
+                            <li><strong>Moindre privilège :</strong> des droits limités et dédiés.</li>
+                            <li><strong>Humain dans la boucle :</strong> validation des actions sensibles.</li>
+                            <li><strong>Risque clé :</strong> l'injection de prompt via un contenu piégé.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Agents</span><span class="tag">MCP</span><span class="tag">Traçabilité</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-ia')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+                            </div>
+                            <h3>AIOps</h3>
+                        </div>
+                        <h3 class="quiz-question">Quels problèmes d'exploitation l'AIOps cherche-t-il à résoudre ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>L'IA au service du RUN</h4>
+                        <p>Exploiter métriques, journaux et traces pour agir plus vite :</p>
+                        <ul>
+                            <li><strong>Corrélation :</strong> regrouper les alertes d'une même cause.</li>
+                            <li><strong>Détection d'anomalies :</strong> repérer un écart avant la panne.</li>
+                            <li><strong>Remédiation :</strong> runbooks automatisés et supervisés.</li>
+                            <li><strong>Mesure :</strong> bruit d'alertes, MTTD, MTTR.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Observabilité</span><span class="tag">MTTR</span><span class="tag">Runbook</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-ia')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M12 3 2 21h20zM7 13h10M5 17h14"/></svg>
+                            </div>
+                            <h3>AI Act Européen</h3>
+                        </div>
+                        <h3 class="quiz-question">Quels sont les 4 niveaux de risque de l'AI Act ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Une approche par le risque</h4>
+                        <p>Plus le système présente de risques, plus les obligations sont lourdes :</p>
+                        <ul>
+                            <li><strong>Inacceptable :</strong> interdit (ex. notation sociale).</li>
+                            <li><strong>Haut risque :</strong> annexe III à partir du 2 décembre 2027.</li>
+                            <li><strong>Transparence :</strong> signaler chatbots et deepfakes (août 2026).</li>
+                            <li><strong>Minimal :</strong> pas d'obligation spécifique.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">AI Act</span><span class="tag">Conformité</span><span class="tag">Gouvernance IA</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-ia')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== CONFORMITE ===== -->
+            <h2 class="category-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Cybersécurité &amp; Conformité
+                <span class="badge-new">Nouveau</span>
+            </h2>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM8.5 12l2.5 2.5 4.5-5"/></svg>
+                            </div>
+                            <h3>Directive NIS2</h3>
+                        </div>
+                        <h3 class="quiz-question">Qui est concerné par NIS2 et quels sont les délais de notification d'un incident important ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Élever le niveau de cybersécurité</h4>
+                        <p>Elle vise les entités « essentielles » et « importantes » de 18 secteurs :</p>
+                        <ul>
+                            <li><strong>Alerte précoce :</strong> sous 24 heures.</li>
+                            <li><strong>Notification :</strong> sous 72 heures.</li>
+                            <li><strong>Rapport final :</strong> sous un mois après la notification.</li>
+                            <li><strong>France :</strong> loi promulguée le 23 décembre 2026 ; suivre les décrets.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">NIS2</span><span class="tag">ANSSI</span><span class="tag">Loi Résilience</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-conformite')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M3 10 12 3l9 7M5 10v9M10 10v9M14 10v9M19 10v9M3 21h18"/></svg>
+                            </div>
+                            <h3>Règlement DORA</h3>
+                        </div>
+                        <h3 class="quiz-question">Quels sont les 5 piliers du règlement DORA ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Résilience numérique de la finance</h4>
+                        <p>Applicable depuis le 17 janvier 2025 (à ne pas confondre avec les métriques DORA) :</p>
+                        <ul>
+                            <li><strong>Risques TIC :</strong> gouvernance et maîtrise.</li>
+                            <li><strong>Incidents :</strong> classification et déclaration.</li>
+                            <li><strong>Tests de résilience :</strong> dont tests d'intrusion avancés (TLPT).</li>
+                            <li><strong>Prestataires TIC</strong> et <strong>partage d'informations</strong> sur les menaces.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">DORA</span><span class="tag">Banque</span><span class="tag">Tiers TIC</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-conformite')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg>
+                            </div>
+                            <h3>RGPD &amp; Projets IT</h3>
+                        </div>
+                        <h3 class="quiz-question">Qu'exigent le « privacy by design » et la violation de données dans un projet IT ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Protéger les données dès la conception</h4>
+                        <p>La conformité se prépare au cadrage, pas à la recette :</p>
+                        <ul>
+                            <li><strong>Minimisation :</strong> ne collecter que le nécessaire.</li>
+                            <li><strong>AIPD :</strong> analyse d'impact si le risque est élevé.</li>
+                            <li><strong>Violation :</strong> notifier la CNIL sous 72 heures, sauf risque improbable.</li>
+                            <li><strong>Personnes :</strong> les informer si le risque est élevé.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">RGPD</span><span class="tag">AIPD</span><span class="tag">DPO</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-conformite')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 8 5-3 5 3-2-8M9.5 9l2 2 3.5-4"/></svg>
+                            </div>
+                            <h3>ISO/IEC 27001</h3>
+                        </div>
+                        <h3 class="quiz-question">Que certifie l'ISO 27001 et comment sont organisées ses mesures de sécurité ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Un système de management (SMSI)</h4>
+                        <p>La version 2022 propose 93 mesures en annexe A, choisies selon les risques :</p>
+                        <ul>
+                            <li><strong>Organisationnelles :</strong> 37 mesures.</li>
+                            <li><strong>Personnes :</strong> 8 mesures.</li>
+                            <li><strong>Physiques :</strong> 14 mesures.</li>
+                            <li><strong>Technologiques :</strong> 34 mesures.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">SMSI</span><span class="tag">Audit</span><span class="tag">PDCA</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-conformite')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M8 11h6M11 8v6"/></svg>
+                            </div>
+                            <h3>EBIOS Risk Manager</h3>
+                        </div>
+                        <h3 class="quiz-question">Citez les 5 ateliers de la méthode EBIOS Risk Manager.</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>La méthode d'analyse de l'ANSSI</h4>
+                        <p>Des enjeux métiers jusqu'au plan de traitement :</p>
+                        <ul>
+                            <li><strong>1 et 2 :</strong> cadrage et socle de sécurité, puis sources de risque.</li>
+                            <li><strong>3 :</strong> scénarios stratégiques (écosystème).</li>
+                            <li><strong>4 :</strong> scénarios opérationnels (modes d'attaque).</li>
+                            <li><strong>5 :</strong> traitement du risque et risques résiduels.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">EBIOS RM</span><span class="tag">ANSSI</span><span class="tag">Risques</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-conformite')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <!-- ===== WORKPLACE ===== -->
+            <h2 class="category-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+                Poste de Travail &amp; M365
+                <span class="badge-new">Nouveau</span>
+            </h2>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+                            </div>
+                            <h3>Microsoft Intune</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle différence entre gérer un appareil (MDM) et protéger uniquement les applications (MAM) ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Gestion moderne des terminaux</h4>
+                        <p>Intune administre postes et mobiles depuis le cloud :</p>
+                        <ul>
+                            <li><strong>MDM :</strong> l'appareil est enrôlé, configuré et effaçable.</li>
+                            <li><strong>MAM :</strong> seules les données des applications pro sont protégées (BYOD).</li>
+                            <li><strong>Conformité :</strong> chiffrement, version d'OS, code de verrouillage.</li>
+                            <li><strong>Déploiement :</strong> applications et mises à jour par anneaux.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">MDM</span><span class="tag">MAM</span><span class="tag">BYOD</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-workplace')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M5 15c-2 2-2 6-2 6s4 0 6-2M9 15l-3-3c2-6 8-9 15-9 0 7-3 13-9 15zM15 9h.01"/></svg>
+                            </div>
+                            <h3>Windows Autopilot</h3>
+                        </div>
+                        <h3 class="quiz-question">Comment Autopilot change-t-il la préparation d'un poste neuf ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Le poste prêt sans masterisation</h4>
+                        <p>Le matériel peut aller directement du fournisseur à l'utilisateur :</p>
+                        <ul>
+                            <li><strong>Inscription :</strong> l'appareil est rattaché à l'organisation.</li>
+                            <li><strong>Connexion :</strong> l'utilisateur s'identifie au premier démarrage.</li>
+                            <li><strong>Configuration :</strong> Intune applique politiques et applications.</li>
+                            <li><strong>Réemploi :</strong> réinitialisation sans reconstruire d'image.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Autopilot</span><span class="tag">Zero Touch</span><span class="tag">Entra ID</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-workplace')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M12 11v4a6 6 0 0 1-1 3M8 20c1-2 1-4 1-9a3 3 0 0 1 6 0v3M5 17c.5-2 .5-4 .5-6a6.500 6.5 0 0 1 13 0c0 3 0 5-.5 7"/></svg>
+                            </div>
+                            <h3>Windows Hello for Business</h3>
+                        </div>
+                        <h3 class="quiz-question">Pourquoi Windows Hello est-il plus sûr qu'un mot de passe ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Authentification sans mot de passe</h4>
+                        <p>Une clé liée à l'appareil, déverrouillée par un geste local :</p>
+                        <ul>
+                            <li><strong>Clé asymétrique :</strong> la clé privée reste protégée sur le poste (TPM).</li>
+                            <li><strong>Biométrie ou PIN :</strong> ils ne circulent pas sur le réseau.</li>
+                            <li><strong>Anti-hameçonnage :</strong> aucun secret à saisir sur un faux site.</li>
+                            <li><strong>Déploiement :</strong> pilote, vagues, secours prévu.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Passwordless</span><span class="tag">TPM</span><span class="tag">FIDO2</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-workplace')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0M10 16l1.500 1.500 3-3"/></svg>
+                            </div>
+                            <h3>Accès Conditionnel</h3>
+                        </div>
+                        <h3 class="quiz-question">Sur quels signaux l'accès conditionnel s'appuie-t-il pour décider ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Le moteur de décision Zero Trust</h4>
+                        <p>Dans Microsoft Entra ID : « si ces conditions, alors ces contrôles » :</p>
+                        <ul>
+                            <li><strong>Signaux :</strong> utilisateur, application, appareil, lieu, risque.</li>
+                            <li><strong>Décision :</strong> autoriser, exiger MFA ou appareil conforme, bloquer.</li>
+                            <li><strong>Prudence :</strong> tester en mode rapport seul avant d'appliquer.</li>
+                            <li><strong>Secours :</strong> comptes d'urgence surveillés.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Entra ID</span><span class="tag">MFA</span><span class="tag">Zero Trust</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-workplace')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                            </div>
+                            <h3>Migration vers Exchange Online</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelles sont les principales méthodes de migration vers Exchange Online ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Bascule, hybride ou progressive</h4>
+                        <p>Le choix dépend du volume, de la coexistence souhaitée et de la source :</p>
+                        <ul>
+                            <li><strong>Cutover :</strong> tout en une fois, pour les petits périmètres.</li>
+                            <li><strong>Hybride :</strong> coexistence et déplacements par vagues.</li>
+                            <li><strong>IMAP :</strong> depuis une messagerie non Exchange (courriels seuls).</li>
+                            <li><strong>À préparer :</strong> annuaire, DNS, flux SMTP, communication.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Exchange</span><span class="tag">Hybride</span><span class="tag">Vagues</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-workplace')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== FINOPS ===== -->
+            <h2 class="category-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9a4 4 0 1 0 0 6M7 11h6M7 13.500h5"/></svg>
+                FinOps &amp; Achats IT
+                <span class="badge-new">Nouveau</span>
+            </h2>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg>
+                            </div>
+                            <h3>CAPEX &amp; OPEX</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle différence entre CAPEX et OPEX, et qu'est-ce que le Cloud change ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Deux natures de dépense</h4>
+                        <p>La distinction pèse sur le budget et la décision d'investir :</p>
+                        <ul>
+                            <li><strong>CAPEX :</strong> investissement amorti sur plusieurs années.</li>
+                            <li><strong>OPEX :</strong> charge de fonctionnement de l'exercice.</li>
+                            <li><strong>Cloud :</strong> souvent de l'OPEX, variable avec l'usage.</li>
+                            <li><strong>Réflexe :</strong> valider le traitement avec la finance.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">CAPEX</span><span class="tag">OPEX</span><span class="tag">Budget</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-finops')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 6"/></svg>
+                            </div>
+                            <h3>Coût Total de Possession</h3>
+                        </div>
+                        <h3 class="quiz-question">Que faut-il inclure dans un TCO au-delà du prix d'achat ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Comparer sur toute la durée de vie</h4>
+                        <p>Le moins cher à l'achat n'est pas toujours le moins cher à l'usage :</p>
+                        <ul>
+                            <li><strong>Acquisition :</strong> matériel, licences, intégration.</li>
+                            <li><strong>Exploitation :</strong> support, maintenance, énergie, équipes.</li>
+                            <li><strong>Transition :</strong> migration, formation, double run.</li>
+                            <li><strong>Sortie :</strong> réversibilité et décommissionnement.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">TCO</span><span class="tag">ROI</span><span class="tag">Cycle de vie</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-finops')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6zM14 2v4h4M9 12h6M9 16h6"/></svg>
+                            </div>
+                            <h3>Appels d'Offres</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle différence entre RFI, RFP et RFQ ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Du besoin au contrat</h4>
+                        <p>Trois consultations pour trois niveaux de maturité :</p>
+                        <ul>
+                            <li><strong>RFI :</strong> explorer le marché.</li>
+                            <li><strong>RFP :</strong> demander une solution à un besoin décrit.</li>
+                            <li><strong>RFQ :</strong> demander un prix sur un besoin figé.</li>
+                            <li><strong>Notation :</strong> grille et pondération fixées avant réception.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">RFI</span><span class="tag">RFP</span><span class="tag">RFQ</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-finops')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 12l3 3 5-6"/></svg>
+                            </div>
+                            <h3>Contrats &amp; SLA</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelles clauses vérifiez-vous avant de signer avec un prestataire IT ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Sécuriser la relation fournisseur</h4>
+                        <p>Un bon contrat prévoit aussi ce qui se passe quand cela va mal :</p>
+                        <ul>
+                            <li><strong>Niveaux de service :</strong> indicateurs, mesure, pénalités.</li>
+                            <li><strong>Sécurité :</strong> notification d'incident et droit d'audit.</li>
+                            <li><strong>Données :</strong> localisation, propriété, restitution.</li>
+                            <li><strong>Réversibilité :</strong> délais, formats, assistance.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">SLA</span><span class="tag">Pénalités</span><span class="tag">Réversibilité</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-finops')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8M15 17h6v-6"/></svg>
+                            </div>
+                            <h3>Optimiser la Facture Cloud</h3>
+                        </div>
+                        <h3 class="quiz-question">Citez quatre leviers pour réduire une facture Cloud sans dégrader le service.</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Les leviers d'optimisation</h4>
+                        <p>On agit d'abord sur l'usage, puis sur le tarif :</p>
+                        <ul>
+                            <li><strong>Supprimer :</strong> ressources orphelines ou oubliées.</li>
+                            <li><strong>Planifier :</strong> arrêter le hors production la nuit et le week-end.</li>
+                            <li><strong>Ajuster :</strong> dimensionner selon l'usage réel.</li>
+                            <li><strong>S'engager :</strong> réservations sur les charges stables.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Rightsizing</span><span class="tag">Réservations</span><span class="tag">Tagging</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-finops')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== SRE ===== -->
+            <h2 class="category-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+                SRE &amp; Observabilité
+                <span class="badge-new">Nouveau</span>
+            </h2>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+                            </div>
+                            <h3>SLI, SLO &amp; SLA</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle différence entre SLI, SLO et SLA ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Mesurer, viser, s'engager</h4>
+                        <p>Trois notions à ne pas confondre :</p>
+                        <ul>
+                            <li><strong>SLI :</strong> la mesure (ex. taux de requêtes réussies).</li>
+                            <li><strong>SLO :</strong> l'objectif interne (ex. 99,9 % sur 30 jours).</li>
+                            <li><strong>SLA :</strong> l'engagement contractuel, avec conséquences.</li>
+                            <li><strong>Règle :</strong> un SLO plus strict que le SLA laisse une marge.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">SLI</span><span class="tag">SLO</span><span class="tag">SLA</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-sre')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M8 3c0 6 8 6 8 9s-8 3-8 9M16 3c0 6-8 6-8 9s8 3 8 9"/></svg>
+                            </div>
+                            <h3>Budget d'Erreur</h3>
+                        </div>
+                        <h3 class="quiz-question">Que permet le budget d'erreur et combien vaut-il pour un SLO de 99,9 % ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Arbitrer vitesse et fiabilité</h4>
+                        <p>C'est la part d'échec tolérée : 100 % moins le SLO.</p>
+                        <ul>
+                            <li><strong>99,9 % sur 30 jours :</strong> environ 43 minutes.</li>
+                            <li><strong>99,99 % sur 30 jours :</strong> environ 4 minutes.</li>
+                            <li><strong>Budget disponible :</strong> on peut livrer des changements.</li>
+                            <li><strong>Budget épuisé :</strong> priorité à la fiabilité.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Error Budget</span><span class="tag">SLO</span><span class="tag">Release</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-sre')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </div>
+                            <h3>Les Trois Piliers</h3>
+                        </div>
+                        <h3 class="quiz-question">Quelle différence entre supervision et observabilité ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Métriques, journaux, traces</h4>
+                        <p>La supervision signale un symptôme connu ; l'observabilité aide à comprendre l'imprévu :</p>
+                        <ul>
+                            <li><strong>Métriques :</strong> des chiffres dans le temps.</li>
+                            <li><strong>Journaux :</strong> des événements détaillés et horodatés.</li>
+                            <li><strong>Traces :</strong> le parcours d'une requête entre services.</li>
+                            <li><strong>Standard :</strong> OpenTelemetry pour les collecter.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">OpenTelemetry</span><span class="tag">Logs</span><span class="tag">APM</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-sre')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M4 18a8 8 0 1 1 16 0zM12 18l4-6"/></svg>
+                            </div>
+                            <h3>Les 4 Signaux d'Or</h3>
+                        </div>
+                        <h3 class="quiz-question">Quels sont les 4 signaux d'or à surveiller sur un service ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Le tableau de bord essentiel</h4>
+                        <p>Issus des pratiques SRE de Google :</p>
+                        <ul>
+                            <li><strong>Latence :</strong> temps de réponse.</li>
+                            <li><strong>Trafic :</strong> volume de demandes.</li>
+                            <li><strong>Erreurs :</strong> part des requêtes en échec.</li>
+                            <li><strong>Saturation :</strong> proximité des limites de capacité.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Latence</span><span class="tag">Saturation</span><span class="tag">Alerting</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-sre')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="front-default">
+                            <div class="svg-container">
+                                <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/></svg>
+                            </div>
+                            <h3>Toil &amp; Post-mortem</h3>
+                        </div>
+                        <h3 class="quiz-question">Qu'appelle-t-on le « toil » et comment le réduire ?</h3>
+                        <div class="tap-hint">👆 Taper pour retourner</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <h4>Apprendre et automatiser</h4>
+                        <p>Le toil est le travail manuel, répétitif, sans valeur durable :</p>
+                        <ul>
+                            <li><strong>Mesurer :</strong> Google vise moins de 50 % du temps des SRE.</li>
+                            <li><strong>Automatiser :</strong> les tâches fréquentes d'abord.</li>
+                            <li><strong>Post-mortem :</strong> sans reproche, centré sur le système.</li>
+                            <li><strong>Suivi :</strong> chaque action a un responsable et une date.</li>
+                        </ul>
+                        <div class="tag-list"><span class="tag">Toil</span><span class="tag">Automatisation</span><span class="tag">Post-mortem</span></div>
+                        <button class="btn btn-cv btn-details" onclick="event.stopPropagation(); openModal('details-sre')">📖 Chapitres détaillés</button>
+                        <div class="quiz-actions">
+                            <button class="btn btn-known" onclick="markCard(event, this, 'known')">✅ Su</button>
+                            <button class="btn btn-review" onclick="markCard(event, this, 'review')">❌ À revoir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </main>
 
@@ -1877,6 +2849,566 @@
     <!-- ========================================== -->
     <!-- MODALES DES CHAPITRES DÉTAILLÉS            -->
     <!-- ========================================== -->
+
+    
+    <div id="details-posture" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-posture')">&times;</span>
+            <h4>Cours Détaillé : Posture du Chef de Projet</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Matrice pouvoir intérêt des parties prenantes">
+                    <defs><marker id="ar-stake" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="320" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">MATRICE POUVOIR / INTÉRÊT</text>
+                    <rect x="60" y="40" width="250" height="150" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="185" y="103" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">Satisfaire</text>
+                    <text x="185" y="122" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Direction, financeurs</text>
+                    <text x="185" y="139" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Points courts et ciblés</text>
+                    <rect x="330" y="40" width="250" height="150" rx="10" fill="rgba(239,68,68,0.13)" stroke="#ef4444" stroke-width="2"/>
+                    <text x="455" y="103" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">Gérer de près</text>
+                    <text x="455" y="122" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Sponsor, métier clé</text>
+                    <text x="455" y="139" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">COPIL et échanges fréquents</text>
+                    <rect x="60" y="205" width="250" height="150" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="185" y="268" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">Surveiller</text>
+                    <text x="185" y="287" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Fonctions périphériques</text>
+                    <text x="185" y="304" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Information générale</text>
+                    <rect x="330" y="205" width="250" height="150" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="455" y="268" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">Informer</text>
+                    <text x="455" y="287" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Utilisateurs, support</text>
+                    <text x="455" y="304" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Démos, FAQ, formation</text>
+                    <line x1="35" y1="355" x2="35" y2="50" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-stake)"/>
+                    <line x1="60" y1="372" x2="575" y2="372" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-stake)"/>
+                    <text x="320" y="392" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="middle">INTÉRÊT</text>
+                    <text x="20" y="32" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="currentColor" text-anchor="start">POUVOIR</text>
+                </svg>
+                <div class="schema-caption">Schéma : Matrice Pouvoir / Intérêt — adapter l'effort de communication</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : Communiquer et engager</h5>
+                <p>Le chef de projet passe une grande partie de son temps à <strong>communiquer</strong>. Un plan de communication précise pour chaque public le message, le canal, la fréquence et l'émetteur.</p>
+                <ul>
+                    <li><strong>Cartographier</strong> dès le cadrage, puis réviser à chaque phase : les positions évoluent.</li>
+                    <li><strong>Écouter activement :</strong> reformuler l'objection avant d'y répondre.</li>
+                    <li><strong>Parler métier :</strong> traduire la technique en impact, délai et coût.</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : Décider et arbitrer</h5>
+                <p>La gouvernance distingue le <strong>COPROJ</strong> (pilotage opérationnel) du <strong>COPIL</strong> (arbitrages sur le périmètre, le budget et le calendrier). Toute décision est consignée avec sa date et son responsable.</p>
+                <ul>
+                    <li><strong>Alerter tôt :</strong> un risque signalé à temps laisse des options.</li>
+                    <li><strong>Savoir dire non :</strong> accepter un ajout, c'est nommer ce qu'il décale.</li>
+                </ul>
+            </div>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Déroulé de la gestion d'une crise en production">
+                    <defs><marker id="ar-crise" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">CONDUITE D'UNE CRISE</text>
+                    <rect x="20" y="45" width="165" height="80" rx="10" fill="rgba(239,68,68,0.13)" stroke="#ef4444" stroke-width="2"/>
+                    <text x="102.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">1. Détecter</text>
+                    <text x="102.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Alerte, qualification</text>
+                    <line x1="189" y1="85" x2="213" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-crise)"/>
+                    <rect x="218" y="45" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">2. Mobiliser</text>
+                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Cellule de crise</text>
+                    <line x1="387" y1="85" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-crise)"/>
+                    <rect x="416" y="45" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="498.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">3. Contenir</text>
+                    <text x="498.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Rollback ou contournement</text>
+                    <line x1="498" y1="129" x2="498" y2="162" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-crise)"/>
+                    <rect x="416" y="168" width="165" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="498.5" y="204.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">4. Rétablir</text>
+                    <text x="498.5" y="223.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Service vérifié</text>
+                    <line x1="412" y1="208" x2="388" y2="208" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-crise)"/>
+                    <rect x="218" y="168" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300.5" y="204.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">5. Apprendre</text>
+                    <text x="300.5" y="223.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">REX sans coupable</text>
+                    <rect x="20" y="168" width="165" height="80" rx="10" fill="rgba(14,165,233,0.13)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="102.5" y="204.5" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">En continu</text>
+                    <text x="102.5" y="223.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Communication datée</text>
+                    <text x="300" y="283" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Critères de retour arrière décidés AVANT la mise en production</text>
+                </svg>
+                <div class="schema-caption">Schéma : Déroulé d'une crise — du signal d'alerte au retour d'expérience</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : Tenir en situation de crise</h5>
+                <p>En crise, les rôles sont répartis : <strong>un pilote</strong>, des experts qui diagnostiquent, <strong>un porte-parole</strong> et une personne qui tient la main courante. Le calme du pilote conditionne celui de l'équipe.</p>
+                <ul>
+                    <li><strong>Relayer</strong> les équipes au-delà de quelques heures.</li>
+                    <li><strong>Clore</strong> avec des actions datées et un responsable pour chacune.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="details-ia" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-ia')">&times;</span>
+            <h4>Cours Détaillé : IA &amp; AIOps</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture d'un système RAG">
+                    <defs><marker id="ar-rag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#a855f7" text-anchor="middle">1. PRÉPARATION (EN AMONT)</text>
+                    <rect x="20" y="38" width="165" height="75" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="102.5" y="72" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Documents</text>
+                    <text x="102.5" y="91" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Wiki, procédures</text>
+                    <line x1="189" y1="75" x2="213" y2="75" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-rag)"/>
+                    <rect x="218" y="38" width="165" height="75" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="300.5" y="72" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Découpage</text>
+                    <text x="300.5" y="91" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">+ embeddings</text>
+                    <line x1="387" y1="75" x2="411" y2="75" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-rag)"/>
+                    <rect x="416" y="38" width="165" height="75" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="498.5" y="72" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Base vectorielle</text>
+                    <text x="498.5" y="91" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Droits d'accès inclus</text>
+                    <text x="150" y="155" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" text-anchor="middle">2. À CHAQUE QUESTION</text>
+                    <rect x="20" y="175" width="165" height="75" rx="10" fill="rgba(14,165,233,0.13)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="102.5" y="209" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#0ea5e9" text-anchor="middle">Question</text>
+                    <text x="102.5" y="228" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Utilisateur</text>
+                    <line x1="189" y1="212" x2="213" y2="212" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-rag)"/>
+                    <rect x="218" y="175" width="165" height="75" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300.5" y="209" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">Recherche</text>
+                    <text x="300.5" y="228" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Passages pertinents</text>
+                    <line x1="387" y1="212" x2="411" y2="212" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-rag)"/>
+                    <rect x="416" y="175" width="165" height="75" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="498.5" y="209" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">LLM</text>
+                    <text x="498.5" y="228" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Question + extraits</text>
+                    <line x1="470" y1="117" x2="330" y2="170" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-rag)"/>
+                    <line x1="498" y1="254" x2="498" y2="272" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-rag)"/>
+                    <rect x="150" y="275" width="430" height="40" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="365" y="300" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">Réponse avec citation des sources</text>
+                </svg>
+                <div class="schema-caption">Schéma : Chaîne RAG — indexation en amont, puis réponse sourcée</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : Des LLM au RAG</h5>
+                <p>Un <strong>LLM</strong> ne consulte pas vos données par défaut. Le <strong>RAG</strong> lui fournit au moment de la question les passages utiles, ce qui permet de citer les sources et de mettre à jour la connaissance sans réentraîner le modèle.</p>
+                <ul>
+                    <li><strong>Droits d'accès :</strong> la recherche ne doit remonter que ce que l'utilisateur peut lire.</li>
+                    <li><strong>Évaluer :</strong> un jeu de questions de référence, rejoué à chaque changement.</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : Conduire un projet IA</h5>
+                <p>Partir d'un <strong>cas d'usage</strong> mesurable, pas de la technologie. Un pilote limité compare le gain obtenu au coût, au risque et à l'effort d'adoption avant toute généralisation.</p>
+                <ul>
+                    <li><strong>Données :</strong> qualité, classification et confidentialité.</li>
+                    <li><strong>Coûts :</strong> suivre la consommation de tokens (FinOps).</li>
+                    <li><strong>Adoption :</strong> former, et dire clairement ce que l'outil ne sait pas faire.</li>
+                </ul>
+            </div>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pyramide des risques de l'AI Act">
+                    <defs><marker id="ar-aiact" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">AI ACT : QUATRE NIVEAUX DE RISQUE</text>
+                    <rect x="170" y="40" width="260" height="62" rx="10" fill="rgba(239,68,68,0.13)" stroke="#ef4444" stroke-width="2"/>
+                    <text x="300" y="67.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">Inacceptable : interdit</text>
+                    <text x="300" y="86.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Depuis février 2025</text>
+                    <rect x="125" y="110" width="350" height="62" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="300" y="137.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">Haut risque</text>
+                    <text x="300" y="156.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Annexe III : déc. 2027 • Annexe I : août 2028</text>
+                    <rect x="75" y="180" width="450" height="62" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300" y="207.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">Obligations de transparence</text>
+                    <text x="300" y="226.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Chatbots, deepfakes : depuis août 2026</text>
+                    <rect x="25" y="250" width="550" height="62" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="300" y="277.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">Risque minimal</text>
+                    <text x="300" y="296.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Filtres anti-spam, jeux vidéo…</text>
+                </svg>
+                <div class="schema-caption">Schéma : AI Act — niveaux de risque et dates d'application (après l'omnibus numérique de 2026)</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : AIOps et cadre réglementaire</h5>
+                <p>L'<strong>AIOps</strong> complète la supervision et les pratiques ITIL ; il ne remplace ni une CMDB fiable ni des runbooks éprouvés. Côté droit, l'<strong>AI Act</strong> répartit les obligations entre fournisseurs et déployeurs.</p>
+                <ul>
+                    <li><strong>Pratiques interdites :</strong> jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial.</li>
+                    <li><strong>Calendrier :</strong> vérifier les textes à jour, il a été modifié en 2026.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="details-conformite" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-conformite')">&times;</span>
+            <h4>Cours Détaillé : Cybersécurité &amp; Conformité</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Délais de notification des incidents NIS2, DORA et RGPD">
+                    <defs><marker id="ar-notif" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">NOTIFIER UN INCIDENT</text>
+                    <text x="20" y="82" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#a855f7" text-anchor="start">NIS2</text>
+                    <rect x="85" y="48" width="155" height="62" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="162.5" y="75.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">24 h</text>
+                    <text x="162.5" y="94.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Alerte précoce</text>
+                    <line x1="243" y1="79" x2="258" y2="79" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-notif)"/>
+                    <rect x="263" y="48" width="155" height="62" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="340.5" y="75.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">72 h</text>
+                    <text x="340.5" y="94.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Notification</text>
+                    <line x1="421" y1="79" x2="436" y2="79" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-notif)"/>
+                    <rect x="441" y="48" width="145" height="62" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="513.5" y="75.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">1 mois</text>
+                    <text x="513.5" y="94.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Rapport final</text>
+                    <text x="20" y="162" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#3b82f6" text-anchor="start">DORA</text>
+                    <rect x="85" y="128" width="155" height="62" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="162.5" y="155.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">4 h</text>
+                    <text x="162.5" y="174.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Après classement majeur</text>
+                    <line x1="243" y1="159" x2="258" y2="159" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-notif)"/>
+                    <rect x="263" y="128" width="155" height="62" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="340.5" y="155.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">72 h</text>
+                    <text x="340.5" y="174.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Rapport intermédiaire</text>
+                    <line x1="421" y1="159" x2="436" y2="159" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-notif)"/>
+                    <rect x="441" y="128" width="145" height="62" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="513.5" y="155.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">1 mois</text>
+                    <text x="513.5" y="174.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Rapport final</text>
+                    <text x="20" y="242" font-family="Poppins, sans-serif" font-size="14" font-weight="800" fill="#22c55e" text-anchor="start">RGPD</text>
+                    <rect x="85" y="208" width="501" height="62" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="335.5" y="235.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">72 h</text>
+                    <text x="335.5" y="254.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Violation de données : notification à la CNIL</text>
+                    <text x="300" y="300" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700" fill="#ef4444" text-anchor="middle">DORA : la première notification part au plus tard 24 h après la détection</text>
+                </svg>
+                <div class="schema-caption">Schéma : Délais de notification à connaître — NIS2, DORA et RGPD</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : NIS2 et DORA</h5>
+                <p><strong>NIS2</strong> est une directive : chaque État la transpose. <strong>DORA</strong> est un règlement, directement applicable au secteur financier, qui prime sur NIS2 pour les sujets qu'il couvre.</p>
+                <ul>
+                    <li><strong>Responsabilité de la direction :</strong> elle approuve et supervise les mesures de sécurité.</li>
+                    <li><strong>Sanctions NIS2 :</strong> des plafonds d'au moins 10 M€ ou 2 % du chiffre d'affaires mondial (entités essentielles), 7 M€ ou 1,4 % (entités importantes).</li>
+                    <li><strong>Chaîne d'approvisionnement :</strong> la sécurité des fournisseurs en fait partie.</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : ISO 27001 et analyse de risques</h5>
+                <p>L'<strong>ISO 27001</strong> certifie un système de management de la sécurité, pas un produit. <strong>EBIOS RM</strong> aide à identifier les scénarios de risque et à justifier les mesures retenues.</p>
+                <ul>
+                    <li><strong>Déclaration d'applicabilité :</strong> justifie les mesures retenues ou écartées.</li>
+                    <li><strong>Amélioration continue :</strong> audits internes, revue de direction, cycle PDCA.</li>
+                </ul>
+            </div>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Les cinq ateliers EBIOS Risk Manager">
+                    <defs><marker id="ar-ebios" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">EBIOS RISK MANAGER</text>
+                    <rect x="20" y="45" width="175" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="107.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">1. Cadrage</text>
+                    <text x="107.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Socle de sécurité</text>
+                    <line x1="199" y1="85" x2="209" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-ebios)"/>
+                    <rect x="213" y="45" width="175" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">2. Sources</text>
+                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Qui, et dans quel but</text>
+                    <line x1="392" y1="85" x2="402" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-ebios)"/>
+                    <rect x="406" y="45" width="175" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="493.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">3. Stratégique</text>
+                    <text x="493.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Écosystème, tiers</text>
+                    <line x1="493" y1="129" x2="493" y2="162" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-ebios)"/>
+                    <rect x="406" y="168" width="175" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="493.5" y="204.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">4. Opérationnel</text>
+                    <text x="493.5" y="223.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Modes d'attaque</text>
+                    <line x1="402" y1="208" x2="392" y2="208" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-ebios)"/>
+                    <rect x="213" y="168" width="175" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="300.5" y="204.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">5. Traitement</text>
+                    <text x="300.5" y="223.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Plan et risque résiduel</text>
+                    <path d="M 209 208 L 107 208 L 107 132" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar-ebios)"/>
+                    <text x="107" y="233" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#f59e0b" text-anchor="middle">Réévaluer</text>
+                    <text x="300" y="290" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Cycle stratégique : ateliers 1 à 5 • Cycle opérationnel : ateliers 4 et 5 plus souvent</text>
+                </svg>
+                <div class="schema-caption">Schéma : Les 5 ateliers EBIOS RM, une démarche itérative</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : Intégrer la conformité au projet</h5>
+                <p>La sécurité et la protection des données sont des <strong>exigences du cahier des charges</strong>, avec un jalon de validation avant la mise en production.</p>
+                <ul>
+                    <li><strong>Cadrage :</strong> classifier les données, consulter RSSI et DPO.</li>
+                    <li><strong>Achats :</strong> clauses d'audit, de notification et de réversibilité.</li>
+                    <li><strong>Recette :</strong> tests de sécurité et restauration vérifiée.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <div id="details-workplace" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-workplace')">&times;</span>
+            <h4>Cours Détaillé : Poste de Travail &amp; M365</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parcours d'un poste avec Autopilot et Intune">
+                    <defs><marker id="ar-enrol" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">PARCOURS D'UN POSTE NEUF</text>
+                    <rect x="20" y="45" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="102.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">1. Commande</text>
+                    <text x="102.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Appareil inscrit</text>
+                    <line x1="189" y1="85" x2="213" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-enrol)"/>
+                    <rect x="218" y="45" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">2. Livraison</text>
+                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Directement à l'agent</text>
+                    <line x1="387" y1="85" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-enrol)"/>
+                    <rect x="416" y="45" width="165" height="80" rx="10" fill="rgba(14,165,233,0.13)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="498.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#0ea5e9" text-anchor="middle">3. Connexion</text>
+                    <text x="498.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Identité Entra ID</text>
+                    <rect x="20" y="150" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="102.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">4. Enrôlement</text>
+                    <text x="102.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Intune (MDM)</text>
+                    <rect x="218" y="150" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="300.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">5. Configuration</text>
+                    <text x="300.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Politiques et applis</text>
+                    <rect x="416" y="150" width="165" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="498.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">6. Conforme</text>
+                    <text x="498.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Accès aux données</text>
+                    <text x="300" y="272" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Tester chaque profil sur un groupe pilote avant généralisation</text>
+                </svg>
+                <div class="schema-caption">Schéma : Du fournisseur à l'utilisateur sans image à préparer</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : Gérer le poste depuis le cloud</h5>
+                <p>La gestion moderne remplace l'image préparée à la main par des <strong>politiques</strong> appliquées en continu. Un appareil non conforme peut perdre l'accès aux données.</p>
+                <ul>
+                    <li><strong>Anneaux de déploiement :</strong> pilote, puis vagues de plus en plus larges.</li>
+                    <li><strong>Windows 10 :</strong> le support standard a pris fin le 14 octobre 2025.</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : Identité et accès</h5>
+                <p>L'identité est le nouveau périmètre. <strong>Entra ID</strong> combine authentification forte et <strong>accès conditionnel</strong> pour adapter le contrôle au risque.</p>
+                <ul>
+                    <li><strong>Privilèges :</strong> comptes d'administration séparés et temporaires.</li>
+                    <li><strong>Licences :</strong> vérifier le niveau requis avant de concevoir la cible.</li>
+                </ul>
+            </div>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logique de l'accès conditionnel">
+                    <defs><marker id="ar-condi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">SI … ALORS …</text>
+                    <rect x="20" y="45" width="165" height="210" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="102.5" y="121" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">Signaux</text>
+                    <text x="102.5" y="140" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Utilisateur</text>
+                    <text x="102.5" y="157" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Appareil</text>
+                    <text x="102.5" y="174" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Application</text>
+                    <text x="102.5" y="191" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Lieu et risque</text>
+                    <line x1="189" y1="150" x2="213" y2="150" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-condi)"/>
+                    <rect x="218" y="95" width="165" height="110" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="300.5" y="138" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Politique</text>
+                    <text x="300.5" y="157" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Évaluation à</text>
+                    <text x="300.5" y="174" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">la connexion</text>
+                    <line x1="387" y1="125" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-condi)"/>
+                    <line x1="387" y1="150" x2="411" y2="150" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-condi)"/>
+                    <line x1="387" y1="175" x2="411" y2="218" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-condi)"/>
+                    <rect x="416" y="45" width="165" height="65" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="498.5" y="74" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">Autoriser</text>
+                    <text x="498.5" y="93" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Accès accordé</text>
+                    <rect x="416" y="118" width="165" height="65" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="498.5" y="147" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">Exiger</text>
+                    <text x="498.5" y="166" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">MFA, poste conforme</text>
+                    <rect x="416" y="191" width="165" height="65" rx="10" fill="rgba(239,68,68,0.13)" stroke="#ef4444" stroke-width="2"/>
+                    <text x="498.5" y="220" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">Bloquer</text>
+                    <text x="498.5" y="239" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Accès refusé</text>
+                    <text x="300" y="283" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Mode « rapport seul » d'abord, et comptes d'urgence toujours disponibles</text>
+                </svg>
+                <div class="schema-caption">Schéma : Accès conditionnel — signaux, décision, contrôle</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : Réussir une migration</h5>
+                <p>Une migration se joue sur la <strong>préparation</strong> et l'<strong>accompagnement</strong> autant que sur la technique : inventaire, pilote, vagues, support renforcé après chaque bascule.</p>
+                <ul>
+                    <li><strong>Critères de passage :</strong> fixés avant chaque vague.</li>
+                    <li><strong>Communiquer :</strong> ce qui change, quand, et qui appeler.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="details-finops" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-finops')">&times;</span>
+            <h4>Cours Détaillé : FinOps &amp; Achats IT</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cycle FinOps et responsabilités">
+                    <defs><marker id="ar-finloop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">LE CYCLE FINOPS EN CONTINU</text>
+                    <rect x="20" y="45" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="102.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">1. Informer</text>
+                    <text x="102.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Tags et répartition</text>
+                    <line x1="189" y1="85" x2="213" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-finloop)"/>
+                    <rect x="218" y="45" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">2. Optimiser</text>
+                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Usage puis tarif</text>
+                    <line x1="387" y1="85" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-finloop)"/>
+                    <rect x="416" y="45" width="165" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="498.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">3. Opérer</text>
+                    <text x="498.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Suivi et règles</text>
+                    <rect x="20" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="102.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Finance</text>
+                    <text x="102.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Budget et prévision</text>
+                    <rect x="218" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="300.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Technique</text>
+                    <text x="300.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Architecture, usage</text>
+                    <rect x="416" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="498.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Métier</text>
+                    <text x="498.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Valeur et priorités</text>
+                    <text x="300" y="272" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Objectif : la valeur obtenue pour chaque euro, pas seulement la baisse des coûts</text>
+                </svg>
+                <div class="schema-caption">Schéma : Le cycle FinOps, une responsabilité partagée</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : Rendre les coûts visibles</h5>
+                <p>Sans <strong>affectation</strong> des coûts, personne n'agit. Des étiquettes (tags) par application, environnement et responsable permettent le <em>showback</em> puis le <em>chargeback</em>.</p>
+                <ul>
+                    <li><strong>Unité de coût :</strong> par utilisateur ou par transaction, pour suivre la valeur.</li>
+                    <li><strong>Alertes :</strong> budgets et détection des dérives.</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : Acheter et contractualiser</h5>
+                <p>Un achat réussi part d'un <strong>besoin écrit</strong> et de critères pondérés avant la réception des offres, avec les achats et le juridique.</p>
+                <ul>
+                    <li><strong>Comparer en TCO</strong> sur plusieurs années, pas au prix d'appel.</li>
+                    <li><strong>Data Act européen :</strong> il facilite le changement de fournisseur cloud ; les frais de changement sont interdits à partir du 12 janvier 2027.</li>
+                </ul>
+            </div>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Étapes d'un achat IT">
+                    <defs><marker id="ar-tender" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">LE CYCLE D'UN ACHAT IT</text>
+                    <rect x="20" y="45" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="102.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">1. Besoin</text>
+                    <text x="102.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Cahier des charges</text>
+                    <line x1="189" y1="85" x2="213" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-tender)"/>
+                    <rect x="218" y="45" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">2. Consultation</text>
+                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">RFI, RFP ou RFQ</text>
+                    <line x1="387" y1="85" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-tender)"/>
+                    <rect x="416" y="45" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="498.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">3. Évaluation</text>
+                    <text x="498.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Grille pondérée</text>
+                    <rect x="20" y="150" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="102.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">4. Contrat</text>
+                    <text x="102.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">SLA et clauses</text>
+                    <rect x="218" y="150" width="165" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="300.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">5. Pilotage</text>
+                    <text x="300.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Revues de service</text>
+                    <rect x="416" y="150" width="165" height="80" rx="10" fill="rgba(239,68,68,0.13)" stroke="#ef4444" stroke-width="2"/>
+                    <text x="498.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">6. Sortie</text>
+                    <text x="498.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Réversibilité</text>
+                    <text x="300" y="272" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">La sortie se négocie à l'entrée</text>
+                </svg>
+                <div class="schema-caption">Schéma : Du besoin à la réversibilité, le cycle d'un achat IT</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : Piloter le budget du projet</h5>
+                <p>Suivre ensemble le <strong>budget</strong>, l'<strong>engagé</strong>, le <strong>réalisé</strong> et le <strong>reste à faire</strong> évite de découvrir un dépassement à la fin.</p>
+                <ul>
+                    <li><strong>Provision :</strong> une réserve pour les risques identifiés.</li>
+                    <li><strong>Arbitrer tôt</strong> tout écart avec le sponsor.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="details-sre" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('details-sre')">&times;</span>
+            <h4>Cours Détaillé : SRE &amp; Observabilité</h4>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Budget d'erreur selon le niveau de disponibilité">
+                    <defs><marker id="ar-budget" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">BUDGET D'ERREUR SUR 30 JOURS</text>
+                    <rect x="40" y="45" width="520" height="55" rx="10" fill="rgba(239,68,68,0.13)" stroke="#ef4444" stroke-width="2"/>
+                    <text x="300" y="77.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">99 % : environ 7 h 12</text>
+                    <rect x="100" y="110" width="400" height="55" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="300" y="142.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">99,9 % : environ 43 min</text>
+                    <rect x="160" y="175" width="280" height="55" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="300" y="207.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">99,99 % : environ 4 min</text>
+                    <text x="300" y="265" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Chaque « 9 » ajouté divise le budget par dix et renchérit le service</text>
+                </svg>
+                <div class="schema-caption">Schéma : Indisponibilité tolérée sur 30 jours</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 1 : Définir la fiabilité attendue</h5>
+                <p>La <strong>SRE</strong> applique les méthodes de l'ingénierie logicielle à l'exploitation. Elle part d'un constat : viser 100 % coûte très cher et n'est pas réaliste.</p>
+                <ul>
+                    <li><strong>Choisir peu d'indicateurs,</strong> proches de ce que vit l'utilisateur.</li>
+                    <li><strong>Décider à l'avance</strong> ce qui se passe quand le budget est épuisé.</li>
+                </ul>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 2 : Observer et alerter</h5>
+                <p>Une alerte doit signaler un <strong>impact</strong> ou sa proximité, et indiquer quoi faire. Les autres signaux vont dans les tableaux de bord.</p>
+                <ul>
+                    <li><strong>Runbook</strong> lié à chaque alerte.</li>
+                    <li><strong>Revue régulière</strong> pour supprimer le bruit.</li>
+                </ul>
+            </div>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="De la collecte à l'action">
+                    <defs><marker id="ar-obs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"/></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle">LA BOUCLE D'OBSERVABILITÉ</text>
+                    <rect x="20" y="45" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"/>
+                    <text x="102.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle">Métriques</text>
+                    <text x="102.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Tendances</text>
+                    <line x1="189" y1="85" x2="213" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-obs)"/>
+                    <rect x="218" y="45" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"/>
+                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Journaux</text>
+                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Détails</text>
+                    <line x1="387" y1="85" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-obs)"/>
+                    <rect x="416" y="45" width="165" height="80" rx="10" fill="rgba(14,165,233,0.13)" stroke="#0ea5e9" stroke-width="2"/>
+                    <text x="498.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#0ea5e9" text-anchor="middle">Traces</text>
+                    <text x="498.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Parcours</text>
+                    <rect x="20" y="150" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="102.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle">Alerte sur SLO</text>
+                    <text x="102.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Impact utilisateur</text>
+                    <rect x="218" y="150" width="165" height="80" rx="10" fill="rgba(239,68,68,0.13)" stroke="#ef4444" stroke-width="2"/>
+                    <text x="300.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#ef4444" text-anchor="middle">Diagnostic</text>
+                    <text x="300.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Cause probable</text>
+                    <rect x="416" y="150" width="165" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"/>
+                    <text x="498.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle">Amélioration</text>
+                    <text x="498.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Post-mortem</text>
+                    <text x="300" y="272" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Une bonne alerte appelle une action ; sinon c'est du bruit</text>
+                </svg>
+                <div class="schema-caption">Schéma : De la télémétrie à l'amélioration continue</div>
+            </div>
+
+            <div class="chapter">
+                <h5>Chapitre 3 : Articuler SRE et ITIL</h5>
+                <p>Les deux se complètent : <strong>ITIL</strong> structure les pratiques de service (incidents, problèmes, changements), la <strong>SRE</strong> les outille par la mesure et l'automatisation.</p>
+                <ul>
+                    <li><strong>Changements :</strong> petits, fréquents et réversibles.</li>
+                    <li><strong>DORA (métriques) :</strong> fréquence, délai, taux d'échec, rétablissement.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
 
     <!-- Modale Scrum -->
     <div id="details-scrum" class="modal">
@@ -2806,7 +4338,7 @@
             <div class="audio-status-row">
                 <span id="audioPhaseBadge" class="audio-phase-badge">Prêt</span>
                 <div class="audio-now-playing">
-                    <span id="audioCounter" class="audio-counter">1 / 32</span>
+                    <span id="audioCounter" class="audio-counter">1 / 62</span>
                     <span id="audioCardTitle" class="audio-card-title">Scrum : Les Rôles</span>
                 </div>
                 <button type="button" id="audioSettingsBtn" class="audio-icon-btn" onclick="toggleAudioSettings()" title="Réglages audio" aria-label="Afficher ou masquer les réglages audio" aria-expanded="false">⚙️</button>
