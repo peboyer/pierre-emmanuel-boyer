@@ -52,11 +52,23 @@
         }
     }
 
+    // Pour le code des pages : tr() donne la langue affichée, bi() les deux (bascule automatique)
+    window.tr = (fr, en) => root.lang === 'en' ? en : fr;
+    window.bi = (fr, en) => `<span class="fr">${fr}</span><span class="en">${en}</span>`;
+
     window.applyLanguage = function (lang) {
         root.lang = lang === 'en' ? 'en' : 'fr';
         store.set('lang', root.lang);
-        document.querySelectorAll('[data-placeholder-fr]').forEach(el => {
-            el.setAttribute('placeholder', el.getAttribute('data-placeholder-' + root.lang));
+        // Textes qui ne peuvent pas contenir de <span> : attributs, <title>, <option>
+        ['placeholder', 'title', 'aria-label'].forEach(attr => {
+            document.querySelectorAll(`[data-placeholder-fr], [data-fr-${attr}]`).forEach(el => {
+                const value = el.getAttribute(`data-${root.lang}-${attr}`)
+                    || (attr === 'placeholder' && el.getAttribute(`data-placeholder-${root.lang}`));
+                if (value) el.setAttribute(attr, value);
+            });
+        });
+        document.querySelectorAll('[data-fr-text]').forEach(el => {
+            el.textContent = el.getAttribute(`data-${root.lang}-text`);
         });
         updateButtons();
         document.dispatchEvent(new CustomEvent('langchange', { detail: root.lang }));

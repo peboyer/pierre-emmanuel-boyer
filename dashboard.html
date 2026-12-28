@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
+<html lang="fr"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard Projet Control Tower — Kanban, Gantt & Risques | P-E. Boyer</title>
+    <title>Dashboard Projet Control Tower — Kanban, Gantt &amp; Risques | P-E. Boyer</title>
     <meta name="description" content="Simulateur de pilotage de projet IT (Control Tower) : KPIs dynamiques, tableau Kanban tactile, diagramme de Gantt avec jalons (VABF, UAT, Go/No-Go, VSR) et matrice des risques 3×3.">
     <link rel="icon" type="image/png" href="favicon.png">
     <meta property="og:title" content="Dashboard Projet Control Tower — Pierre-Emmanuel Boyer">
@@ -12,10 +11,10 @@
     <meta property="og:url" content="https://www.pierre-emmanuel-boyer.fr/dashboard.html">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.pierre-emmanuel-boyer.fr/banniere-linkedin.png">
-    <script defer data-domain="pierre-emmanuel-boyer.fr" src="https://plausible.io/js/script.js"></script>
+    <script defer="" data-domain="pierre-emmanuel-boyer.fr" src="https://plausible.io/js/script.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="common.css">
     <style>
@@ -353,125 +352,123 @@
 </head>
 <body>
     <nav id="site-nav"></nav>
-    <script src="i18n-dashboard.js"></script>
-    <script src="i18n.js"></script>
     <script src="common.js"></script>
 
     <header>
-        <h1>Control Tower : Projet Wero</h1>
-        <p>Simulateur interactif de pilotage de projet IT : KPIs temps réel, Kanban tactile, Planning Gantt &amp; Matrice des Risques.</p>
+        <h1><span class="fr">Control Tower : Projet Wero</span><span class="en">Control Tower: Wero Project</span></h1>
+        <p><span class="fr">Simulateur interactif de pilotage de projet IT : KPIs temps réel, Kanban tactile, Planning Gantt &amp; Matrice des Risques.</span><span class="en">Interactive IT project management simulator: live KPIs, touch Kanban, Gantt schedule &amp; Risk Matrix.</span></p>
     </header>
 
     <main class="container">
         
         <!-- SECTION 1 : MÉTRIQUES DE PILOTAGE -->
-        <div class="section-header"><h2>📊 Métriques de Pilotage</h2></div>
+        <div class="section-header"><h2><span class="fr">📊 Métriques de Pilotage</span><span class="en">📊 Steering Metrics</span></h2></div>
         <div class="kpi-grid">
             <div class="kpi-card">
-                <div class="kpi-title"><span>Taux d'Avancement</span><span>🎯</span></div>
+                <div class="kpi-title"><span><span class="fr">Taux d'Avancement</span><span class="en">Progress</span></span><span>🎯</span></div>
                 <div class="kpi-value" id="kpiProgressValue">30%</div>
-                <div class="kpi-sub" id="kpiProgressSub">1 terminée, 1 en cours sur 5 lots</div>
+                <div class="kpi-sub" id="kpiProgressSub"><span class="fr">1 terminée, 1 en cours sur 5 lots</span><span class="en">1 done, 1 in progress out of 5 work packages</span></div>
                 <div class="progress-bg"><div class="progress-fill fill-accent" id="kpiProgressBar" data-width="30%"></div></div>
             </div>
             <div class="kpi-card">
-                <div class="kpi-title"><span>Consommation Budget</span><span>💰</span></div>
+                <div class="kpi-title"><span><span class="fr">Consommation Budget</span><span class="en">Budget Consumption</span></span><span>💰</span></div>
                 <div class="kpi-value">74%</div>
-                <div class="kpi-sub">148 k€ engagés / 200 k€ (CAPEX/OPEX)</div>
+                <div class="kpi-sub"><span class="fr">148 k€ engagés / 200 k€ (CAPEX/OPEX)</span><span class="en">€148k committed / €200k (CAPEX/OPEX)</span></div>
                 <div class="progress-bg"><div class="progress-fill fill-success" data-width="74%"></div></div>
             </div>
             <div class="kpi-card">
-                <div class="kpi-title"><span>Jours Restants (Sprint)</span><span>⏱️</span></div>
+                <div class="kpi-title"><span><span class="fr">Jours Restants (Sprint)</span><span class="en">Days Left (Sprint)</span></span><span>⏱️</span></div>
                 <div class="kpi-value">12 <span class="fr">J</span><span class="en">d</span></div>
-                <div class="kpi-sub">Avant jalon recette technique VABF</div>
+                <div class="kpi-sub"><span class="fr">Avant jalon recette technique VABF</span><span class="en">Before the technical acceptance (VABF) milestone</span></div>
                 <div class="progress-bg"><div class="progress-fill fill-warning" data-width="60%"></div></div>
             </div>
             <div class="kpi-card">
-                <div class="kpi-title"><span>Risques Critiques / Élevés</span><span>⚠️</span></div>
+                <div class="kpi-title"><span><span class="fr">Risques Critiques / Élevés</span><span class="en">Critical / High Risks</span></span><span>⚠️</span></div>
                 <div class="kpi-value" style="color: var(--danger);">3 / 6</div>
-                <div class="kpi-sub">Plans de mitigation actifs suivis</div>
+                <div class="kpi-sub"><span class="fr">Plans de mitigation actifs suivis</span><span class="en">Active mitigation plans being tracked</span></div>
                 <div class="progress-bg"><div class="progress-fill fill-danger" data-width="50%"></div></div>
             </div>
         </div>
 
         <!-- SECTION 2 : KANBAN INTERACTIF (DRAG & DROP + TACTILE MOBILE) -->
         <div class="section-header">
-            <h2>📋 Sprint Board Interactif</h2>
-            <span class="section-hint">Glissez-déposez sur ordinateur ou utilisez les flèches ⬅️ ➡️ sur mobile</span>
+            <h2><span class="fr">📋 Sprint Board Interactif</span><span class="en">📋 Interactive Sprint Board</span></h2>
+            <span class="section-hint"><span class="fr">Glissez-déposez sur ordinateur ou utilisez les flèches ⬅️ ➡️ sur mobile</span><span class="en">Drag and drop on desktop, or use the ⬅️ ➡️ arrows on mobile</span></span>
         </div>
         <div class="kanban-board">
             <div class="kanban-col" id="col-todo" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
-                <div class="col-header">À Faire <span class="task-count">3</span></div>
+                <div class="col-header"><span class="fr">À Faire</span><span class="en">To Do</span> <span class="task-count">3</span></div>
                 
                 <div class="kanban-card" draggable="true" ondragstart="drag(event)" id="task1">
                     <div class="task-top">
                         <span class="task-tag tag-infra">Infra</span>
-                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--secondary-color);">Planifié</span>
+                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--secondary-color);"><span class="fr">Planifié</span><span class="en">Planned</span></span>
                     </div>
-                    <div class="task-title">Déploiement solution PAM unique (Production)</div>
-                    <div class="task-meta"><span class="task-owner"><div class="avatar">PB</div> P-E. Boyer</span><span>Estim : 3j</span></div>
+                    <div class="task-title"><span class="fr">Déploiement solution PAM unique (Production)</span><span class="en">Single PAM solution deployment (Production)</span></div>
+                    <div class="task-meta"><span class="task-owner"><div class="avatar">PB</div> P-E. Boyer</span><span><span class="fr">Estim : 3j</span><span class="en">Est.: 3d</span></span></div>
                     <div class="task-move-controls">
-                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task1', -1)" disabled aria-label="Reculer la tâche">⬅️ Reculer</button>
-                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task1', 1)" aria-label="Avancer la tâche">Avancer ➡️</button>
+                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task1', -1)" disabled="" aria-label="Reculer la tâche" data-fr-aria-label="Reculer la tâche" data-en-aria-label="Move task back"><span class="fr">⬅️ Reculer</span><span class="en">⬅️ Back</span></button>
+                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task1', 1)" aria-label="Avancer la tâche" data-fr-aria-label="Avancer la tâche" data-en-aria-label="Move task forward"><span class="fr">Avancer ➡️</span><span class="en">Forward ➡️</span></button>
                     </div>
                 </div>
 
                 <div class="kanban-card" draggable="true" ondragstart="drag(event)" id="task2">
                     <div class="task-top">
-                        <span class="task-tag tag-secu">Sécurité</span>
-                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--secondary-color);">Planifié</span>
+                        <span class="task-tag tag-secu"><span class="fr">Sécurité</span><span class="en">Security</span></span>
+                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--secondary-color);"><span class="fr">Planifié</span><span class="en">Planned</span></span>
                     </div>
-                    <div class="task-title">Audit micro-segmentation CRM via NetBox</div>
-                    <div class="task-meta"><span class="task-owner"><div class="avatar">ES</div> Équipe Sécu</span><span>Estim : 5j</span></div>
+                    <div class="task-title"><span class="fr">Audit micro-segmentation CRM via NetBox</span><span class="en">CRM micro-segmentation audit with NetBox</span></div>
+                    <div class="task-meta"><span class="task-owner"><div class="avatar">ES</div> <span class="fr">Équipe Sécu</span><span class="en">Security Team</span></span><span><span class="fr">Estim : 5j</span><span class="en">Est.: 5d</span></span></div>
                     <div class="task-move-controls">
-                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task2', -1)" disabled aria-label="Reculer la tâche">⬅️ Reculer</button>
-                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task2', 1)" aria-label="Avancer la tâche">Avancer ➡️</button>
+                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task2', -1)" disabled="" aria-label="Reculer la tâche" data-fr-aria-label="Reculer la tâche" data-en-aria-label="Move task back"><span class="fr">⬅️ Reculer</span><span class="en">⬅️ Back</span></button>
+                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task2', 1)" aria-label="Avancer la tâche" data-fr-aria-label="Avancer la tâche" data-en-aria-label="Move task forward"><span class="fr">Avancer ➡️</span><span class="en">Forward ➡️</span></button>
                     </div>
                 </div>
 
                 <div class="kanban-card" draggable="true" ondragstart="drag(event)" id="task5">
                     <div class="task-top">
-                        <span class="task-tag tag-pra">PRA / PCA</span>
-                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--secondary-color);">Planifié</span>
+                        <span class="task-tag tag-pra"><span class="fr">PRA / PCA</span><span class="en">DR / BCP</span></span>
+                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--secondary-color);"><span class="fr">Planifié</span><span class="en">Planned</span></span>
                     </div>
-                    <div class="task-title">Test de bascule PRA &amp; validation RPO / RTO</div>
-                    <div class="task-meta"><span class="task-owner"><div class="avatar">OPS</div> Run Ops</span><span>Estim : 4j</span></div>
+                    <div class="task-title"><span class="fr">Test de bascule PRA &amp; validation RPO / RTO</span><span class="en">DR failover test &amp; RPO / RTO validation</span></div>
+                    <div class="task-meta"><span class="task-owner"><div class="avatar">OPS</div> Run Ops</span><span><span class="fr">Estim : 4j</span><span class="en">Est.: 4d</span></span></div>
                     <div class="task-move-controls">
-                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task5', -1)" disabled aria-label="Reculer la tâche">⬅️ Reculer</button>
-                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task5', 1)" aria-label="Avancer la tâche">Avancer ➡️</button>
+                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task5', -1)" disabled="" aria-label="Reculer la tâche" data-fr-aria-label="Reculer la tâche" data-en-aria-label="Move task back"><span class="fr">⬅️ Reculer</span><span class="en">⬅️ Back</span></button>
+                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task5', 1)" aria-label="Avancer la tâche" data-fr-aria-label="Avancer la tâche" data-en-aria-label="Move task forward"><span class="fr">Avancer ➡️</span><span class="en">Forward ➡️</span></button>
                     </div>
                 </div>
             </div>
 
             <div class="kanban-col" id="col-prog" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
-                <div class="col-header">En Cours <span class="task-count">1</span></div>
+                <div class="col-header"><span class="fr">En Cours</span><span class="en">In Progress</span> <span class="task-count">1</span></div>
                 
                 <div class="kanban-card" draggable="true" ondragstart="drag(event)" id="task3">
                     <div class="task-top">
                         <span class="task-tag tag-infra">Migration</span>
-                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--warning); font-weight: 600;">En cours</span>
+                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--warning); font-weight: 600;"><span class="fr">En cours</span><span class="en">In progress</span></span>
                     </div>
-                    <div class="task-title">Préparation environnements techniques Wero</div>
-                    <div class="task-meta"><span class="task-owner"><div class="avatar">PB</div> P-E. Boyer</span><span>Estim : 5j</span></div>
+                    <div class="task-title"><span class="fr">Préparation environnements techniques Wero</span><span class="en">Preparing the Wero technical environments</span></div>
+                    <div class="task-meta"><span class="task-owner"><div class="avatar">PB</div> P-E. Boyer</span><span><span class="fr">Estim : 5j</span><span class="en">Est.: 5d</span></span></div>
                     <div class="task-move-controls">
-                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task3', -1)" aria-label="Reculer la tâche">⬅️ Reculer</button>
-                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task3', 1)" aria-label="Avancer la tâche">Avancer ➡️</button>
+                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task3', -1)" aria-label="Reculer la tâche" data-fr-aria-label="Reculer la tâche" data-en-aria-label="Move task back"><span class="fr">⬅️ Reculer</span><span class="en">⬅️ Back</span></button>
+                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task3', 1)" aria-label="Avancer la tâche" data-fr-aria-label="Avancer la tâche" data-en-aria-label="Move task forward"><span class="fr">Avancer ➡️</span><span class="en">Forward ➡️</span></button>
                     </div>
                 </div>
             </div>
 
             <div class="kanban-col" id="col-done" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
-                <div class="col-header">Terminé <span class="task-count">1</span></div>
+                <div class="col-header"><span class="fr">Terminé</span><span class="en">Done</span> <span class="task-count">1</span></div>
                 
                 <div class="kanban-card" draggable="true" ondragstart="drag(event)" id="task4">
                     <div class="task-top">
-                        <span class="task-tag tag-secu">Sécurité</span>
-                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--success); font-weight: 600;">Validé ✅</span>
+                        <span class="task-tag tag-secu"><span class="fr">Sécurité</span><span class="en">Security</span></span>
+                        <span class="task-status-label" style="font-size: 0.75rem; color: var(--success); font-weight: 600;"><span class="fr">Validé ✅</span><span class="en">Approved ✅</span></span>
                     </div>
-                    <div class="task-title">Sécurisation des flux SMTP en SMTPS AUTH</div>
-                    <div class="task-meta"><span class="task-owner"><div class="avatar">SYS</div> SysAdmin</span><span>Estim : 2j</span></div>
+                    <div class="task-title"><span class="fr">Sécurisation des flux SMTP en SMTPS AUTH</span><span class="en">Securing SMTP flows with SMTPS AUTH</span></div>
+                    <div class="task-meta"><span class="task-owner"><div class="avatar">SYS</div> SysAdmin</span><span><span class="fr">Estim : 2j</span><span class="en">Est.: 2d</span></span></div>
                     <div class="task-move-controls">
-                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task4', -1)" aria-label="Reculer la tâche">⬅️ Reculer</button>
-                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task4', 1)" disabled aria-label="Avancer la tâche">Avancer ➡️</button>
+                        <button type="button" class="move-btn btn-prev" onclick="moveCardStep('task4', -1)" aria-label="Reculer la tâche" data-fr-aria-label="Reculer la tâche" data-en-aria-label="Move task back"><span class="fr">⬅️ Reculer</span><span class="en">⬅️ Back</span></button>
+                        <button type="button" class="move-btn btn-next" onclick="moveCardStep('task4', 1)" disabled="" aria-label="Avancer la tâche" data-fr-aria-label="Avancer la tâche" data-en-aria-label="Move task forward"><span class="fr">Avancer ➡️</span><span class="en">Forward ➡️</span></button>
                     </div>
                 </div>
             </div>
@@ -479,36 +476,36 @@
 
         <!-- SECTION 3 : DIAGRAMME DE GANTT & JALONS -->
         <div class="section-header">
-            <h2>📅 Diagramme de Gantt &amp; Jalons Clés</h2>
-            <span class="section-hint">Cliquez sur un jalon pour afficher ses critères de validation</span>
+            <h2><span class="fr">📅 Diagramme de Gantt &amp; Jalons Clés</span><span class="en">📅 Gantt Chart &amp; Key Milestones</span></h2>
+            <span class="section-hint"><span class="fr">Cliquez sur un jalon pour afficher ses critères de validation</span><span class="en">Click a milestone to show its acceptance criteria</span></span>
         </div>
         <div class="panel-card">
             <!-- Bandeau visuel exécutif J1 -> J5 -->
             <div class="milestone-stepper" id="milestoneStepper">
                 <button type="button" class="stepper-node active" data-ms="m-build" onclick="selectMilestone('m-build')">
-                    <div class="stepper-top"><span class="stepper-code">🏁 J1</span><span class="stepper-status st-done">Validé ✅</span></div>
+                    <div class="stepper-top"><span class="stepper-code"><span class="fr">🏁 J1</span><span class="en">🏁 M1</span></span><span class="stepper-status st-done"><span class="fr">Validé ✅</span><span class="en">Approved ✅</span></span></div>
                     <span class="stepper-title">Build &amp; Architecture</span>
-                    <span class="stepper-date">Fin Mois 2 • 100%</span>
+                    <span class="stepper-date"><span class="fr">Fin Mois 2 • 100%</span><span class="en">End of Month 2 • 100%</span></span>
                 </button>
                 <button type="button" class="stepper-node" data-ms="m-vabf" onclick="selectMilestone('m-vabf')">
-                    <div class="stepper-top"><span class="stepper-code">🛠️ J2</span><span class="stepper-status st-prog">En cours</span></div>
-                    <span class="stepper-title">Recette Tech. (VABF)</span>
-                    <span class="stepper-date">Fin Mois 3 • 90%</span>
+                    <div class="stepper-top"><span class="stepper-code"><span class="fr">🛠️ J2</span><span class="en">🛠️ M2</span></span><span class="stepper-status st-prog"><span class="fr">En cours</span><span class="en">In progress</span></span></div>
+                    <span class="stepper-title"><span class="fr">Recette Tech. (VABF)</span><span class="en">Tech. Acceptance (VABF)</span></span>
+                    <span class="stepper-date"><span class="fr">Fin Mois 3 • 90%</span><span class="en">End of Month 3 • 90%</span></span>
                 </button>
                 <button type="button" class="stepper-node" data-ms="m-secu" onclick="selectMilestone('m-secu')">
-                    <div class="stepper-top"><span class="stepper-code">🛡️ J3</span><span class="stepper-status st-prog">En cours</span></div>
-                    <span class="stepper-title">Homologation Sécu</span>
-                    <span class="stepper-date">Fin Mois 4 • 65%</span>
+                    <div class="stepper-top"><span class="stepper-code"><span class="fr">🛡️ J3</span><span class="en">🛡️ M3</span></span><span class="stepper-status st-prog"><span class="fr">En cours</span><span class="en">In progress</span></span></div>
+                    <span class="stepper-title"><span class="fr">Homologation Sécu</span><span class="en">Security Sign-off</span></span>
+                    <span class="stepper-date"><span class="fr">Fin Mois 4 • 65%</span><span class="en">End of Month 4 • 65%</span></span>
                 </button>
                 <button type="button" class="stepper-node" data-ms="m-uat" onclick="selectMilestone('m-uat')">
-                    <div class="stepper-top"><span class="stepper-code">✅ J4</span><span class="stepper-status st-plan">Planifié</span></div>
-                    <span class="stepper-title">Recette Métier (UAT)</span>
-                    <span class="stepper-date">Fin Mois 5 • 25%</span>
+                    <div class="stepper-top"><span class="stepper-code"><span class="fr">✅ J4</span><span class="en">✅ M4</span></span><span class="stepper-status st-plan"><span class="fr">Planifié</span><span class="en">Planned</span></span></div>
+                    <span class="stepper-title"><span class="fr">Recette Métier (UAT)</span><span class="en">User Acceptance (UAT)</span></span>
+                    <span class="stepper-date"><span class="fr">Fin Mois 5 • 25%</span><span class="en">End of Month 5 • 25%</span></span>
                 </button>
                 <button type="button" class="stepper-node" data-ms="m-vsr" onclick="selectMilestone('m-vsr')">
-                    <div class="stepper-top"><span class="stepper-code">🚀 J5</span><span class="stepper-status st-plan">Planifié</span></div>
+                    <div class="stepper-top"><span class="stepper-code"><span class="fr">🚀 J5</span><span class="en">🚀 M5</span></span><span class="stepper-status st-plan"><span class="fr">Planifié</span><span class="en">Planned</span></span></div>
                     <span class="stepper-title">Go / No-Go &amp; VSR</span>
-                    <span class="stepper-date">Mois 6 • Jalon COPIL</span>
+                    <span class="stepper-date"><span class="fr">Mois 6 • Jalon COPIL</span><span class="en">Month 6 • SteerCo milestone</span></span>
                 </button>
             </div>
 
@@ -516,20 +513,20 @@
                 <table class="gantt-table">
                     <thead>
                         <tr>
-                            <th>Phase / Lot Technique</th>
-                            <th>Mois 1</th>
-                            <th>Mois 2</th>
-                            <th>Mois 3</th>
-                            <th>Mois 4</th>
-                            <th>Mois 5</th>
-                            <th>Mois 6</th>
+                            <th><span class="fr">Phase / Lot Technique</span><span class="en">Phase / Technical Work Package</span></th>
+                            <th><span class="fr">Mois 1</span><span class="en">Month 1</span></th>
+                            <th><span class="fr">Mois 2</span><span class="en">Month 2</span></th>
+                            <th><span class="fr">Mois 3</span><span class="en">Month 3</span></th>
+                            <th><span class="fr">Mois 4</span><span class="en">Month 4</span></th>
+                            <th><span class="fr">Mois 5</span><span class="en">Month 5</span></th>
+                            <th><span class="fr">Mois 6</span><span class="en">Month 6</span></th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-build')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMilestone('m-build')}">
                             <td class="gantt-task-cell">
-                                <span class="gantt-task-name">1. Cadrage, Architecture &amp; Matrices de Flux</span>
-                                <span class="gantt-task-owner">CP Infra + Architectes • Terminé</span>
+                                <span class="gantt-task-name"><span class="fr">1. Cadrage, Architecture &amp; Matrices de Flux</span><span class="en">1. Scoping, Architecture &amp; Flow Matrices</span></span>
+                                <span class="gantt-task-owner"><span class="fr">CP Infra + Architectes • Terminé</span><span class="en">Infra PM + Architects • Done</span></span>
                             </td>
                             <td colspan="6" class="gantt-timeline-cell">
                                 <div class="gantt-track">
@@ -539,8 +536,8 @@
                         </tr>
                         <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-vabf')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMilestone('m-vabf')}">
                             <td class="gantt-task-cell">
-                                <span class="gantt-task-name">2. Provisioning Serveurs, BDD &amp; Réseaux</span>
-                                <span class="gantt-task-owner">Équipe Production IT • Jalon VABF</span>
+                                <span class="gantt-task-name"><span class="fr">2. Provisioning Serveurs, BDD &amp; Réseaux</span><span class="en">2. Server, Database &amp; Network Provisioning</span></span>
+                                <span class="gantt-task-owner"><span class="fr">Équipe Production IT • Jalon VABF</span><span class="en">IT Production Team • VABF milestone</span></span>
                             </td>
                             <td colspan="6" class="gantt-timeline-cell">
                                 <div class="gantt-track">
@@ -550,8 +547,8 @@
                         </tr>
                         <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-secu')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMilestone('m-secu')}">
                             <td class="gantt-task-cell">
-                                <span class="gantt-task-name">3. Durcissement, PKI, PAM &amp; Micro-segmentation</span>
-                                <span class="gantt-task-owner">Cybersécurité &amp; NetBox • En cours</span>
+                                <span class="gantt-task-name"><span class="fr">3. Durcissement, PKI, PAM &amp; Micro-segmentation</span><span class="en">3. Hardening, PKI, PAM &amp; Micro-segmentation</span></span>
+                                <span class="gantt-task-owner"><span class="fr">Cybersécurité &amp; NetBox • En cours</span><span class="en">Cybersecurity &amp; NetBox • In progress</span></span>
                             </td>
                             <td colspan="6" class="gantt-timeline-cell">
                                 <div class="gantt-track">
@@ -561,8 +558,8 @@
                         </tr>
                         <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-uat')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMilestone('m-uat')}">
                             <td class="gantt-task-cell">
-                                <span class="gantt-task-name">4. Recette Métier (UAT) &amp; Tests de Charge</span>
-                                <span class="gantt-task-owner">Métiers &amp; QA • Jalon UAT</span>
+                                <span class="gantt-task-name"><span class="fr">4. Recette Métier (UAT) &amp; Tests de Charge</span><span class="en">4. User Acceptance (UAT) &amp; Load Testing</span></span>
+                                <span class="gantt-task-owner"><span class="fr">Métiers &amp; QA • Jalon UAT</span><span class="en">Business &amp; QA • UAT milestone</span></span>
                             </td>
                             <td colspan="6" class="gantt-timeline-cell">
                                 <div class="gantt-track">
@@ -572,12 +569,12 @@
                         </tr>
                         <tr class="gantt-row" tabindex="0" role="button" onclick="selectMilestone('m-vsr')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectMilestone('m-vsr')}">
                             <td class="gantt-task-cell">
-                                <span class="gantt-task-name">5. Bascule Production &amp; Observation VSR</span>
-                                <span class="gantt-task-owner">COPIL / Run • Jalons Go/No-Go &amp; VSR</span>
+                                <span class="gantt-task-name"><span class="fr">5. Bascule Production &amp; Observation VSR</span><span class="en">5. Production Cutover &amp; Hypercare Observation</span></span>
+                                <span class="gantt-task-owner"><span class="fr">COPIL / Run • Jalons Go/No-Go &amp; VSR</span><span class="en">SteerCo / Run • Go/No-Go &amp; VSR milestones</span></span>
                             </td>
                             <td colspan="6" class="gantt-timeline-cell">
                                 <div class="gantt-track">
-                                    <div class="gantt-bar bar-plan" style="left: 78%; width: 22%;">Planifié</div>
+                                    <div class="gantt-bar bar-plan" style="left: 78%; width: 22%;"><span class="fr">Planifié</span><span class="en">Planned</span></div>
                                 </div>
                             </td>
                         </tr>
@@ -586,65 +583,65 @@
             </div>
 
             <div class="milestone-detail-box" id="milestoneDetailBox">
-                <h4 id="msTitle">🏁 J1 : Build &amp; Architecture Validée (Fin Mois 2)</h4>
-                <div class="milestone-detail-meta" id="msMeta">Statut : Validé ✅ • Approbateur (A) : Comité d'Architecture &amp; CP Infra</div>
-                <p id="msDesc">Validation du Dossier d'Architecture Technique (DAT), du plan d'adressage IPAM/NetBox, des matrices de flux pare-feu et du dimensionnement des environnements de pré-production et production.</p>
+                <h4 id="msTitle"><span class="fr">🏁 J1 : Build &amp; Architecture Validée (Fin Mois 2)</span><span class="en">🏁 M1: Build &amp; Architecture Approved (End of Month 2)</span></h4>
+                <div class="milestone-detail-meta" id="msMeta"><span class="fr">Statut : Validé ✅ • Approbateur (A) : Comité d'Architecture &amp; CP Infra</span><span class="en">Status: Approved ✅ • Accountable (A): Architecture Board &amp; Infra PM</span></div>
+                <p id="msDesc"><span class="fr">Validation du Dossier d'Architecture Technique (DAT), du plan d'adressage IPAM/NetBox, des matrices de flux pare-feu et du dimensionnement des environnements de pré-production et production.</span><span class="en">Approval of the Technical Architecture Document, IPAM/NetBox addressing plan, firewall flow matrices and sizing of pre-production and production environments.</span></p>
             </div>
         </div>
 
         <!-- SECTION 4 : MATRICE DES RISQUES 3x3 & PLAN DE MITIGATION -->
         <div class="section-header">
-            <h2>🛡️ Matrice des Risques (3×3) &amp; Plans de Mitigation</h2>
-            <span class="section-hint">Sélectionnez une cellule de la matrice pour filtrer les risques associés</span>
+            <h2><span class="fr">🛡️ Matrice des Risques (3×3) &amp; Plans de Mitigation</span><span class="en">🛡️ Risk Matrix (3×3) &amp; Mitigation Plans</span></h2>
+            <span class="section-hint"><span class="fr">Sélectionnez une cellule de la matrice pour filtrer les risques associés</span><span class="en">Select a matrix cell to filter the related risks</span></span>
         </div>
         <div class="panel-card">
             <div class="risk-layout">
                 <!-- Grille 3x3 -->
                 <div class="matrix-wrapper">
-                    <div class="matrix-axis-top">Impact Métier / Production ➔</div>
+                    <div class="matrix-axis-top"><span class="fr">Impact Métier / Production ➔</span><span class="en">Business / Production Impact ➔</span></div>
                     <div class="matrix-body">
-                        <div class="matrix-axis-left">Probabilité ➔</div>
+                        <div class="matrix-axis-left"><span class="fr">Probabilité ➔</span><span class="en">Probability ➔</span></div>
                         <div class="matrix-grid" id="riskMatrixGrid">
                             <!-- Ligne 1 : Probabilité Élevée -->
                             <button type="button" class="matrix-cell cell-med" data-cell="high-low" onclick="filterRisks('high-low', this)">
                                 <span class="cell-count">0</span>
-                                <span class="cell-label">Prob. Élevée<br>Impact Modéré</span>
+                                <span class="cell-label"><span class="fr">Prob. Élevée<br>Impact Modéré</span><span class="en">High prob.<br>Moderate impact</span></span>
                             </button>
                             <button type="button" class="matrix-cell cell-high" data-cell="high-med" onclick="filterRisks('high-med', this)">
                                 <span class="cell-count">1</span>
-                                <span class="cell-label">Prob. Élevée<br>Impact Majeur</span>
+                                <span class="cell-label"><span class="fr">Prob. Élevée<br>Impact Majeur</span><span class="en">High prob.<br>Major impact</span></span>
                             </button>
                             <button type="button" class="matrix-cell cell-high" data-cell="high-high" onclick="filterRisks('high-high', this)">
                                 <span class="cell-count">1</span>
-                                <span class="cell-label">Prob. Élevée<br>Impact Critique</span>
+                                <span class="cell-label"><span class="fr">Prob. Élevée<br>Impact Critique</span><span class="en">High prob.<br>Critical impact</span></span>
                             </button>
 
                             <!-- Ligne 2 : Probabilité Moyenne -->
                             <button type="button" class="matrix-cell cell-low" data-cell="med-low" onclick="filterRisks('med-low', this)">
                                 <span class="cell-count">1</span>
-                                <span class="cell-label">Prob. Moyenne<br>Impact Modéré</span>
+                                <span class="cell-label"><span class="fr">Prob. Moyenne<br>Impact Modéré</span><span class="en">Medium prob.<br>Moderate impact</span></span>
                             </button>
                             <button type="button" class="matrix-cell cell-med" data-cell="med-med" onclick="filterRisks('med-med', this)">
                                 <span class="cell-count">1</span>
-                                <span class="cell-label">Prob. Moyenne<br>Impact Majeur</span>
+                                <span class="cell-label"><span class="fr">Prob. Moyenne<br>Impact Majeur</span><span class="en">Medium prob.<br>Major impact</span></span>
                             </button>
                             <button type="button" class="matrix-cell cell-high" data-cell="med-high" onclick="filterRisks('med-high', this)">
                                 <span class="cell-count">1</span>
-                                <span class="cell-label">Prob. Moyenne<br>Impact Critique</span>
+                                <span class="cell-label"><span class="fr">Prob. Moyenne<br>Impact Critique</span><span class="en">Medium prob.<br>Critical impact</span></span>
                             </button>
 
                             <!-- Ligne 3 : Probabilité Faible -->
                             <button type="button" class="matrix-cell cell-low" data-cell="low-low" onclick="filterRisks('low-low', this)">
                                 <span class="cell-count">0</span>
-                                <span class="cell-label">Prob. Faible<br>Impact Modéré</span>
+                                <span class="cell-label"><span class="fr">Prob. Faible<br>Impact Modéré</span><span class="en">Low prob.<br>Moderate impact</span></span>
                             </button>
                             <button type="button" class="matrix-cell cell-low" data-cell="low-med" onclick="filterRisks('low-med', this)">
                                 <span class="cell-count">1</span>
-                                <span class="cell-label">Prob. Faible<br>Impact Majeur</span>
+                                <span class="cell-label"><span class="fr">Prob. Faible<br>Impact Majeur</span><span class="en">Low prob.<br>Major impact</span></span>
                             </button>
                             <button type="button" class="matrix-cell cell-med" data-cell="low-high" onclick="filterRisks('low-high', this)">
                                 <span class="cell-count">0</span>
-                                <span class="cell-label">Prob. Faible<br>Impact Critique</span>
+                                <span class="cell-label"><span class="fr">Prob. Faible<br>Impact Critique</span><span class="en">Low prob.<br>Critical impact</span></span>
                             </button>
                         </div>
                     </div>
@@ -653,56 +650,56 @@
                 <!-- Registre des risques filtrable -->
                 <div>
                     <div class="risk-register-header">
-                        <span class="risk-filter-status" id="riskFilterTitle">Tous les risques actifs (6)</span>
-                        <button type="button" class="btn-reset-risk" onclick="filterRisks('ALL', null)">Afficher les 6 risques</button>
+                        <span class="risk-filter-status" id="riskFilterTitle"><span class="fr">Tous les risques actifs (6)</span><span class="en">All active risks (6)</span></span>
+                        <button type="button" class="btn-reset-risk" onclick="filterRisks('ALL', null)"><span class="fr">Afficher les 6 risques</span><span class="en">Show all 6 risks</span></button>
                     </div>
                     <div class="risk-list" id="riskList">
                         <div class="risk-item sev-high" data-cell="high-high">
                             <div class="risk-item-top">
-                                <span class="risk-id-title">R-01 • Délai d'ouverture des flux pare-feu inter-zones</span>
-                                <span class="risk-badge badge-high">Critique (Élevée × Critique)</span>
+                                <span class="risk-id-title"><span class="fr">R-01 • Délai d'ouverture des flux pare-feu inter-zones</span><span class="en">R-01 • Delay in opening inter-zone firewall flows</span></span>
+                                <span class="risk-badge badge-high"><span class="fr">Critique (Élevée × Critique)</span><span class="en">Critical (High × Critical)</span></span>
                             </div>
-                            <p class="risk-mitigation"><strong>Mitigation :</strong> Pré-validation des matrices de flux en atelier hebdomadaire avec l'équipe Réseau/Sécurité et passage prioritaire en CAB hebdomadaire.</p>
+                            <p class="risk-mitigation"><span class="fr"><strong>Mitigation :</strong> Pré-validation des matrices de flux en atelier hebdomadaire avec l'équipe Réseau/Sécurité et passage prioritaire en CAB hebdomadaire.</span><span class="en"><strong>Mitigation:</strong> Flow matrices pre-validated in a weekly workshop with the Network/Security team and fast-tracked through the weekly CAB.</span></p>
                         </div>
 
                         <div class="risk-item sev-high" data-cell="high-med">
                             <div class="risk-item-top">
-                                <span class="risk-id-title">R-02 • Indisponibilité ponctuelle de l'environnement partenaire</span>
-                                <span class="risk-badge badge-high">Élevé (Élevée × Majeur)</span>
+                                <span class="risk-id-title"><span class="fr">R-02 • Indisponibilité ponctuelle de l'environnement partenaire</span><span class="en">R-02 • Temporary unavailability of the partner environment</span></span>
+                                <span class="risk-badge badge-high"><span class="fr">Élevé (Élevée × Majeur)</span><span class="en">High (High × Major)</span></span>
                             </div>
-                            <p class="risk-mitigation"><strong>Mitigation :</strong> Mise en place d'un bouchon applicatif (mock API) pour permettre aux équipes de développement de poursuivre les tests d'intégration sans blocage.</p>
+                            <p class="risk-mitigation"><span class="fr"><strong>Mitigation :</strong> Mise en place d'un bouchon applicatif (mock API) pour permettre aux équipes de développement de poursuivre les tests d'intégration sans blocage.</span><span class="en"><strong>Mitigation:</strong> Application stub (mock API) so development teams can continue integration testing without being blocked.</span></p>
                         </div>
 
                         <div class="risk-item sev-high" data-cell="med-high">
                             <div class="risk-item-top">
-                                <span class="risk-id-title">R-03 • Défaillance lors de la bascule en production</span>
-                                <span class="risk-badge badge-high">Élevé (Moyenne × Critique)</span>
+                                <span class="risk-id-title"><span class="fr">R-03 • Défaillance lors de la bascule en production</span><span class="en">R-03 • Failure during production cutover</span></span>
+                                <span class="risk-badge badge-high"><span class="fr">Élevé (Moyenne × Critique)</span><span class="en">High (Medium × Critical)</span></span>
                             </div>
-                            <p class="risk-mitigation"><strong>Mitigation :</strong> Déploiement par lots progressifs, répétition générale en pré-production et rédaction d'un plan de Rollback chronométré validé en jalon Go/No-Go.</p>
+                            <p class="risk-mitigation"><span class="fr"><strong>Mitigation :</strong> Déploiement par lots progressifs, répétition générale en pré-production et rédaction d'un plan de Rollback chronométré validé en jalon Go/No-Go.</span><span class="en"><strong>Mitigation:</strong> Phased rollout, full dress rehearsal in pre-production and a timed Rollback plan approved at the Go/No-Go milestone.</span></p>
                         </div>
 
                         <div class="risk-item sev-med" data-cell="med-med">
                             <div class="risk-item-top">
-                                <span class="risk-id-title">R-04 • Dérive de périmètre (Scope Creep) sur les droits PAM</span>
-                                <span class="risk-badge badge-med">Modéré (Moyenne × Majeur)</span>
+                                <span class="risk-id-title"><span class="fr">R-04 • Dérive de périmètre (Scope Creep) sur les droits PAM</span><span class="en">R-04 • Scope creep on PAM permissions</span></span>
+                                <span class="risk-badge badge-med"><span class="fr">Modéré (Moyenne × Majeur)</span><span class="en">Moderate (Medium × Major)</span></span>
                             </div>
-                            <p class="risk-mitigation"><strong>Mitigation :</strong> Gel du périmètre MVP sur les serveurs critiques (Tier-0/Tier-1) et arbitrage formel de toute demande additionnelle en Comité de Pilotage.</p>
+                            <p class="risk-mitigation"><span class="fr"><strong>Mitigation :</strong> Gel du périmètre MVP sur les serveurs critiques (Tier-0/Tier-1) et arbitrage formel de toute demande additionnelle en Comité de Pilotage.</span><span class="en"><strong>Mitigation:</strong> MVP scope frozen on critical servers (Tier-0/Tier-1); any additional request is formally arbitrated by the Steering Committee.</span></p>
                         </div>
 
                         <div class="risk-item sev-low" data-cell="med-low">
                             <div class="risk-item-top">
-                                <span class="risk-id-title">R-05 • Saturation des tickets support N1 lors du démarrage</span>
-                                <span class="risk-badge badge-low">Maîtrisé (Moyenne × Modéré)</span>
+                                <span class="risk-id-title"><span class="fr">R-05 • Saturation des tickets support N1 lors du démarrage</span><span class="en">R-05 • Level 1 support ticket overload at go-live</span></span>
+                                <span class="risk-badge badge-low"><span class="fr">Maîtrisé (Moyenne × Modéré)</span><span class="en">Controlled (Medium × Moderate)</span></span>
                             </div>
-                            <p class="risk-mitigation"><strong>Mitigation :</strong> Transfert de compétences anticipé vers le Service Desk, mise à disposition de fiches réflexes et cellule d'hypercare dédiée durant 2 semaines.</p>
+                            <p class="risk-mitigation"><span class="fr"><strong>Mitigation :</strong> Transfert de compétences anticipé vers le Service Desk, mise à disposition de fiches réflexes et cellule d'hypercare dédiée durant 2 semaines.</span><span class="en"><strong>Mitigation:</strong> Early knowledge transfer to the Service Desk, quick-reference sheets and a dedicated hypercare team for 2 weeks.</span></p>
                         </div>
 
                         <div class="risk-item sev-low" data-cell="low-med">
                             <div class="risk-item-top">
-                                <span class="risk-id-title">R-06 • Expiration d'un certificat SSL/TLS interne en recette</span>
-                                <span class="risk-badge badge-low">Maîtrisé (Faible × Majeur)</span>
+                                <span class="risk-id-title"><span class="fr">R-06 • Expiration d'un certificat SSL/TLS interne en recette</span><span class="en">R-06 • Internal SSL/TLS certificate expiring during testing</span></span>
+                                <span class="risk-badge badge-low"><span class="fr">Maîtrisé (Faible × Majeur)</span><span class="en">Controlled (Low × Major)</span></span>
                             </div>
-                            <p class="risk-mitigation"><strong>Mitigation :</strong> Enrôlement automatisé via la PKI interne et ajout de sondes d'alerte J-30 dans l'outil de supervision.</p>
+                            <p class="risk-mitigation"><span class="fr"><strong>Mitigation :</strong> Enrôlement automatisé via la PKI interne et ajout de sondes d'alerte J-30 dans l'outil de supervision.</span><span class="en"><strong>Mitigation:</strong> Automated enrollment through the internal PKI and 30-day expiry alerts added to the monitoring tool.</span></p>
                         </div>
                     </div>
                 </div>
@@ -712,7 +709,7 @@
     </main>
 
     <!-- Bouton Retour en haut -->
-    <button class="back-to-top" id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Retour en haut">
+    <button class="back-to-top" id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Retour en haut" data-fr-aria-label="Retour en haut" data-en-aria-label="Back to top">
         ↑
     </button>
 
@@ -790,15 +787,15 @@
                     if (nextBtn) nextBtn.disabled = (colIdx === colOrder.length - 1);
                     if (statusLabel) {
                         if (colIdx === 0) {
-                            statusLabel.innerText = 'Planifié';
+                            statusLabel.innerHTML = bi('Planifié', 'Planned');
                             statusLabel.style.color = 'var(--secondary-color)';
                             statusLabel.style.fontWeight = '400';
                         } else if (colIdx === 1) {
-                            statusLabel.innerText = 'En cours';
+                            statusLabel.innerHTML = bi('En cours', 'In progress');
                             statusLabel.style.color = 'var(--warning)';
                             statusLabel.style.fontWeight = '600';
                         } else {
-                            statusLabel.innerText = 'Validé ✅';
+                            statusLabel.innerHTML = bi('Validé ✅', 'Approved ✅');
                             statusLabel.style.color = 'var(--success)';
                             statusLabel.style.fontWeight = '600';
                         }
@@ -812,7 +809,8 @@
             const subEl = document.getElementById('kpiProgressSub');
             const barEl = document.getElementById('kpiProgressBar');
             if (valEl) valEl.innerText = progressPct + '%';
-            if (subEl) subEl.innerText = `${doneCount} terminée${doneCount > 1 ? 's' : ''}, ${progCount} en cours sur ${total} lots`;
+            if (subEl) subEl.innerHTML = bi(`${doneCount} terminée${doneCount > 1 ? 's' : ''}, ${progCount} en cours sur ${total} lots`,
+                `${doneCount} done, ${progCount} in progress out of ${total} work packages`);
             if (barEl) {
                 barEl.setAttribute('data-width', progressPct + '%');
                 barEl.style.width = progressPct + '%';
@@ -827,38 +825,38 @@
         // --- INTERACTIVITÉ GANTT & JALONS ---
         const milestoneData = {
             'm-build': {
-                title: '🏁 J1 : Build & Architecture Validée (Fin Mois 2)',
-                meta: 'Statut : Validé ✅ • Approbateur (A) : Comité d\'Architecture & CP Infra',
-                desc: 'Validation du Dossier d\'Architecture Technique (DAT), du plan d\'adressage IPAM/NetBox, des matrices de flux pare-feu et du dimensionnement des environnements de pré-production et production.'
+                title: ["🏁 J1 : Build & Architecture Validée (Fin Mois 2)", "🏁 M1: Build & Architecture Approved (End of Month 2)"],
+                meta: ["Statut : Validé ✅ • Approbateur (A) : Comité d'Architecture & CP Infra", "Status: Approved ✅ • Accountable (A): Architecture Board & Infra PM"],
+                desc: ["Validation du Dossier d'Architecture Technique (DAT), du plan d'adressage IPAM/NetBox, des matrices de flux pare-feu et du dimensionnement des environnements de pré-production et production.", "Approval of the Technical Architecture Document, IPAM/NetBox addressing plan, firewall flow matrices and sizing of pre-production and production environments."]
             },
             'm-vabf': {
-                title: '🛠️ J2 : Recette Technique — VABF (Fin Mois 3)',
-                meta: 'Statut : En cours (90%) • Approbateur (A) : Responsable Production IT',
-                desc: 'Vérification d\'Aptitude au Bon Fonctionnement : contrôle de la haute disponibilité (Cluster HA), des sauvegardes automatisées, de la supervision active et des performances réseau.'
+                title: ["🛠️ J2 : Recette Technique — VABF (Fin Mois 3)", "🛠️ M2: Technical Acceptance — VABF (End of Month 3)"],
+                meta: ["Statut : En cours (90%) • Approbateur (A) : Responsable Production IT", "Status: In progress (90%) • Accountable (A): IT Operations Manager"],
+                desc: ["Vérification d'Aptitude au Bon Fonctionnement : contrôle de la haute disponibilité (Cluster HA), des sauvegardes automatisées, de la supervision active et des performances réseau.", "Operational fitness verification (VABF): high availability (HA cluster), automated backups, active monitoring and server performance."]
             },
             'm-secu': {
-                title: '🛡️ J3 : Homologation Cybersécurité (Fin Mois 4)',
-                meta: 'Statut : En cours (65%) • Approbateur (A) : RSSI & Équipe Sécurité',
-                desc: 'Audit de conformité durcissement (ANSSI/CIS), validation de la micro-segmentation NetBox, intégration des comptes privilégiés dans le coffre PAM et chiffrement SMTPS/TLS.'
+                title: ["🛡️ J3 : Homologation Cybersécurité (Fin Mois 4)", "🛡️ M3: Cybersecurity Sign-off (End of Month 4)"],
+                meta: ["Statut : En cours (65%) • Approbateur (A) : RSSI & Équipe Sécurité", "Status: In progress (65%) • Accountable (A): CISO & Security Team"],
+                desc: ["Audit de conformité durcissement (ANSSI/CIS), validation de la micro-segmentation NetBox, intégration des comptes privilégiés dans le coffre PAM et chiffrement SMTPS/TLS.", "Hardening compliance audit (ANSSI/CIS), validation of NetBox micro-segmentation, onboarding of privileged accounts into the PAM vault and SMTPS/TLS encryption."]
             },
             'm-uat': {
-                title: '✅ J4 : Recette Utilisateur — UAT (Fin Mois 5)',
-                meta: 'Statut : Planifié (25%) • Approbateur (A) : Product Owner & Direction Métier',
-                desc: 'Exécution des cahiers de recette fonctionnelle avec les utilisateurs pilotes, validation des temps de réponse sous charge nominale et levée des réserves bloquantes.'
+                title: ["✅ J4 : Recette Utilisateur — UAT (Fin Mois 5)", "✅ M4: User Acceptance — UAT (End of Month 5)"],
+                meta: ["Statut : Planifié (25%) • Approbateur (A) : Product Owner & Direction Métier", "Status: Planned (25%) • Accountable (A): Product Owner & Business Management"],
+                desc: ["Exécution des cahiers de recette fonctionnelle avec les utilisateurs pilotes, validation des temps de réponse sous charge nominale et levée des réserves bloquantes.", "Functional test plans run with pilot users, response times validated under nominal load and blocking issues resolved before production."]
             },
             'm-vsr': {
-                title: '🚀 J5 : Go / No-Go & Vérification de Service Régulier — VSR (Mois 6)',
-                meta: 'Statut : Planifié • Approbateur (A) : Comité de Pilotage (COPIL)',
-                desc: 'Instance décisionnelle Go/No-Go avant bascule définitive (avec plan de Rollback éprouvé), suivie de 30 jours d\'observation en production réelle (VSR) avant transfert complet au Run MCO.'
+                title: ["🚀 J5 : Go / No-Go & Vérification de Service Régulier — VSR (Mois 6)", "🚀 M5: Go / No-Go & Regular Service Verification — VSR (Month 6)"],
+                meta: ["Statut : Planifié • Approbateur (A) : Comité de Pilotage (COPIL)", "Status: Planned • Accountable (A): Steering Committee"],
+                desc: ["Instance décisionnelle Go/No-Go avant bascule définitive (avec plan de Rollback éprouvé), suivie de 30 jours d'observation en production réelle (VSR) avant transfert complet au Run MCO.", "Go/No-Go decision before the final cutover (with a proven Rollback plan), followed by 30 days of observation in live production (VSR) before handover to Run."]
             }
         };
 
         function selectMilestone(msKey) {
             const info = milestoneData[msKey];
             if (!info) return;
-            document.getElementById('msTitle').innerText = info.title;
-            document.getElementById('msMeta').innerText = info.meta;
-            document.getElementById('msDesc').innerText = info.desc;
+            document.getElementById('msTitle').innerHTML = bi(...info.title);
+            document.getElementById('msMeta').innerHTML = bi(...info.meta);
+            document.getElementById('msDesc').innerHTML = bi(...info.desc);
 
             document.querySelectorAll('.milestone-chip, .stepper-node').forEach(el => {
                 el.classList.toggle('active', el.getAttribute('data-ms') === msKey);
@@ -880,9 +878,9 @@
 
             const titleEl = document.getElementById('riskFilterTitle');
             if (cellKey === 'ALL') {
-                titleEl.innerText = `Tous les risques actifs (${visibleCount})`;
+                titleEl.innerHTML = bi(`Tous les risques actifs (${visibleCount})`, `All active risks (${visibleCount})`);
             } else {
-                titleEl.innerText = `Risques filtrés sur la cellule sélectionnée (${visibleCount})`;
+                titleEl.innerHTML = bi(`Risques filtrés sur la cellule sélectionnée (${visibleCount})`, `Risks filtered on the selected cell (${visibleCount})`);
             }
         }
 
@@ -896,5 +894,5 @@
             }
         });
     </script>
-</body>
-</html>
+
+</body></html>
