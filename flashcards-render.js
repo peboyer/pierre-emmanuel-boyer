@@ -17,6 +17,40 @@
     document.querySelector('.flashcard-grid').innerHTML =
         window.FLASHCARDS.map(c => category(c) + c.cards.map(card).join('')).join('');
 
+    // Filtres par catégorie : un bouton par entrée de flashcards-data.js
+    const bar = document.getElementById('cardFilterBar');
+    const total = window.FLASHCARDS.reduce((n, c) => n + c.cards.length, 0);
+    const chip = (id, icon, label, count) => `<button type="button" class="filter-btn${id === 'all' ? ' active' : ''}" data-cat="${id}" aria-pressed="${id === 'all'}">${icon} ${label} <span class="cat-count">${count}</span></button>`;
+    bar.innerHTML = chip('all', '📚', t(['Toutes', 'All']), total) + window.FLASHCARDS.map((c, i) => {
+        const [icon, label] = c.filter || ['📁', c.name];
+        return chip(`cat-${i}`, icon, t(label), c.cards.length);
+    }).join('');
+
+    // Chaque titre et ses cartes portent la catégorie (mêmes identifiants que la révision audio)
+    let current;
+    let index = 0;
+    for (const el of document.querySelector('.flashcard-grid').children) {
+        if (el.matches('.category-title')) current = `cat-${index++}`;
+        el.dataset.cat = current;
+    }
+
+    window.filterCards = id => {
+        bar.querySelectorAll('.filter-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.cat === id);
+            b.setAttribute('aria-pressed', b.dataset.cat === id);
+        });
+        document.querySelectorAll('.flashcard-grid > *').forEach(el =>
+            el.classList.toggle('filtered-out', id !== 'all' && el.dataset.cat !== id));
+    };
+
+    bar.addEventListener('click', e => {
+        const button = e.target.closest('.filter-btn');
+        if (!button) return;
+        window.filterCards(button.dataset.cat);
+        // La révision audio suit le filtre, sauf si une lecture est en cours
+        if (window.syncAudioScope) window.syncAudioScope(button.dataset.cat);
+    });
+
     document.getElementById('courses').innerHTML = Object.entries(window.COURSES).map(([id, html]) =>
         `<div id="details-${id}" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('details-${id}')">&times;</span>${html}</div></div>`).join('\n');
 })();

@@ -1,8 +1,10 @@
 // Cartes de révision. Un texte bilingue s'écrit ["français", "english"] ; un texte identique
 // dans les deux langues s'écrit "simplement". Pour ajouter une carte, copier un bloc { … } dans « cards ».
+// « filter » = icône et nom court du bouton de filtre en haut de la page.
 // « course » désigne le cours de flashcards-cours.js ouvert par le bouton « Chapitres détaillés ».
 window.FLASHCARDS = [
 {
+  filter: ["🔄","Agile & Scrum"],
   name: ["Agile Scrum, Lean &amp; Échelle (SAFe)", "Agile Scrum, Lean &amp; Scaling (SAFe)"],
   isNew: false,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\"></path><path d=\"M21 3v5h-5\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>",
@@ -97,6 +99,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["📐","PMI / PMBOK"],
   name: ["Méthodologie PMI, Risques, EVM &amp; Changement", "PMI Methodology, Risks, EVM &amp; Change"],
   isNew: false,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"></rect><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"></rect><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"></rect><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"></rect></svg>",
@@ -195,6 +198,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["🔽",["Cycle en V","V-Model"]],
   name: ["Cycle en V", "V-Model"],
   isNew: false,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 3l6 14 3-7 6-7\"></path><path d=\"M9 17h12\" stroke-dasharray=\"2 2\" opacity=\"0.5\"></path></svg>",
@@ -241,6 +245,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["🛡️","ITIL 4 & ITSM"],
   name: "ITIL 4 (ITSM)",
   isNew: false,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>",
@@ -304,6 +309,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["🌊",["Waterfall & Hybride","Waterfall & Hybrid"]],
   name: ["Waterfall, Approche Hybride &amp; Ordonnancement", "Waterfall, Hybrid Approach &amp; Scheduling"],
   isNew: false,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h4v4h4v4h4v4h4\"></path></svg>",
@@ -373,6 +379,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["👑","PRINCE2"],
   name: ["Méthodologie PRINCE2", "PRINCE2 Methodology"],
   isNew: false,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 20h20 M5 20l2-12 3 4 2-6 2 6 3-4 2 12\"></path></svg>",
@@ -431,6 +438,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["☁️","Cloud & DevOps"],
   name: ["Cloud, DevOps &amp; Cybersécurité", "Cloud, DevOps &amp; Cybersecurity"],
   isNew: true,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"></path></svg>",
@@ -496,6 +504,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["🧭",["Posture","PM Mindset"]],
   name: ["Posture du Chef de Projet", "Project Manager Mindset"],
   isNew: true,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"></circle><path d=\"M5.5 21a6.5 6.5 0 0 1 13 0\"></path></svg>",
@@ -578,6 +587,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["🤖",["IA & AIOps","AI & AIOps"]],
   name: ["IA &amp; AIOps", "AI &amp; AIOps"],
   isNew: true,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"5\" width=\"14\" height=\"14\" rx=\"2\"></rect><path d=\"M9 9h6v6H9zM9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4\"></path></svg>",
@@ -660,6 +670,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["🔐",["Cyber & Conformité","Cyber & Compliance"]],
   name: ["Cybersécurité &amp; Conformité", "Cybersecurity &amp; Compliance"],
   isNew: true,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>",
@@ -742,6 +753,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["💻",["M365 & Poste de travail","M365 & Workplace"]],
   name: ["Poste de Travail &amp; M365", "Workplace &amp; M365"],
   isNew: true,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\"></rect><path d=\"M2 20h20\"></path></svg>",
@@ -824,6 +836,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["💶",["FinOps & Achats","FinOps & Procurement"]],
   name: ["FinOps &amp; Achats IT", "FinOps &amp; IT Procurement"],
   isNew: true,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M15 9a4 4 0 1 0 0 6M7 11h6M7 13.500h5\"></path></svg>",
@@ -906,6 +919,7 @@ window.FLASHCARDS = [
   ]
 },
 {
+  filter: ["📡",["SRE & Observabilité","SRE & Observability"]],
   name: ["SRE &amp; Observabilité", "SRE &amp; Observability"],
   isNew: true,
   icon: "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12h4l3-8 4 16 3-8h4\"></path></svg>",
