@@ -693,6 +693,7 @@ window.COURSES = {
             </div>
 `,
 'scrum': `
+
             <h4><span class="fr">Cours Détaillé : Agile Scrum</span><span class="en">Detailed Course: Agile Scrum</span></h4>
 
             <div class="schema-box">
@@ -749,9 +750,9 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Boucle empirique Agile Scrum — des besoins priorisés jusqu'à l'incrément validé</span><span class="en">Diagram: Agile Scrum empirical loop — from prioritized needs to the validated Increment</span></div>
             </div>
-            
+
             <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Philosophie, Piliers et Valeurs</span><span class="en">Chapter 1: Philosophy, Pillars and Values</span></h5>
+                <h5><span class="fr">Les fondamentaux</span><span class="en">The fundamentals</span></h5>
                 <p><span class="fr">Scrum n'est pas une méthode mais un "framework" léger. Il repose sur l'<strong>empirisme</strong> (la connaissance vient de l'expérience et des décisions basées sur des faits observés) et sur le Lean thinking (réduire le gaspillage).</span><span class="en">Scrum is not a method but a lightweight "framework". It is founded on <strong>empiricism</strong> (knowledge comes from experience and from decisions based on observed facts) and on Lean thinking (reducing waste).</span></p>
                 <p><span class="fr"><strong>Les 3 piliers empiriques :</strong></span><span class="en"><strong>The 3 empirical pillars:</strong></span></p>
                 <ul>
@@ -761,29 +762,43 @@ window.COURSES = {
                 </ul>
                 <p><span class="fr"><strong>Les 5 valeurs Scrum :</strong> Pour que Scrum fonctionne, l'équipe doit incarner l'Engagement, le Focus, l'Ouverture, le Respect et le Courage.</span><span class="en"><strong>The 5 Scrum values:</strong> For Scrum to work, the team must embody Commitment, Focus, Openness, Respect and Courage.</span></p>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Les Rôles (Accountabilities)</span><span class="en">Chapter 2: The Roles (Accountabilities)</span></h5>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Scrum : Les Rôles</span><span class="en">1. Scrum: The Roles</span></h5>
                 <p><span class="fr">L'équipe Scrum (généralement 10 personnes ou moins) ne possède pas de hiérarchie interne. Elle inclut :</span><span class="en">The Scrum Team (typically 10 or fewer people) has no internal hierarchy. It includes:</span></p>
                 <ul>
                     <li><span class="fr"><strong>Le Product Owner (PO) :</strong> Unique responsable de maximiser la valeur du produit. Il gère le Product Backlog, définit les priorités et s'assure que l'équipe comprend les items. Il est la voix du client.</span><span class="en"><strong>The Product Owner (PO):</strong> Solely accountable for maximizing the value of the product. Manages the Product Backlog, sets priorities and ensures the team understands the items. The voice of the customer.</span></li>
                     <li><span class="fr"><strong>Le Scrum Master (SM) :</strong> Garant de la compréhension de Scrum. C'est un véritable "leader-serviteur" qui aide l'équipe à s'améliorer et élimine les obstacles (impediments) externes.</span><span class="en"><strong>The Scrum Master (SM):</strong> Accountable for Scrum being understood. A true "servant-leader" who helps the team improve and removes external impediments.</span></li>
                     <li><span class="fr"><strong>Les Développeurs :</strong> Professionnels qui réalisent le travail pour créer un incrément utilisable à chaque Sprint. Ils sont pluridisciplinaires et s'auto-organisent pour accomplir le Sprint Goal.</span><span class="en"><strong>The Developers:</strong> Professionals who do the work to create a usable Increment every Sprint. They are cross-functional and self-managing to achieve the Sprint Goal.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Sur un projet de migration, le PO priorise les lots avec le métier, le SM fait lever un blocage sur les accès, et les développeurs (ici les ingénieurs système) choisissent comment réaliser chaque lot.</span><span class="en"><strong>In a project:</strong> In a migration project, the PO prioritises work packages with the business, the SM gets an access blocker removed, and the developers (here system engineers) decide how to deliver each package.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Les Événements et Artefacts</span><span class="en">Chapter 3: Events and Artifacts</span></h5>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Scrum : Cérémonies</span><span class="en">2. Scrum: Events</span></h5>
+                <p><span class="fr"><strong>Les Cérémonies au sein du Sprint :</strong> Le Sprint Planning (Que faire et Comment?), le Daily Scrum (Inspection quotidienne de 15 min), la Sprint Review (Démonstration aux parties prenantes) et la Sprint Retrospective (Amélioration des processus de l'équipe).</span><span class="en"><strong>The events within the Sprint:</strong> Sprint Planning (What to do and How?), the Daily Scrum (15-min daily inspection), the Sprint Review (demonstration to stakeholders) and the Sprint Retrospective (improving the team's processes).</span></p>
+                <p><span class="fr">Le Sprint est le conteneur des autres événements : il dure un mois au maximum et un nouveau Sprint commence dès la fin du précédent.</span><span class="en">The Sprint is the container for the other events: it lasts one month at most and a new Sprint starts as soon as the previous one ends.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Sprint Planning :</strong> fixer le Sprint Goal et choisir les éléments à réaliser.</span><span class="en"><strong>Sprint Planning:</strong> set the Sprint Goal and select the items to deliver.</span></li>
+                    <li><span class="fr"><strong>Daily Scrum :</strong> 15 minutes pour inspecter l'avancement vers l'objectif et ajuster le plan du jour.</span><span class="en"><strong>Daily Scrum:</strong> 15 minutes to inspect progress towards the goal and adjust the day's plan.</span></li>
+                    <li><span class="fr"><strong>Review puis Rétrospective :</strong> la première porte sur le produit avec les parties prenantes, la seconde sur la façon de travailler de l'équipe.</span><span class="en"><strong>Review then Retrospective:</strong> the first looks at the product with stakeholders, the second at how the team works.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Sprint de deux semaines : la Review montre les 20 postes pilotes enrôlés, la Rétrospective décide de préparer les comptes de test plus tôt.</span><span class="en"><strong>In a project:</strong> Two-week sprint: the Review shows the 20 enrolled pilot devices, the Retrospective decides to prepare test accounts earlier.</span></p>
+            </div>
+
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Scrum : Artefacts</span><span class="en">3. Scrum: Artifacts</span></h5>
                 <p><span class="fr"><strong>Les 3 Artefacts et leurs engagements :</strong></span><span class="en"><strong>The 3 Artifacts and their commitments:</strong></span></p>
                 <ul>
                     <li><span class="fr"><strong>Product Backlog :</strong> Engagé par le <em>Product Goal</em> (objectif à long terme).</span><span class="en"><strong>Product Backlog:</strong> Commitment: the <em>Product Goal</em> (long-term objective).</span></li>
                     <li><span class="fr"><strong>Sprint Backlog :</strong> Engagé par le <em>Sprint Goal</em> (pourquoi le sprint est précieux).</span><span class="en"><strong>Sprint Backlog:</strong> Commitment: the <em>Sprint Goal</em> (why the Sprint is valuable).</span></li>
                     <li><span class="fr"><strong>Incrément :</strong> Engagé par la <em>Definition of Done (DoD)</em> (critères qualité requis pour que l'incrément soit utilisable).</span><span class="en"><strong>Increment:</strong> Commitment: the <em>Definition of Done (DoD)</em> (quality criteria required for the Increment to be usable).</span></li>
                 </ul>
-                <p><span class="fr"><strong>Les Cérémonies au sein du Sprint :</strong> Le Sprint Planning (Que faire et Comment?), le Daily Scrum (Inspection quotidienne de 15 min), la Sprint Review (Démonstration aux parties prenantes) et la Sprint Retrospective (Amélioration des processus de l'équipe).</span><span class="en"><strong>The events within the Sprint:</strong> Sprint Planning (What to do and How?), the Daily Scrum (15-min daily inspection), the Sprint Review (demonstration to stakeholders) and the Sprint Retrospective (improving the team's processes).</span></p>
+                <p><span class="fr"><strong>En projet :</strong> La Definition of Done d'un serveur livré peut exiger : supervision active, sauvegarde testée et documentation à jour.</span><span class="en"><strong>In a project:</strong> The Definition of Done for a delivered server can require active monitoring, a tested backup and up-to-date documentation.</span></p>
             </div>
 `,
 'lean-safe': `
+
             <h4><span class="fr">Cours Détaillé : Kanban, SAFe &amp; eXtreme Programming</span><span class="en">Detailed Course: Kanban, SAFe &amp; eXtreme Programming</span></h4>
 
             <div class="schema-box">
@@ -845,27 +860,32 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Flux tiré Kanban (limitation du WIP) et synchronisation multi-équipes via l'Agile Release Train SAFe</span><span class="en">Diagram: Kanban pull flow (WIP limits) and multi-team synchronization through the SAFe Agile Release Train</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Kanban &amp; Lean IT — Maîtriser le Flux Continu</span><span class="en">Chapter 1: Kanban &amp; Lean IT — Mastering Continuous Flow</span></h5>
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Kanban &amp; Lean IT</span><span class="en">1. Kanban &amp; Lean IT</span></h5>
                 <p><span class="fr">Contrairement à Scrum qui découpe le temps en Sprints fixes, <strong>Kanban</strong> régule un flux continu de demandes. Il est particulièrement adapté au RUN, au support N3 et au traitement des demandes de changements (RFC).</span><span class="en">Unlike Scrum, which slices time into fixed Sprints, <strong>Kanban</strong> regulates a continuous flow of demand. It is particularly suited to RUN operations, L3 support and the handling of Requests for Change (RFCs).</span></p>
                 <ul>
                     <li><span class="fr"><strong>Limitation explicite du WIP (Work In Progress) :</strong> Plafonner le nombre de tâches simultanées évite le multitâche coûteux et révèle immédiatement les goulots d'étranglement.</span><span class="en"><strong>Explicit WIP (Work In Progress) limits:</strong> Capping the number of simultaneous tasks avoids costly multitasking and immediately reveals bottlenecks.</span></li>
                     <li><span class="fr"><strong>Loi de Little :</strong> Le temps de cycle moyen est directement proportionnel au stock d'en-cours (<em>Cycle Time = WIP / Throughput</em>).</span><span class="en"><strong>Little's Law:</strong> Average cycle time is directly proportional to the amount of work in progress (<em>Cycle Time = WIP / Throughput</em>).</span></li>
+                    <li><span class="fr"><strong>Flux et gaspillages :</strong> on suit le Lead Time, le Cycle Time et le débit, et on élimine les attentes, reprises et autres gaspillages (Lean IT).</span><span class="en"><strong>Flow and waste:</strong> track Lead Time, Cycle Time and throughput, and remove waiting, rework and other waste (Lean IT).</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Avec 20 tickets en cours et 5 terminés par jour, le temps de cycle moyen est de 4 jours ; limiter l'en-cours à 10 le ramène à 2 jours, à débit égal.</span><span class="en"><strong>In a project:</strong> With 20 tickets in progress and 5 closed per day, average cycle time is 4 days; limiting work in progress to 10 brings it down to 2 days at the same throughput.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : SAFe (Scaled Agile Framework)</span><span class="en">Chapter 2: SAFe (Scaled Agile Framework)</span></h5>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. SAFe (Agilité à l'Échelle)</span><span class="en">2. SAFe (Scaled Agile)</span></h5>
                 <p><span class="fr">Lorsque plusieurs équipes techniques (Réseau, Sécurité, Cloud, Applicatifs) travaillent sur un même programme, <strong>SAFe</strong> synchronise leur cadence autour d'un <strong>Agile Release Train (ART)</strong> de 50 à 125 personnes animé par le <em>Release Train Engineer (RTE)</em>.</span><span class="en">When several technical teams (Network, Security, Cloud, Applications) work on the same program, <strong>SAFe</strong> synchronizes their cadence around an <strong>Agile Release Train (ART)</strong> of 50 to 125 people facilitated by the <em>Release Train Engineer (RTE)</em>.</span></p>
                 <p><span class="fr">Tous les 8 à 12 semaines, le <strong>PI Planning</strong> réunit l'ensemble des acteurs pour aligner les objectifs du Program Increment et cartographier les dépendances critiques sur le <em>Program Board</em>.</span><span class="en">Every 8 to 12 weeks, <strong>PI Planning</strong> brings everyone together to align the Program Increment objectives and map critical dependencies on the <em>Program Board</em>.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Un programme Zero Trust réunit les équipes réseau, poste et identité : le PI Planning révèle que le MFA doit être en place avant la segmentation.</span><span class="en"><strong>In a project:</strong> A Zero Trust programme brings together network, workplace and identity teams: PI Planning reveals that MFA must be in place before segmentation.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : eXtreme Programming (XP) &amp; Qualité Technique</span><span class="en">Chapter 3: eXtreme Programming (XP) &amp; Technical Quality</span></h5>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. eXtreme Programming (XP)</span><span class="en">3. eXtreme Programming (XP)</span></h5>
                 <p><span class="fr">XP apporte les pratiques d'ingénierie indispensables pour maintenir la vélocité sans accumuler de dette technique : <strong>TDD</strong> (écrire le test avant le code), <strong>Pair Programming</strong>, <strong>Intégration Continue (CI)</strong> et simplicité de conception (<strong>YAGNI</strong>). En infrastructure, ces pratiques s'appliquent directement aux scripts PowerShell, Terraform et Ansible.</span><span class="en">XP brings the engineering practices needed to sustain velocity without piling up technical debt: <strong>TDD</strong> (write the test before the code), <strong>Pair Programming</strong>, <strong>Continuous Integration (CI)</strong> and simple design (<strong>YAGNI</strong>). In infrastructure, these practices apply directly to PowerShell, Terraform and Ansible scripts.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Un script Terraform relu à deux et testé automatiquement avant d'être appliqué évite une erreur en production.</span><span class="en"><strong>In a project:</strong> A Terraform script reviewed in pairs and tested automatically before being applied avoids a production mistake.</span></p>
             </div>
 `,
 'vmodel': `
+
             <h4><span class="fr">Cours Détaillé : Le Cycle en V</span><span class="en">Detailed Course: The V-Model</span></h4>
 
             <div class="schema-box">
@@ -915,15 +935,16 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Symétrie du Cycle en V — chaque niveau de conception prépare sa phase de test dédiée</span><span class="en">Diagram: V-Model symmetry — each design level prepares its own dedicated test phase</span></div>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Origines et Fondements</span><span class="en">Chapter 1: Origins and Foundations</span></h5>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Cycle en V : Principe</span><span class="en">1. V-Model: Principle</span></h5>
                 <p><span class="fr">Le Cycle en V (V-Model) est né dans les années 80 en réponse aux lacunes du modèle en Cascade (Waterfall). Le problème de la Cascade était que les tests n'étaient préparés et exécutés qu'à la toute fin, provoquant des retards massifs en cas de bug de conception.</span><span class="en">The V-Model emerged in the 1980s in response to the shortcomings of the Waterfall model. The problem with Waterfall was that tests were only prepared and run at the very end, causing massive delays when a design flaw surfaced.</span></p>
                 <p><span class="fr">Le principe fondamental du Cycle en V est la <strong>symétrie de validation</strong> : pour chaque étape de conception (branche descendante gauche), il existe une étape de validation correspondante (branche ascendante droite). Les scénarios de tests sont écrits <em>pendant</em> la phase de conception associée.</span><span class="en">The fundamental principle of the V-Model is <strong>validation symmetry</strong>: for every design step (left, descending side), there is a corresponding validation step (right, ascending side). Test scenarios are written <em>during</em> the associated design phase.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Dès la rédaction de l'exigence « restauration en moins de 4 heures », on écrit le test de recette qui la vérifiera.</span><span class="en"><strong>In a project:</strong> As soon as the requirement “restore within 4 hours” is written, write the acceptance test that will check it.</span></p>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : La Branche Descendante (Le "Build")</span><span class="en">Chapter 2: The Descending Side (The "Build")</span></h5>
+
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Cycle en V : Descente</span><span class="en">2. V-Model: Way Down</span></h5>
                 <p><span class="fr">Le projet se décompose du besoin le plus abstrait vers le code le plus concret :</span><span class="en">The project breaks down from the most abstract need to the most concrete code:</span></p>
                 <ul>
                     <li><span class="fr"><strong>Expression des besoins :</strong> Dialogue avec le métier. Traduit ce que l'utilisateur veut accomplir (Cahier des charges).</span><span class="en"><strong>Requirements gathering:</strong> Dialogue with the business. Captures what the user wants to accomplish (requirements document).</span></li>
@@ -931,10 +952,11 @@ window.COURSES = {
                     <li><span class="fr"><strong>Conception Architecturale :</strong> Définition des grands modules matériels/logiciels et de leurs interfaces.</span><span class="en"><strong>Architectural Design:</strong> Definition of the major hardware/software modules and their interfaces.</span></li>
                     <li><span class="fr"><strong>Conception Détaillée :</strong> Explication du fonctionnement interne de chaque sous-module ou algorithme. C'est l'étape juste avant de coder.</span><span class="en"><strong>Detailed Design:</strong> Description of the inner workings of each sub-module or algorithm. This is the step just before coding.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Besoin : travailler à distance. Spécification : accès VPN avec MFA. Architecture : concentrateurs et annuaire. Détail : règles et paramètres.</span><span class="en"><strong>In a project:</strong> Need: work remotely. Specification: VPN access with MFA. Architecture: gateways and directory. Detail: rules and settings.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : La Branche Ascendante (Les Tests)</span><span class="en">Chapter 3: The Ascending Side (Testing)</span></h5>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Cycle en V : Montée</span><span class="en">3. V-Model: Way Up</span></h5>
                 <p><span class="fr">Une fois le code (Implémentation) terminé au fond du "V", on remonte la pente pour vérifier chaque niveau :</span><span class="en">Once the code (Implementation) is finished at the bottom of the "V", you climb back up to verify each level:</span></p>
                 <ul>
                     <li><span class="fr"><strong>Tests Unitaires :</strong> (Liés à la conception détaillée) Le développeur teste ses propres lignes de code isolément.</span><span class="en"><strong>Unit Tests:</strong> (Linked to detailed design) The developer tests their own lines of code in isolation.</span></li>
@@ -942,9 +964,11 @@ window.COURSES = {
                     <li><span class="fr"><strong>Tests de Validation :</strong> (Liés aux spécifications) L'équipe QA vérifie que le logiciel fait bien ce qui était demandé techniquement.</span><span class="en"><strong>Validation Tests:</strong> (Linked to specifications) The QA team checks that the software does what was technically requested.</span></li>
                     <li><span class="fr"><strong>Recette (UAT) :</strong> (Liée à l'expression des besoins) Le client final manipule le produit pour confirmer qu'il répond à son problème initial.</span><span class="en"><strong>Acceptance (UAT):</strong> (Linked to requirements) The end customer uses the product to confirm it solves their original problem.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Pour ce VPN : test d'une règle seule, puis du lien avec l'annuaire, puis de la montée en charge, puis recette par des utilisateurs métier.</span><span class="en"><strong>In a project:</strong> For that VPN: test a single rule, then the link with the directory, then load, then acceptance by business users.</span></p>
             </div>
 `,
 'pmp': `
+
             <h4><span class="fr">Cours Détaillé : Méthodologie PMI (PMBOK)</span><span class="en">Detailed Course: PMI Methodology (PMBOK)</span></h4>
 
             <div class="schema-box">
@@ -984,38 +1008,57 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Les 5 groupes de processus PMBOK et l'équilibre du Triangle de Fer (Triple Contrainte)</span><span class="en">Diagram: The 5 PMBOK Process Groups and the balance of the Iron Triangle (Triple Constraint)</span></div>
             </div>
-            
+
             <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Philosophie du PMI et Évolution</span><span class="en">Chapter 1: PMI Philosophy and Evolution</span></h5>
+                <h5><span class="fr">Les fondamentaux</span><span class="en">The fundamentals</span></h5>
                 <p><span class="fr">Le Project Management Institute (PMI) édite le PMBOK (Project Management Body of Knowledge), qui est un recueil de bonnes pratiques universelles. Le PMBOK n'est pas une méthode à suivre aveuglément : c'est une boîte à outils dans laquelle le Chef de Projet pioche ce dont il a besoin (concept de <em>Tailoring</em> ou adaptation).</span><span class="en">The Project Management Institute (PMI) publishes the PMBOK (Project Management Body of Knowledge), a collection of widely recognized good practices. The PMBOK is not a method to follow blindly: it is a toolbox from which the Project Manager picks what they need (the concept of <em>Tailoring</em>).</span></p>
                 <p><span class="fr">À noter : Depuis la 7ème édition, le PMBOK est passé d'une approche strictement basée sur des processus vers une approche basée sur 12 principes directeurs et des domaines de performance (orientée livraison de valeur et intégration de l'Agilité).</span><span class="en">Note: Since the 7th edition, the PMBOK has moved from a strictly process-based approach to one based on 12 principles and performance domains (focused on value delivery and the integration of Agile).</span></p>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : La Matrice Processus / Connaissances (Approche v6)</span><span class="en">Chapter 2: The Process / Knowledge Area Matrix (v6 approach)</span></h5>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. PMI : Les Processus</span><span class="en">1. PMI: The Processes</span></h5>
                 <p><span class="fr">Historiquement, le chef de projet (le PMP) navigue dans une matrice complexe comprenant <strong>49 processus</strong> répartis entre :</span><span class="en">Historically, the project manager (the PMP) navigates a complex matrix of <strong>49 processes</strong> spread across:</span></p>
                 <ul>
                     <li><span class="fr"><strong>5 Groupes de Processus :</strong> Démarrage (Initiating), Planification (Planning), Exécution (Executing), Contrôle &amp; Maîtrise (Monitoring &amp; Controlling), Clôture (Closing).</span><span class="en"><strong>5 Process Groups:</strong> Initiating, Planning, Executing, Monitoring &amp; Controlling, Closing.</span></li>
-                    <li><span class="fr"><strong>10 Domaines de Connaissances :</strong> Intégration, Périmètre (Scope), Échéancier (Schedule), Coûts, Qualité, Ressources, Communications, Risques, Approvisionnements (Procurement), Parties Prenantes (Stakeholders).</span><span class="en"><strong>10 Knowledge Areas:</strong> Integration, Scope, Schedule, Cost, Quality, Resources, Communications, Risk, Procurement, Stakeholders.</span></li>
+                    <li><span class="fr"><strong>Jalons clés :</strong> la charte autorise le projet au démarrage ; le plan de management sert de référence au contrôle ; la clôture formalise l'acceptation.</span><span class="en"><strong>Key milestones:</strong> the charter authorises the project at initiation; the management plan is the baseline for control; closing formalises acceptance.</span></li>
                 </ul>
-                <p><span class="fr">Par exemple, le processus "Estimer les coûts" fait partie du groupe <em>Planification</em> et du domaine <em>Coûts</em>.</span><span class="en">For example, the "Estimate Costs" process belongs to the <em>Planning</em> group and the <em>Cost</em> area.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Aucune commande de matériel avant la charte signée ; en clôture, on obtient le PV de recette et on transfère l'exploitation.</span><span class="en"><strong>In a project:</strong> No hardware order before the signed charter; at closing, obtain the acceptance record and hand over to operations.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : La Triple Contrainte (Le Triangle de Fer)</span><span class="en">Chapter 3: The Triple Constraint (The Iron Triangle)</span></h5>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. PMI : Connaissances</span><span class="en">2. PMI: Knowledge Areas</span></h5>
+                <p><span class="fr">Les domaines de connaissances regroupent les savoir-faire que le chef de projet mobilise d'un bout à l'autre du projet.</span><span class="en">Knowledge areas group the skills the project manager uses from start to finish.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>10 Domaines de Connaissances :</strong> Intégration, Périmètre (Scope), Échéancier (Schedule), Coûts, Qualité, Ressources, Communications, Risques, Approvisionnements (Procurement), Parties Prenantes (Stakeholders).</span><span class="en"><strong>10 Knowledge Areas:</strong> Integration, Scope, Schedule, Cost, Quality, Resources, Communications, Risk, Procurement, Stakeholders.</span></li>
+                    <li><span class="fr">Par exemple, le processus "Estimer les coûts" fait partie du groupe <em>Planification</em> et du domaine <em>Coûts</em>.</span><span class="en">For example, the "Estimate Costs" process belongs to the <em>Planning</em> group and the <em>Cost</em> area.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Pour un achat de licences, le domaine Approvisionnements dicte le calendrier de consultation, que le domaine Échéancier doit intégrer.</span><span class="en"><strong>In a project:</strong> For a licence purchase, Procurement drives the tender timeline, which Schedule has to take into account.</span></p>
+            </div>
+
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. PMI : Triple Contrainte</span><span class="en">3. PMI: Triple Constraint</span></h5>
                 <p><span class="fr">C'est le concept central de la gestion de projet prédictive. Le succès d'un projet repose sur l'équilibre entre trois piliers :</span><span class="en">This is the central concept of predictive project management. A project's success rests on balancing three pillars:</span></p>
+                <p><span class="fr">Le rôle du Chef de Projet est de maintenir cet équilibre. <em>Exemple :</em> Si le client demande d'ajouter une fonctionnalité (hausse du périmètre), le chef de projet doit obligatoirement demander une hausse du budget ou un allongement du délai. On ne peut pas modifier un côté du triangle sans impacter les autres.</span><span class="en">The Project Manager's role is to maintain this balance. <em>Example:</em> If the customer asks to add a feature (scope increase), the project manager must ask for a bigger budget or a longer timeline. You cannot change one side of the triangle without affecting the others.</span></p>
                 <ul>
                     <li><span class="fr"><strong>Périmètre (Scope) :</strong> Ce qui doit être fait (et la Qualité associée).</span><span class="en"><strong>Scope:</strong> What needs to be done (and the associated Quality).</span></li>
                     <li><span class="fr"><strong>Coût :</strong> Le budget financier et les ressources allouées.</span><span class="en"><strong>Cost:</strong> The financial budget and allocated resources.</span></li>
                     <li><span class="fr"><strong>Délai :</strong> Le planning et les dates de livraison.</span><span class="en"><strong>Time:</strong> The schedule and delivery dates.</span></li>
                 </ul>
-                <p><span class="fr">Le rôle du Chef de Projet est de maintenir cet équilibre. <em>Exemple :</em> Si le client demande d'ajouter une fonctionnalité (hausse du périmètre), le chef de projet doit obligatoirement demander une hausse du budget ou un allongement du délai. On ne peut pas modifier un côté du triangle sans impacter les autres.</span><span class="en">The Project Manager's role is to maintain this balance. <em>Example:</em> If the customer asks to add a feature (scope increase), the project manager must ask for a bigger budget or a longer timeline. You cannot change one side of the triangle without affecting the others.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> « Ajouter le site de Lyon à la migration : soit deux semaines de plus, soit un renfort chiffré. Quelle option retenez-vous ? »</span><span class="en"><strong>In a project:</strong> “Adding the Lyon site to the migration means either two more weeks or costed extra staff. Which option do you choose?”</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Notions Transverses : Matrice RACI &amp; Maîtrise des Risques</span><span class="en">Cross-Cutting Concepts: RACI Matrix &amp; Risk Control</span></h5>
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. Risques &amp; Matrice RACI</span><span class="en">4. Risks &amp; RACI Matrix</span></h5>
                 <p><span class="fr">En complément des référentiels complets, deux repères transverses structurent au quotidien le pilotage d'infrastructures IT : la clarté des responsabilités (<strong>RACI</strong>) et l'anticipation des aléas (<strong>Probabilité × Impact</strong>).</span><span class="en">Alongside the full frameworks, two cross-cutting reference points shape day-to-day IT infrastructure project management: clear responsibilities (<strong>RACI</strong>) and anticipating risks (<strong>Probability × Impact</strong>).</span></p>
-                <div class="schema-box">
+                <ul>
+                    <li><span class="fr"><strong>RACI :</strong> Responsible réalise, Accountable répond du résultat (un seul par activité), Consulted donne un avis, Informed est tenu au courant.</span><span class="en"><strong>RACI:</strong> Responsible does the work, Accountable answers for the result (only one per activity), Consulted gives input, Informed is kept up to date.</span></li>
+                    <li><span class="fr"><strong>Cotation :</strong> criticité = probabilité × impact, revue à chaque point de suivi.</span><span class="en"><strong>Scoring:</strong> criticality = probability × impact, reviewed at each status meeting.</span></li>
+                    <li><span class="fr"><strong>Quatre réponses :</strong> éviter, transférer, atténuer ou accepter, avec un responsable pour chaque risque.</span><span class="en"><strong>Four responses:</strong> avoid, transfer, mitigate or accept, with an owner for each risk.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Risque : un applicatif incompatible avec la nouvelle version. Réponse : atténuer par un test pilote, avec le responsable applicatif comme porteur.</span><span class="en"><strong>In a project:</strong> Risk: an application incompatible with the new version. Response: mitigate through a pilot test, owned by the application manager.</span></p>
+            </div>
+
+            <div class="schema-box">
                     <svg viewBox="0 0 600 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma de synthèse de la matrice RACI et de la maîtrise des risques" data-fr-aria-label="Schéma de synthèse de la matrice RACI et de la maîtrise des risques" data-en-aria-label="Summary diagram of the RACI matrix and risk control">
                         <defs>
                             <marker id="arrow-raci" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -1065,9 +1108,9 @@ window.COURSES = {
                     </svg>
                     <div class="schema-caption"><span class="fr">Schéma : Règles clés de gouvernance RACI et boucle de maîtrise des risques projet</span><span class="en">Diagram: Key RACI governance rules and the project risk control loop</span></div>
                 </div>
-            </div>
 `,
 'change-evm': `
+
             <h4><span class="fr">Cours Détaillé : Valeur Acquise (EVM) &amp; Conduite du Changement</span><span class="en">Detailed Course: Earned Value (EVM) &amp; Change Management</span></h4>
 
             <div class="schema-box">
@@ -1120,21 +1163,25 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Pilotage objectif par la Valeur Acquise (EVM) et adoption progressive des utilisateurs (ADKAR)</span><span class="en">Diagram: Objective control with Earned Value (EVM) and gradual user adoption (ADKAR)</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Earned Value Management (EVM)</span><span class="en">Chapter 1: Earned Value Management (EVM)</span></h5>
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. EVM (Valeur Acquise)</span><span class="en">1. EVM (Earned Value)</span></h5>
                 <p><span class="fr">Comparer uniquement les dépenses réelles au budget initial est trompeur si le projet est en retard. L'<strong>EVM</strong> croise la valeur planifiée (<strong>PV</strong>), la valeur réellement produite (<strong>EV</strong>) et le coût réel engagé (<strong>AC</strong>).</span><span class="en">Comparing only actual spend with the initial budget is misleading if the project is behind schedule. <strong>EVM</strong> combines Planned Value (<strong>PV</strong>), the value actually produced (<strong>EV</strong>) and the Actual Cost incurred (<strong>AC</strong>).</span></p>
                 <ul>
                     <li><span class="fr"><strong>SPI (Schedule Performance Index) = EV / PV :</strong> Mesure l'efficacité calendaire.</span><span class="en"><strong>SPI (Schedule Performance Index) = EV / PV:</strong> Measures schedule efficiency.</span></li>
                     <li><span class="fr"><strong>CPI (Cost Performance Index) = EV / AC :</strong> Mesure la rentabilité budgétaire.</span><span class="en"><strong>CPI (Cost Performance Index) = EV / AC:</strong> Measures cost efficiency.</span></li>
+                    <li><span class="fr"><strong>EAC :</strong> estimation du coût final, souvent calculée par BAC / CPI (BAC : budget à l'achèvement).</span><span class="en"><strong>EAC:</strong> forecast of the final cost, often computed as BAC / CPI (BAC: budget at completion).</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Budget 200 k€, PV 100 k€, EV 80 k€, AC 100 k€ : SPI = 0,8 (retard), CPI = 0,8 (surcoût), EAC = 250 k€.</span><span class="en"><strong>In a project:</strong> Budget €200k, PV €100k, EV €80k, AC €100k: SPI = 0.8 (behind), CPI = 0.8 (over budget), EAC = €250k.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Conduite du Changement (Modèle ADKAR)</span><span class="en">Chapter 2: Change Management (ADKAR Model)</span></h5>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Conduite du Changement (ADKAR)</span><span class="en">2. Change Management (ADKAR)</span></h5>
                 <p><span class="fr">Une bascule technique réussie à 100% échoue si les utilisateurs contournent l'outil. Le modèle <strong>ADKAR</strong> (Prosci) séquentialise l'accompagnement humain : expliquer le pourquoi (<em>Awareness</em>), susciter l'adhésion (<em>Desire</em>), former (<em>Knowledge</em>), accompagner la pratique (<em>Ability</em>) et pérenniser via un réseau d'ambassadeurs et un support <em>Hypercare</em> (<em>Reinforcement</em>).</span><span class="en">A 100% successful technical cutover still fails if users work around the tool. The <strong>ADKAR</strong> model (Prosci) sequences the people side of change: explain why (<em>Awareness</em>), build buy-in (<em>Desire</em>), train (<em>Knowledge</em>), support practice (<em>Ability</em>) and sustain it through a champion network and <em>Hypercare</em> support (<em>Reinforcement</em>).</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Avant de généraliser Teams : expliquer pourquoi, former des référents par service, puis suivre l'usage réel pendant l'Hypercare.</span><span class="en"><strong>In a project:</strong> Before rolling out Teams widely: explain why, train champions in each department, then track real usage during hypercare.</span></p>
             </div>
 `,
 'waterfall': `
+
             <h4><span class="fr">Cours Détaillé : Waterfall (Cascade)</span><span class="en">Detailed Course: Waterfall</span></h4>
 
             <div class="schema-box">
@@ -1169,15 +1216,16 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Enchaînement séquentiel en Cascade (Waterfall) avec jalons de validation</span><span class="en">Diagram: Sequential Waterfall flow with approval milestones</span></div>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Les Origines de la Cascade</span><span class="en">Chapter 1: The Origins of Waterfall</span></h5>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Waterfall : Concept</span><span class="en">1. Waterfall: Concept</span></h5>
                 <p><span class="fr">La méthode Waterfall est issue des industries de l'ingénierie lourde et de la construction (où il est impossible de couler les fondations si les plans du toit ne sont pas validés). Elle a été formellement décrite pour le développement logiciel par Winston W. Royce en 1970 (qui, ironiquement, notait déjà que l'utiliser de manière strictement linéaire était risqué !).</span><span class="en">The Waterfall method comes from heavy engineering and construction (where you cannot pour the foundations until the roof plans are approved). It was formally described for software development by Winston W. Royce in 1970 (who, ironically, already noted that using it in a strictly linear way was risky!).</span></p>
                 <p><span class="fr">Le principe est simple : <strong>L'avancement coule vers le bas</strong> (comme une cascade), d'une phase à l'autre. Une phase ne commence que lorsque la précédente est formellement signée (Sign-off).</span><span class="en">The principle is simple: <strong>Progress flows downward</strong> (like a waterfall), from one phase to the next. A phase only begins once the previous one has been formally signed off.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Pour câbler un nouveau bâtiment, plans validés, puis commande, puis pose, puis recette : revenir en arrière coûterait très cher.</span><span class="en"><strong>In a project:</strong> To cable a new building: approved plans, then order, installation and acceptance. Going back would be very expensive.</span></p>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Les Phases Séquentielles</span><span class="en">Chapter 2: The Sequential Phases</span></h5>
+
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Waterfall : Les 5 Phases</span><span class="en">2. Waterfall: The 5 Phases</span></h5>
                 <p><span class="fr">Le projet se découpe en phases massives qui concentrent tout le travail du projet à un instant T :</span><span class="en">The project is split into massive phases, each concentrating all of the project's work at a given point in time:</span></p>
                 <ul>
                     <li><span class="fr"><strong>Exigences (Requirements) :</strong> Documentation massive (Cahier des charges) pour capturer 100% du besoin client.</span><span class="en"><strong>Requirements:</strong> Extensive documentation (requirements specification) to capture 100% of the customer's need.</span></li>
@@ -1186,15 +1234,18 @@ window.COURSES = {
                     <li><span class="fr"><strong>Tests (Verification) :</strong> C'est la phase d'intégration du "Big Bang". On assemble tout et on teste. C'est ici que les problèmes majeurs d'architecture sont souvent découverts.</span><span class="en"><strong>Verification (Testing):</strong> This is the "Big Bang" integration phase. Everything is assembled and tested. Major architecture problems are often discovered here.</span></li>
                     <li><span class="fr"><strong>Déploiement / Maintenance :</strong> Mise en production et corrections de bugs.</span><span class="en"><strong>Deployment / Maintenance:</strong> Go-live and bug fixes.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Chaque phase se termine par un jalon signé, par exemple la validation du dossier d'architecture avant tout achat.</span><span class="en"><strong>In a project:</strong> Each phase ends with a signed milestone, for example approval of the architecture file before any purchase.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Avantages et Risque d'Effet Tunnel</span><span class="en">Chapter 3: Benefits and the Tunnel Effect Risk</span></h5>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Waterfall : Limites</span><span class="en">3. Waterfall: Limitations</span></h5>
                 <p><span class="fr"><strong>Avantages :</strong> Méthode rassurante pour le management, car le budget, les jalons (milestones) et la documentation finale sont clairs et fixés dès le départ. Très utile si le besoin est parfaitement connu, figé, et le risque de changement nul (ex: logiciel embarqué d'un satellite).</span><span class="en"><strong>Benefits:</strong> A reassuring method for management, since the budget, milestones and final documentation are clear and fixed from the outset. Very useful if the need is perfectly known and frozen, with zero risk of change (e.g. embedded software on a satellite).</span></p>
                 <p><span class="fr"><strong>L'Effet Tunnel :</strong> C'est son pire défaut. Le client exprime son besoin au mois 1, et ne voit le logiciel fonctionner qu'au mois 10. Si le besoin était mal compris, ou si le marché a changé, le logiciel livré sera obsolète ou inutile, et la procédure de changement (Change Request) coûtera très cher.</span><span class="en"><strong>The Tunnel Effect:</strong> Its worst flaw. The customer states their need in month 1 and only sees the software working in month 10. If the need was misunderstood, or the market has changed, the delivered software will be obsolete or useless, and the change procedure (Change Request) will be very expensive.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Pour limiter l'effet tunnel : des maquettes ou un pilote présentés aux utilisateurs avant la fin de la réalisation.</span><span class="en"><strong>In a project:</strong> To limit the tunnel effect: show users mock-ups or a pilot before the build is finished.</span></p>
             </div>
 `,
 'hybrid-pert': `
+
             <h4><span class="fr">Cours Détaillé : Approche Hybride &amp; Chemin Critique (PERT/CPM)</span><span class="en">Detailed Course: Hybrid Approach &amp; Critical Path (PERT/CPM)</span></h4>
 
             <div class="schema-box">
@@ -1256,22 +1307,25 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Gouvernance hybride Water-Scrum-Fall et identification du chemin critique PERT/CPM</span><span class="en">Diagram: Water-Scrum-Fall hybrid governance and PERT/CPM critical path identification</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : L'Approche Hybride en Entreprise</span><span class="en">Chapter 1: The Hybrid Approach in the Enterprise</span></h5>
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Approche Hybride (Water-Scrum-Fall)</span><span class="en">1. Hybrid Approach (Water-Scrum-Fall)</span></h5>
                 <p><span class="fr">Dans les grands groupes, la direction financière et les comités de pilotage exigent une visibilité budgétaire annuelle et des jalons contractuels fermes (approche prédictive), tandis que les déploiements utilisateurs gagnent à être livrés par vagues itératives (approche agile).</span><span class="en">In large corporations, finance and steering committees demand annual budget visibility and firm contractual milestones (predictive approach), while user rollouts benefit from being delivered in iterative waves (agile approach).</span></p>
                 <p><span class="fr">Le modèle <strong>Water-Scrum-Fall</strong> combine le meilleur des deux mondes : cadrage budgétaire rigoureux, réalisation par lots pilotes avec retours terrain, puis bascule encadrée vers l'exploitation (MCO).</span><span class="en">The <strong>Water-Scrum-Fall</strong> model combines the best of both worlds: rigorous budget framing, delivery in pilot batches with field feedback, then a controlled cutover to operations.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Déploiement M365 : budget et jalons validés en COPIL, vagues de migration ajustées selon le pilote, puis transfert au support.</span><span class="en"><strong>In a project:</strong> M365 rollout: budget and milestones approved by the SteerCo, migration waves adjusted after the pilot, then handover to support.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : PERT &amp; Chemin Critique (CPM)</span><span class="en">Chapter 2: PERT &amp; Critical Path (CPM)</span></h5>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. PERT &amp; Chemin Critique (CPM)</span><span class="en">2. PERT &amp; Critical Path (CPM)</span></h5>
                 <p><span class="fr">Le réseau <strong>PERT</strong> modélise les dépendances logiques entre tâches (Fin-Début, Début-Début, Fin-Fin). Le <strong>Chemin Critique (CPM)</strong> est la chaîne de tâches la plus longue déterminant la durée minimale du projet : sa marge totale est nulle.</span><span class="en">The <strong>PERT</strong> network models the logical dependencies between tasks (Finish-to-Start, Start-to-Start, Finish-to-Finish). The <strong>Critical Path (CPM)</strong> is the longest chain of tasks, which determines the minimum project duration: its total float is zero.</span></p>
                 <ul>
                     <li><span class="fr"><strong>Fast-tracking :</strong> Exécuter en parallèle deux phases initialement séquentielles (augmente le risque de reprise).</span><span class="en"><strong>Fast-tracking:</strong> Running two originally sequential phases in parallel (increases the risk of rework).</span></li>
                     <li><span class="fr"><strong>Crashing :</strong> Allouer des ressources supplémentaires ciblées sur le chemin critique pour raccourcir sa durée.</span><span class="en"><strong>Crashing:</strong> Allocating extra resources targeted at the critical path to shorten its duration.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> La livraison des commutateurs (6 semaines) est sur le chemin critique : un retard d'une semaine décale la fin d'une semaine.</span><span class="en"><strong>In a project:</strong> Switch delivery (6 weeks) is on the critical path: a one-week delay pushes the end date by one week.</span></p>
             </div>
 `,
 'itil': `
+
             <h4><span class="fr">Cours Détaillé : ITIL 4</span><span class="en">Detailed Course: ITIL 4</span></h4>
 
             <div class="schema-box">
@@ -1319,14 +1373,24 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Le Système de Valeur des Services (SVS) et la Chaîne de Valeur ITIL 4</span><span class="en">Diagram: The ITIL 4 Service Value System (SVS) and Service Value Chain</span></div>
             </div>
-            
+
             <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Philosophie ITIL 4 et Valeur</span><span class="en">Chapter 1: ITIL 4 Philosophy and Value</span></h5>
+                <h5><span class="fr">Les fondamentaux</span><span class="en">The fundamentals</span></h5>
                 <p><span class="fr">ITIL (Information Technology Infrastructure Library) 4 est une évolution massive par rapport à la version 3. Le passage s'est fait de "la livraison d'un service IT" vers la <strong>Co-création de valeur</strong>. Un service IT n'a de sens que s'il génère de la valeur pour le client, et cette valeur est définie par la perception du client, pas par les métriques techniques du fournisseur IT.</span><span class="en">ITIL (Information Technology Infrastructure Library) 4 is a major evolution from version 3. The focus shifted from "delivering an IT service" to <strong>value co-creation</strong>. An IT service only makes sense if it generates value for the customer, and that value is defined by the customer's perception, not by the IT provider's technical metrics.</span></p>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Les 4 Dimensions de la gestion des services</span><span class="en">Chapter 2: The 4 Dimensions of Service Management</span></h5>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. ITIL : Le SVS</span><span class="en">1. ITIL: The SVS</span></h5>
+                <p><span class="fr">Au cœur du SVS se trouve la Chaîne de Valeur (<em>Planifier, Améliorer, Engager, Concevoir &amp; Transitionner, Obtenir/Construire, Livrer &amp; Soutenir</em>), appuyée par 34 pratiques.</span><span class="en">At the heart of the SVS is the Value Chain (<em>Plan, Improve, Engage, Design &amp; Transition, Obtain/Build, Deliver &amp; Support</em>), supported by 34 practices.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Composantes du SVS :</strong> principes directeurs, gouvernance, chaîne de valeur, pratiques et amélioration continue.</span><span class="en"><strong>SVS components:</strong> guiding principles, governance, value chain, practices and continual improvement.</span></li>
+                    <li><span class="fr"><strong>Entrée et sortie :</strong> une opportunité ou une demande entre, de la valeur sort.</span><span class="en"><strong>Input and output:</strong> opportunity or demand goes in, value comes out.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Une demande d'arrivée d'un collaborateur traverse la chaîne : engager, obtenir le matériel, livrer et soutenir.</span><span class="en"><strong>In a project:</strong> A new-joiner request goes through the chain: engage, obtain the hardware, deliver and support.</span></p>
+            </div>
+
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. ITIL : Les 4 Dimensions</span><span class="en">2. ITIL: The 4 Dimensions</span></h5>
                 <p><span class="fr">ITIL 4 insiste sur une approche holistique. Pour éviter de se concentrer uniquement sur les outils techniques, il faut équilibrer 4 dimensions :</span><span class="en">ITIL 4 stresses a holistic approach. To avoid focusing only on technical tools, 4 dimensions must be balanced:</span></p>
                 <ul>
                     <li><span class="fr"><strong>Organisations et personnes :</strong> Culture, rôles, compétences (le facteur humain).</span><span class="en"><strong>Organizations and people:</strong> Culture, roles, skills (the human factor).</span></li>
@@ -1334,19 +1398,34 @@ window.COURSES = {
                     <li><span class="fr"><strong>Partenaires et fournisseurs :</strong> Les contrats, accords de niveau de service (SLA), outsourcing.</span><span class="en"><strong>Partners and suppliers:</strong> Contracts, service level agreements (SLAs), outsourcing.</span></li>
                     <li><span class="fr"><strong>Flux de valeur et processus :</strong> La façon dont le travail circule pour aboutir au résultat.</span><span class="en"><strong>Value streams and processes:</strong> The way work flows to produce the outcome.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un nouvel outil de ticketing échoue s'il n'est pas accompagné : rôles, formation, contrat d'éditeur et circuit des tickets comptent autant que le logiciel.</span><span class="en"><strong>In a project:</strong> A new ticketing tool fails without support: roles, training, the vendor contract and the ticket flow matter as much as the software.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : La Service Value Chain &amp; Pratiques Opérationnelles</span><span class="en">Chapter 3: The Service Value Chain &amp; Operational Practices</span></h5>
-                <p><span class="fr">Au cœur du SVS se trouve la Chaîne de Valeur (<em>Planifier, Améliorer, Engager, Concevoir &amp; Transitionner, Obtenir/Construire, Livrer &amp; Soutenir</em>), appuyée par 34 pratiques clés :</span><span class="en">At the heart of the SVS lies the Service Value Chain (<em>Plan, Improve, Engage, Design &amp; Transition, Obtain/Build, Deliver &amp; Support</em>), backed by 34 key practices:</span></p>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. ITIL : Principes Directeurs</span><span class="en">3. ITIL: Guiding Principles</span></h5>
+                <p><span class="fr">Les sept principes guident les décisions dans toute situation, quelle que soit la méthode employée.</span><span class="en">The seven principles guide decisions in any situation, whatever the method used.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Valeur et existant :</strong> privilégier la valeur et commencer là où l'on est, en mesurant avant de remplacer.</span><span class="en"><strong>Value and current state:</strong> focus on value and start where you are, measuring before replacing.</span></li>
+                    <li><span class="fr"><strong>Itérer et collaborer :</strong> progresser par étapes avec du feedback, travailler ensemble et rendre visible.</span><span class="en"><strong>Iterate and collaborate:</strong> progress in steps with feedback, work together and make work visible.</span></li>
+                    <li><span class="fr"><strong>Ensemble et simplicité :</strong> penser de façon holistique, rester simple et pratique, optimiser puis automatiser.</span><span class="en"><strong>Whole and simplicity:</strong> think holistically, keep it simple and practical, optimise then automate.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Avant d'automatiser les créations de comptes, on simplifie le formulaire et on supprime les validations inutiles.</span><span class="en"><strong>In a project:</strong> Before automating account creation, simplify the form and remove unnecessary approvals.</span></p>
+            </div>
+
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. ITIL : Incidents, Problèmes &amp; Changements</span><span class="en">4. ITIL: Incidents, Problems &amp; Changes</span></h5>
+                <p><span class="fr">Trois pratiques distinctes : réparer vite, comprendre la cause, puis changer sans créer de nouvel incident.</span><span class="en">Three distinct practices: fix fast, understand the cause, then change without creating a new incident.</span></p>
                 <ul>
                     <li><span class="fr"><strong>Gestion des Incidents :</strong> Rétablir le service normal le plus rapidement possible (y compris via un contournement).</span><span class="en"><strong>Incident Management:</strong> Restore normal service as quickly as possible (including through a workaround).</span></li>
                     <li><span class="fr"><strong>Gestion des Problèmes :</strong> Rechercher la cause racine (RCA) des incidents récurrents et alimenter la base d'erreurs connues (KEDB).</span><span class="en"><strong>Problem Management:</strong> Find the root cause (RCA) of recurring incidents and feed the Known Error Database (KEDB).</span></li>
                     <li><span class="fr"><strong>Habilitation des Changements (Change Enablement) :</strong> Évaluer les risques et autoriser les changements (Standard pré-approuvé, Normal via CAB, Urgent via ECAB).</span><span class="en"><strong>Change Enablement:</strong> Assess risks and authorize changes (pre-approved Standard, Normal via CAB, Emergency via ECAB).</span></li>
+                    <li><span class="fr"><strong>Priorité :</strong> elle combine l'impact et l'urgence.</span><span class="en"><strong>Priority:</strong> it combines impact and urgency.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> La messagerie tombe : contournement (incident), analyse du certificat expiré (problème), renouvellement automatisé (changement).</span><span class="en"><strong>In a project:</strong> Email goes down: workaround (incident), analysis of the expired certificate (problem), automated renewal (change).</span></p>
             </div>
 `,
 'prince2': `
+
             <h4><span class="fr">Cours Détaillé : Méthodologie PRINCE2</span><span class="en">Detailed Course: PRINCE2 Methodology</span></h4>
 
             <div class="schema-box">
@@ -1393,21 +1472,30 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Gouvernance PRINCE2 — Management par exception, tolérances et séquences de livraison</span><span class="en">Diagram: PRINCE2 governance — Manage by exception, tolerances and delivery stages</span></div>
             </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : L'approche Produit et le Business Case</span><span class="en">Chapter 1: The Product-Based Approach and the Business Case</span></h5>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. PRINCE2 : Concept</span><span class="en">1. PRINCE2: Concept</span></h5>
                 <p><span class="fr">PRINCE2 (PRojects IN Controlled Environments) est la norme de fait du gouvernement britannique, largement utilisée en Europe. C'est une méthode de gouvernance très structurée.</span><span class="en">PRINCE2 (PRojects IN Controlled Environments) is the de facto standard of the UK government and is widely used in Europe. It is a highly structured governance method.</span></p>
-                <p><span class="fr">Elle se distingue par sa focalisation sur le <strong>Produit</strong> (Qu'est-ce qu'on doit livrer concrètement, avec quels critères de qualité ?) et sur le <strong>Business Case</strong> (Cas d'Affaire). Dans PRINCE2, un projet n'a de sens que s'il est rentable ou justifié d'un point de vue business. Ce Business Case est réévalué à la fin de chaque séquence : s'il n'est plus valide, le comité de pilotage ferme le projet prématurément.</span><span class="en">It stands out for its focus on the <strong>Product</strong> (What exactly must we deliver, and to which quality criteria?) and on the <strong>Business Case</strong>. In PRINCE2, a project only makes sense if it is profitable or justified from a business standpoint. The Business Case is reassessed at the end of each stage: if it is no longer valid, the Project Board closes the project prematurely.</span></p>
-            </div>
-            
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Le Management par Exception</span><span class="en">Chapter 2: Manage by Exception</span></h5>
-                <p><span class="fr">C'est l'un des 7 principes fondamentaux de PRINCE2. Le projet est découpé en niveaux de management (Direction, Chef de Projet, Chef d'Équipe).</span><span class="en">This is one of the 7 fundamental principles of PRINCE2. The project is divided into management levels (Directing, Project Manager, Team Manager).</span></p>
-                <p><span class="fr">Pour éviter la micro-gestion, le niveau supérieur accorde au niveau inférieur des <strong>Tolérances</strong> (en termes de temps, coût, qualité, périmètre, bénéfice, risque). Tant que le Chef de Projet navigue dans ces tolérances, il ne dérange pas la Direction. S'il prévoit de dépasser une tolérance (une "exception"), il doit immédiatement remonter un "Rapport d'Exception" au Comité de Pilotage pour qu'il prenne une décision.</span><span class="en">To avoid micromanagement, each level grants the level below <strong>Tolerances</strong> (on time, cost, quality, scope, benefits, risk). As long as the Project Manager stays within these tolerances, they do not disturb the Project Board. If they forecast that a tolerance will be exceeded (an "exception"), they must immediately escalate an "Exception Report" to the Project Board for a decision.</span></p>
+                <p><span class="fr">Le Project Board dirige : il autorise chaque séquence et prend les décisions majeures.</span><span class="en">The Project Board directs: it authorises each stage and makes the major decisions.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Le Board réunit l'exécutif (garant du Business Case), un représentant des utilisateurs et un représentant des fournisseurs.</span><span class="en"><strong>In a project:</strong> The Board brings together the Executive (owner of the Business Case), a senior user and a senior supplier.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : L'Environnement (Thèmes et Processus)</span><span class="en">Chapter 3: The Environment (Themes and Processes)</span></h5>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. PRINCE2 : Focus</span><span class="en">2. PRINCE2: Focus</span></h5>
+                <p><span class="fr">Elle se distingue par sa focalisation sur le <strong>Produit</strong> (Qu'est-ce qu'on doit livrer concrètement, avec quels critères de qualité ?) et sur le <strong>Business Case</strong> (Cas d'Affaire). Dans PRINCE2, un projet n'a de sens que s'il est rentable ou justifié d'un point de vue business. Ce Business Case est réévalué à la fin de chaque séquence : s'il n'est plus valide, le comité de pilotage ferme le projet prématurément.</span><span class="en">It stands out for its focus on the <strong>Product</strong> (What exactly must we deliver, and to which quality criteria?) and on the <strong>Business Case</strong>. In PRINCE2, a project only makes sense if it is profitable or justified from a business standpoint. The Business Case is reassessed at the end of each stage: if it is no longer valid, the Project Board closes the project prematurely.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> En fin de séquence, le coût des licences a doublé : le Business Case est recalculé avant d'autoriser la suite.</span><span class="en"><strong>In a project:</strong> At the end of a stage, licence costs have doubled: the Business Case is recalculated before authorising the next one.</span></p>
+            </div>
+
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. PRINCE2 : Principes</span><span class="en">3. PRINCE2: Principles</span></h5>
+                <p><span class="fr">Les sept principes sont obligatoires : justification continue, leçons de l'expérience, rôles définis, séquences, exception, focalisation produit et adaptation.</span><span class="en">The seven principles are mandatory: continued justification, learning from experience, defined roles, stages, exception, product focus and tailoring.</span></p>
+                <p><span class="fr">C'est l'un des 7 principes fondamentaux de PRINCE2. Le projet est découpé en niveaux de management (Direction, Chef de Projet, Chef d'Équipe).</span><span class="en">This is one of the 7 fundamental principles of PRINCE2. The project is divided into management levels (Directing, Project Manager, Team Manager).</span></p>
+                <p><span class="fr">Pour éviter la micro-gestion, le niveau supérieur accorde au niveau inférieur des <strong>Tolérances</strong> (en termes de temps, coût, qualité, périmètre, bénéfice, risque). Tant que le Chef de Projet navigue dans ces tolérances, il ne dérange pas la Direction. S'il prévoit de dépasser une tolérance (une "exception"), il doit immédiatement remonter un "Rapport d'Exception" au Comité de Pilotage pour qu'il prenne une décision.</span><span class="en">To avoid micromanagement, each level grants the level below <strong>Tolerances</strong> (on time, cost, quality, scope, benefits, risk). As long as the Project Manager stays within these tolerances, they do not disturb the Project Board. If they forecast that a tolerance will be exceeded (an "exception"), they must immediately escalate an "Exception Report" to the Project Board for a decision.</span></p>
+                <p><span class="fr"><strong>En projet :</strong> Tolérance de ± 10 % sur le délai d'une séquence : le chef de projet gère deux jours de retard seul, mais alerte s'il en prévoit vingt.</span><span class="en"><strong>In a project:</strong> A ±10% time tolerance on a stage: the project manager handles a two-day delay alone, but escalates if twenty days are forecast.</span></p>
+            </div>
+
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. PRINCE2 : Les 7 Processus</span><span class="en">4. PRINCE2: The 7 Processes</span></h5>
                 <p><span class="fr">PRINCE2 s'articule autour de 7 Thèmes (qui répondent aux questions Pourquoi, Qui, Quoi, Comment, Et Si, Quel impact, Où en est-on) et 7 Processus qui tracent la vie du projet :</span><span class="en">PRINCE2 is built around 7 Themes (which answer the questions Why, Who, What, How, What if, What impact, Where are we now) and 7 Processes that map out the life of the project:</span></p>
                 <ul>
                     <li><span class="fr">1. Élaborer le projet (S'assurer que l'idée de base a du sens).</span><span class="en">1. Starting Up a Project (Making sure the basic idea makes sense).</span></li>
@@ -1418,9 +1506,11 @@ window.COURSES = {
                     <li><span class="fr">6. Gérer une limite de séquence (Faire le bilan et demander l'autorisation de continuer).</span><span class="en">6. Managing a Stage Boundary (Reviewing and requesting authorization to continue).</span></li>
                     <li><span class="fr">7. Clore le projet (Démobilisation et évaluation finale).</span><span class="en">7. Closing a Project (Demobilization and final evaluation).</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Entre deux séquences, le chef de projet présente le bilan, le plan suivant et le Business Case à jour pour obtenir le Go.</span><span class="en"><strong>In a project:</strong> Between two stages, the project manager presents the results, the next plan and the updated Business Case to get the go-ahead.</span></p>
             </div>
 `,
 'cloud-cyber': `
+
             <h4><span class="fr">Cours Détaillé : Cloud Hybride, DevOps &amp; Cybersécurité</span><span class="en">Detailed Course: Hybrid Cloud, DevOps &amp; Cybersecurity</span></h4>
 
             <div class="schema-box">
@@ -1480,20 +1570,41 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Piliers modernes des infrastructures IT — DevSecOps, Zero Trust, FinOps et Résilience PRA/PCA</span><span class="en">Diagram: Modern pillars of IT infrastructure — DevSecOps, Zero Trust, FinOps and DRP/BCP Resilience</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : DevOps, CI/CD &amp; Infrastructure as Code</span><span class="en">Chapter 1: DevOps, CI/CD &amp; Infrastructure as Code</span></h5>
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. DevOps &amp; Pipelines CI/CD</span><span class="en">1. DevOps &amp; CI/CD Pipelines</span></h5>
                 <p><span class="fr">Le mouvement <strong>DevOps</strong> (culture <em>CALMS</em>) brise le cloisonnement entre études et production en automatisant le cycle de vie applicatif et infrastructure. Grâce à l'<strong>Infrastructure as Code (IaC)</strong> (Terraform, Ansible, Bicep), les serveurs, réseaux et politiques de sécurité sont versionnés et déployés de manière reproductible, éliminant les dérives manuelles.</span><span class="en">The <strong>DevOps</strong> movement (<em>CALMS</em> culture) breaks down the silo between development and operations by automating the application and infrastructure lifecycle. With <strong>Infrastructure as Code (IaC)</strong> (Terraform, Ansible, Bicep), servers, networks and security policies are versioned and deployed reproducibly, eliminating manual drift.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Métriques DORA :</strong> fréquence de déploiement, délai de livraison, taux d'échec des changements et temps de rétablissement.</span><span class="en"><strong>DORA metrics:</strong> deployment frequency, lead time for changes, change failure rate and time to restore.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Une règle de pare-feu passe par une demande de fusion, un test automatique et un déploiement tracé, au lieu d'une saisie manuelle.</span><span class="en"><strong>In a project:</strong> A firewall rule goes through a merge request, an automated test and a traced deployment instead of manual typing.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Cloud Hybride &amp; Gouvernance FinOps</span><span class="en">Chapter 2: Hybrid Cloud &amp; FinOps Governance</span></h5>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Cloud Hybride &amp; FinOps</span><span class="en">2. Hybrid Cloud &amp; FinOps</span></h5>
                 <p><span class="fr">L'hybridation (DataCenter On-Premise interconnecté avec Azure/AWS/M365) nécessite une stratégie de migration adaptée (<strong>6R</strong> : <em>Rehost, Replatform, Refactor, Repurchase, Retire, Retain</em>) et un pilotage <strong>FinOps</strong> continu (<em>Informer, Optimiser, Opérer</em>) pour maîtriser les coûts opérationnels (OPEX).</span><span class="en">Hybridization (an On-Premise data center interconnected with Azure/AWS/M365) requires a suitable migration strategy (<strong>6R</strong>: <em>Rehost, Replatform, Refactor, Repurchase, Retire, Retain</em>) and continuous <strong>FinOps</strong> management (<em>Inform, Optimize, Operate</em>) to control operating costs (OPEX).</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Responsabilité partagée :</strong> le fournisseur sécurise le cloud ; le client reste responsable de ses données et de ses accès, avec une part variable en IaaS, PaaS et SaaS.</span><span class="en"><strong>Shared responsibility:</strong> the provider secures the cloud; the customer remains responsible for data and access, to a degree that varies across IaaS, PaaS and SaaS.</span></li>
+                    <li><span class="fr"><strong>Landing Zone :</strong> un socle cloud préparé (réseau, identité, règles, journalisation) avant d'accueillir les applications.</span><span class="en"><strong>Landing Zone:</strong> a prepared cloud foundation (network, identity, policies, logging) before hosting applications.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Une application ancienne est déplacée telle quelle (Rehost), puis optimisée une fois les coûts mesurés.</span><span class="en"><strong>In a project:</strong> A legacy application is moved as is (Rehost), then optimised once costs are measured.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Architecture Zero Trust &amp; Résilience (PRA/PCA)</span><span class="en">Chapter 3: Zero Trust Architecture &amp; Resilience (DRP/BCP)</span></h5>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Architecture Zero Trust</span><span class="en">3. Zero Trust Architecture</span></h5>
                 <p><span class="fr">Le modèle <strong>Zero Trust</strong> impose une vérification explicite de chaque identité (MFA, SSO, Conditional Access) et de la conformité du terminal (Intune/MDM) selon le principe du moindre privilège.</span><span class="en">The <strong>Zero Trust</strong> model requires explicit verification of every identity (MFA, SSO, Conditional Access) and of device compliance (Intune/MDM), following the principle of least privilege.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Présumer la compromission :</strong> segmenter, journaliser et limiter les privilèges dans le temps (PAM, accès juste à temps).</span><span class="en"><strong>Assume breach:</strong> segment, log and time-limit privileges (PAM, just-in-time access).</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un administrateur obtient ses droits pour une heure, avec MFA, depuis un poste conforme.</span><span class="en"><strong>In a project:</strong> An administrator gets rights for one hour, with MFA, from a compliant device.</span></p>
+            </div>
+
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. MCO / MCS &amp; Résilience (PRA/PCA)</span><span class="en">4. Operations, Security Upkeep &amp; Resilience (DRP/BCP)</span></h5>
                 <p><span class="fr">Côté exploitation (<strong>MCO/MCS</strong>), la résilience repose sur le calibrage du <strong>RPO</strong> et du <strong>RTO</strong>, l'application de la règle de sauvegarde <strong>3-2-1-1-0</strong> (incluant une copie immuable contre les ransomwares) et la réalisation régulière d'exercices de bascule PRA.</span><span class="en">On the operations side (<strong>operational and security maintenance</strong>), resilience relies on setting the right <strong>RPO</strong> and <strong>RTO</strong>, applying the <strong>3-2-1-1-0</strong> backup rule (including an immutable copy against ransomware) and running regular disaster recovery failover exercises.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Engagements alignés :</strong> le SLA promis au client s'appuie sur des OLA internes et des contrats fournisseurs (UC) cohérents.</span><span class="en"><strong>Aligned commitments:</strong> the SLA promised to the client relies on consistent internal OLAs and supplier contracts (UC).</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> RPO de 1 heure et RTO de 4 heures : sauvegarde au moins horaire et exercice de reprise chronométré.</span><span class="en"><strong>In a project:</strong> A 1-hour RPO and 4-hour RTO: back up at least hourly and time the recovery drill.</span></p>
             </div>
 `,
 };

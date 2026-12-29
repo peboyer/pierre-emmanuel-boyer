@@ -167,7 +167,6 @@ test('cours détaillés : une section par carte, dans le même ordre', async () 
         return window.FLASHCARDS.flatMap(cat => cat.cards).flatMap(card => {
             const n = rank[card.course] = (rank[card.course] ?? -1) + 1;
             const modal = document.getElementById(`details-${card.course}`);
-            if (!modal.querySelector('.chapter[data-card]')) return []; // cours organisé par thèmes
             const title = [].concat(card.title)[0].replace(/&amp;/g, '&');
             const heading = modal.querySelector(`.chapter[data-card="${n}"] h5 .fr`);
             return heading && heading.textContent === `${n + 1}. ${title}` ? [] : [`section manquante : ${title}`];
