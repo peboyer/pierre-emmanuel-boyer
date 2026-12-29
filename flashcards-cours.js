@@ -3,6 +3,17 @@ window.COURSES = {
 'posture': `
             <h4><span class="fr">Cours Détaillé : Posture du Chef de Projet</span><span class="en">Detailed Course: Project Manager Mindset</span></h4>
 
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Parties Prenantes</span><span class="en">1. Stakeholders</span></h5>
+                <p><span class="fr">Une partie prenante est toute personne ou tout groupe qui influence le projet, ou qui en subit les effets. Les classer selon leur pouvoir et leur intérêt permet de doser l'effort de communication.</span><span class="en">A stakeholder is anyone who influences the project or is affected by it. Ranking them by power and interest helps decide how much communication effort each one needs.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Gérer de près :</strong> pouvoir et intérêt forts (sponsor, métier clé). COPIL et échanges fréquents.</span><span class="en"><strong>Manage closely:</strong> high power and high interest (sponsor, key business owners). SteerCo and frequent contact.</span></li>
+                    <li><span class="fr"><strong>Satisfaire et informer :</strong> des points courts pour les décideurs peu impliqués ; des démos, FAQ et formations pour les utilisateurs très concernés.</span><span class="en"><strong>Keep satisfied and informed:</strong> short updates for decision makers who are less involved; demos, FAQs and training for highly concerned users.</span></li>
+                    <li><span class="fr"><strong>Plan de communication :</strong> pour chaque public, le message, le canal, la fréquence et l'émetteur. La cartographie se fait au cadrage puis se revoit à chaque phase.</span><span class="en"><strong>Communication plan:</strong> message, channel, frequency and sender for each audience. Map at scoping, then review at each phase.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Sur un déploiement Windows Hello, le support n'a pas de pouvoir de décision mais recevra les appels : on l'associe au pilote avant les utilisateurs.</span><span class="en"><strong>In a project:</strong> In a Windows Hello rollout, the service desk has no decision power but will take the calls: involve it in the pilot before end users.</span></p>
+            </div>
+
             <div class="schema-box">
                 <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Matrice pouvoir intérêt des parties prenantes" data-fr-aria-label="Matrice pouvoir intérêt des parties prenantes" data-en-aria-label="Stakeholder power interest matrix">
                     <defs><marker id="ar-stake" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"></path></marker></defs>
@@ -31,23 +42,48 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Matrice Pouvoir / Intérêt — adapter l'effort de communication</span><span class="en">Diagram: Power / Interest matrix — tailoring the communication effort</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Communiquer et engager</span><span class="en">Chapter 1: Communicate and engage</span></h5>
-                <p><span class="fr">Le chef de projet passe une grande partie de son temps à <strong>communiquer</strong>. Un plan de communication précise pour chaque public le message, le canal, la fréquence et l'émetteur.</span><span class="en">A project manager spends much of the time <strong>communicating</strong>. A communication plan sets out the message, channel, frequency and sender for each audience.</span></p>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. COPIL &amp; Arbitrage</span><span class="en">2. SteerCo &amp; Trade-offs</span></h5>
+                <p><span class="fr">La gouvernance distingue le COPROJ, qui pilote au quotidien, du COPIL, qui arbitre le périmètre, le budget et le calendrier. On ne porte au COPIL que ce que l'équipe projet ne peut pas trancher seule.</span><span class="en">Governance separates the project committee, which steers day to day, from the SteerCo, which rules on scope, budget and schedule. Only what the project team cannot settle on its own goes to the SteerCo.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Cartographier</strong> dès le cadrage, puis réviser à chaque phase : les positions évoluent.</span><span class="en"><strong>Map</strong> stakeholders at scoping, then review at each phase: positions change.</span></li>
-                    <li><span class="fr"><strong>Écouter activement :</strong> reformuler l'objection avant d'y répondre.</span><span class="en"><strong>Listen actively:</strong> rephrase the objection before answering it.</span></li>
-                    <li><span class="fr"><strong>Parler métier :</strong> traduire la technique en impact, délai et coût.</span><span class="en"><strong>Speak business:</strong> translate technology into impact, time and cost.</span></li>
+                    <li><span class="fr"><strong>Préparer la décision :</strong> le problème et son impact chiffré, 2 ou 3 options (coût, délai, risque), votre recommandation et la date butoir.</span><span class="en"><strong>Prepare the decision:</strong> the problem and its quantified impact, 2 or 3 options (cost, time, risk), your recommendation and the deadline.</span></li>
+                    <li><span class="fr"><strong>Tracer :</strong> chaque décision est consignée avec sa date et son responsable.</span><span class="en"><strong>Record:</strong> every decision is logged with its date and owner.</span></li>
+                    <li><span class="fr"><strong>Alerter tôt et savoir dire non :</strong> un risque signalé à temps laisse des options ; accepter un ajout, c'est nommer ce qu'il décale.</span><span class="en"><strong>Escalate early and say no:</strong> a risk raised in time leaves options; accepting an addition means naming what it pushes back.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> « La recette prend deux semaines de retard. Option A : décaler la bascule. Option B : réduire le périmètre du premier lot. Je recommande B, à décider avant vendredi. »</span><span class="en"><strong>In a project:</strong> “Acceptance testing is two weeks late. Option A: postpone go-live. Option B: reduce the scope of the first wave. I recommend B, to be decided before Friday.”</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Décider et arbitrer</span><span class="en">Chapter 2: Decide and arbitrate</span></h5>
-                <p><span class="fr">La gouvernance distingue le <strong>COPROJ</strong> (pilotage opérationnel) du <strong>COPIL</strong> (arbitrages sur le périmètre, le budget et le calendrier). Toute décision est consignée avec sa date et son responsable.</span><span class="en">Governance separates the <strong>project committee</strong> (day-to-day steering) from the <strong>SteerCo</strong> (trade-offs on scope, budget and schedule). Every decision is logged with its date and owner.</span></p>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Leadership au Service de l'Équipe</span><span class="en">3. Servant Leadership</span></h5>
+                <p><span class="fr">En organisation matricielle, le chef de projet n'est souvent pas le manager des contributeurs. Il obtient leur engagement par le sens donné au travail, l'aide apportée et la qualité de ses retours.</span><span class="en">In a matrix organisation, the project manager is often not the contributors' line manager. Commitment comes from giving the work meaning, helping people and giving good feedback.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Alerter tôt :</strong> un risque signalé à temps laisse des options.</span><span class="en"><strong>Escalate early:</strong> a risk raised in time leaves options open.</span></li>
-                    <li><span class="fr"><strong>Savoir dire non :</strong> accepter un ajout, c'est nommer ce qu'il décale.</span><span class="en"><strong>Know how to say no:</strong> accepting an addition means naming what it pushes back.</span></li>
+                    <li><span class="fr"><strong>Donner du sens et protéger :</strong> relier chaque lot à un bénéfice métier, lever les obstacles, limiter les interruptions.</span><span class="en"><strong>Give meaning and protect:</strong> link each work package to a business benefit, remove obstacles, limit interruptions.</span></li>
+                    <li><span class="fr"><strong>Feedback SBI :</strong> décrire la Situation, le Comportement observé et son Impact, sans juger la personne.</span><span class="en"><strong>SBI feedback:</strong> describe the Situation, the observed Behaviour and its Impact, without judging the person.</span></li>
+                    <li><span class="fr"><strong>Reconnaître :</strong> créditer publiquement les contributions, y compris auprès du manager hiérarchique.</span><span class="en"><strong>Recognise:</strong> credit contributions publicly, including to the line manager.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> « Lors de la bascule de mardi (situation), tu as documenté chaque étape (comportement) : l'équipe de nuit a pu reprendre sans t'appeler (impact). »</span><span class="en"><strong>In a project:</strong> “During Tuesday's cutover (situation), you documented every step (behaviour): the night team took over without calling you (impact).”</span></p>
+            </div>
+
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. Gestion des Conflits</span><span class="en">4. Conflict Management</span></h5>
+                <p><span class="fr">Un désaccord sur une solution est normal et souvent utile. Il devient un problème quand il vise les personnes ou bloque les décisions. Le mode de résolution se choisit selon l'enjeu et la relation à préserver.</span><span class="en">Disagreeing about a solution is normal and often useful. It becomes a problem when it targets people or blocks decisions. Choose how to resolve it according to the stakes and the relationship to preserve.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Collaborer :</strong> chercher ensemble une solution gagnant-gagnant, quand l'enjeu est fort et qu'on a du temps.</span><span class="en"><strong>Collaborate:</strong> look for a win-win together when the stakes are high and there is time.</span></li>
+                    <li><span class="fr"><strong>Compromettre ou imposer :</strong> chacun cède une partie ; on impose seulement en cas d'urgence ou de risque pour la sécurité.</span><span class="en"><strong>Compromise or compete:</strong> each side gives something up; impose only in an emergency or when security is at risk.</span></li>
+                    <li><span class="fr"><strong>Accommoder ou éviter :</strong> pour un enjeu mineur, ou pour laisser retomber la tension avant d'en reparler.</span><span class="en"><strong>Accommodate or avoid:</strong> for minor issues, or to let tension settle before coming back to it.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> La sécurité exige le MFA partout, le métier craint pour ses postes partagés : on réunit les deux sur les cas d'usage réels et on cherche une authentification adaptée à ces postes.</span><span class="en"><strong>In a project:</strong> Security wants MFA everywhere, the business worries about shared workstations: bring both together on real use cases and find an authentication method suited to those machines.</span></p>
+            </div>
+
+            <div class="chapter" data-card="4">
+                <h5><span class="fr">5. Gestion de Crise</span><span class="en">5. Crisis Management</span></h5>
+                <p><span class="fr">En crise, la priorité est de rétablir le service. La recherche de la cause profonde vient ensuite. Les rôles sont répartis : un pilote, des experts, un porte-parole et une personne qui tient la main courante.</span><span class="en">In a crisis, restoring service comes first; root cause analysis comes afterwards. Roles are split: one incident lead, experts, one spokesperson and someone keeping the log.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Qualifier et décider :</strong> qui est touché, avec quel impact ; retour arrière selon des critères fixés avant la bascule.</span><span class="en"><strong>Assess and decide:</strong> who is affected and how; roll back according to criteria agreed before go-live.</span></li>
+                    <li><span class="fr"><strong>Communiquer :</strong> des points réguliers, des faits établis et l'heure du prochain point.</span><span class="en"><strong>Communicate:</strong> regular updates, established facts and the time of the next update.</span></li>
+                    <li><span class="fr"><strong>Tenir et apprendre :</strong> relayer les équipes au-delà de quelques heures, puis faire un retour d'expérience sans recherche de coupable, avec des actions datées.</span><span class="en"><strong>Last and learn:</strong> rotate teams beyond a few hours, then run a blameless review with dated actions.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> La messagerie ne reçoit plus après la bascule : retour à l'ancien routage si le flux n'est pas rétabli à l'heure prévue, et un point toutes les 30 minutes.</span><span class="en"><strong>In a project:</strong> Mail stops arriving after the cutover: return to the old routing if flow is not restored by the agreed time, with an update every 30 minutes.</span></p>
             </div>
 
             <div class="schema-box">
@@ -80,18 +116,31 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Déroulé d'une crise — du signal d'alerte au retour d'expérience</span><span class="en">Diagram: Crisis flow — from the first alert to the post-mortem</span></div>
             </div>
-
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Tenir en situation de crise</span><span class="en">Chapter 3: Holding up in a crisis</span></h5>
-                <p><span class="fr">En crise, les rôles sont répartis : <strong>un pilote</strong>, des experts qui diagnostiquent, <strong>un porte-parole</strong> et une personne qui tient la main courante. Le calme du pilote conditionne celui de l'équipe.</span><span class="en">In a crisis, roles are split: <strong>one incident lead</strong>, experts who diagnose, <strong>one spokesperson</strong> and someone keeping the log. The lead's composure sets the team's.</span></p>
-                <ul>
-                    <li><span class="fr"><strong>Relayer</strong> les équipes au-delà de quelques heures.</span><span class="en"><strong>Rotate</strong> teams beyond a few hours.</span></li>
-                    <li><span class="fr"><strong>Clore</strong> avec des actions datées et un responsable pour chacune.</span><span class="en"><strong>Close out</strong> with dated actions, each with an owner.</span></li>
-                </ul>
-            </div>
 `,
 'ia': `
             <h4><span class="fr">Cours Détaillé : IA &amp; AIOps</span><span class="en">Detailed Course: AI &amp; AIOps</span></h4>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. IA Générative &amp; LLM</span><span class="en">1. Generative AI &amp; LLMs</span></h5>
+                <p><span class="fr">Un grand modèle de langage (LLM) produit du texte en prédisant la suite la plus probable. Il est très à l'aise pour rédiger, résumer ou coder, mais il ne vérifie pas de lui-même ce qu'il affirme.</span><span class="en">A large language model (LLM) generates text by predicting the most likely continuation. It is very good at writing, summarising or coding, but it does not check its own claims.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Tokens et contexte :</strong> le texte est découpé en fragments qui déterminent le coût ; la fenêtre de contexte limite ce que le modèle lit en une fois.</span><span class="en"><strong>Tokens and context:</strong> text is split into fragments that drive cost; the context window limits what the model reads at once.</span></li>
+                    <li><span class="fr"><strong>Hallucination :</strong> une réponse plausible mais fausse. On la réduit avec des sources fournies, une évaluation et une relecture humaine.</span><span class="en"><strong>Hallucination:</strong> a plausible but wrong answer. Reduce it with supplied sources, evaluation and human review.</span></li>
+                    <li><span class="fr"><strong>Données :</strong> vérifier où partent les données saisies et si elles sont réutilisées avant d'ouvrir l'outil.</span><span class="en"><strong>Data:</strong> check where the data goes and whether it is reused before opening up the tool.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un assistant rédige les comptes rendus de COPIL ; le chef de projet les relit avant envoi, car une décision mal retranscrite engage le projet.</span><span class="en"><strong>In a project:</strong> An assistant drafts SteerCo minutes; the project manager reviews them before sending, because a misreported decision commits the project.</span></p>
+            </div>
+
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. RAG : l'IA sur vos Documents</span><span class="en">2. RAG: AI on Your Documents</span></h5>
+                <p><span class="fr">Le RAG (génération augmentée par recherche) donne au modèle, au moment de la question, les passages utiles de vos documents. La réponse peut citer ses sources et la connaissance se met à jour sans réentraîner le modèle.</span><span class="en">RAG (retrieval-augmented generation) gives the model the relevant passages from your documents at question time. The answer can cite sources and knowledge is updated without retraining the model.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Indexer puis retrouver :</strong> les documents sont découpés, transformés en vecteurs (embeddings), puis les passages proches de la question sont sélectionnés.</span><span class="en"><strong>Index then retrieve:</strong> documents are split, turned into vectors (embeddings), and the passages closest to the question are selected.</span></li>
+                    <li><span class="fr"><strong>Droits d'accès :</strong> la recherche ne doit remonter que ce que l'utilisateur a le droit de lire.</span><span class="en"><strong>Access rights:</strong> retrieval must only return what the user is allowed to read.</span></li>
+                    <li><span class="fr"><strong>Évaluer :</strong> un jeu de questions de référence, rejoué à chaque changement. Le fine-tuning ajuste le comportement, pas la base de connaissances.</span><span class="en"><strong>Evaluate:</strong> a set of reference questions replayed after each change. Fine-tuning adjusts behaviour, not the knowledge base.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un assistant du support répond à partir des procédures internes et affiche le lien vers l'article utilisé.</span><span class="en"><strong>In a project:</strong> A service desk assistant answers from internal procedures and shows a link to the article it used.</span></p>
+            </div>
 
             <div class="schema-box">
                 <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture d'un système RAG" data-fr-aria-label="Architecture d'un système RAG" data-en-aria-label="RAG system architecture">
@@ -128,23 +177,37 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Chaîne RAG — indexation en amont, puis réponse sourcée</span><span class="en">Diagram: RAG pipeline — upfront indexing, then a sourced answer</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Des LLM au RAG</span><span class="en">Chapter 1: From LLMs to RAG</span></h5>
-                <p><span class="fr">Un <strong>LLM</strong> ne consulte pas vos données par défaut. Le <strong>RAG</strong> lui fournit au moment de la question les passages utiles, ce qui permet de citer les sources et de mettre à jour la connaissance sans réentraîner le modèle.</span><span class="en">An <strong>LLM</strong> does not look up your data by default. <strong>RAG</strong> supplies the relevant passages at question time, which makes it possible to cite sources and update knowledge without retraining the model.</span></p>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Agents IA</span><span class="en">3. AI Agents</span></h5>
+                <p><span class="fr">Un agent IA ne se contente pas de répondre : il enchaîne des étapes et utilise des outils (API, scripts, connecteurs comme le protocole MCP) pour atteindre un objectif. Comme il agit, ses droits et ses limites deviennent un sujet de projet.</span><span class="en">An AI agent does more than answer: it chains steps and uses tools (APIs, scripts, connectors such as the MCP protocol) to reach a goal. Because it acts, its rights and limits become a project topic.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Droits d'accès :</strong> la recherche ne doit remonter que ce que l'utilisateur peut lire.</span><span class="en"><strong>Access rights:</strong> retrieval must only return what the user is allowed to read.</span></li>
-                    <li><span class="fr"><strong>Évaluer :</strong> un jeu de questions de référence, rejoué à chaque changement.</span><span class="en"><strong>Evaluate:</strong> a reference question set, replayed after every change.</span></li>
+                    <li><span class="fr"><strong>Moindre privilège :</strong> un compte dédié, avec seulement les droits nécessaires à sa mission.</span><span class="en"><strong>Least privilege:</strong> a dedicated account with only the rights its task needs.</span></li>
+                    <li><span class="fr"><strong>Humain dans la boucle :</strong> les actions sensibles (suppression, envoi, changement en production) sont validées et journalisées.</span><span class="en"><strong>Human in the loop:</strong> sensitive actions (deletion, sending, production changes) are approved and logged.</span></li>
+                    <li><span class="fr"><strong>Injection de prompt :</strong> un contenu piégé (courriel, page, ticket) peut détourner l'agent. Tout contenu lu reste une donnée, jamais un ordre.</span><span class="en"><strong>Prompt injection:</strong> booby-trapped content (email, page, ticket) can hijack the agent. Whatever it reads is data, never an order.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un agent qualifie les tickets et propose une résolution ; la réinitialisation d'un compte reste validée par un technicien.</span><span class="en"><strong>In a project:</strong> An agent triages tickets and suggests a fix; resetting an account still requires a technician's approval.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Conduire un projet IA</span><span class="en">Chapter 2: Running an AI project</span></h5>
-                <p><span class="fr">Partir d'un <strong>cas d'usage</strong> mesurable, pas de la technologie. Un pilote limité compare le gain obtenu au coût, au risque et à l'effort d'adoption avant toute généralisation.</span><span class="en">Start from a measurable <strong>use case</strong>, not from the technology. A limited pilot weighs the gain against cost, risk and adoption effort before any rollout.</span></p>
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. AIOps</span><span class="en">4. AIOps</span></h5>
+                <p><span class="fr">L'AIOps applique l'analyse de données et l'apprentissage automatique aux métriques, journaux et traces pour détecter et traiter les incidents plus vite. Il complète la supervision et les pratiques ITIL.</span><span class="en">AIOps applies data analysis and machine learning to metrics, logs and traces to detect and handle incidents faster. It complements monitoring and ITIL practices.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Données :</strong> qualité, classification et confidentialité.</span><span class="en"><strong>Data:</strong> quality, classification and confidentiality.</span></li>
-                    <li><span class="fr"><strong>Coûts :</strong> suivre la consommation de tokens (FinOps).</span><span class="en"><strong>Costs:</strong> track token consumption (FinOps).</span></li>
-                    <li><span class="fr"><strong>Adoption :</strong> former, et dire clairement ce que l'outil ne sait pas faire.</span><span class="en"><strong>Adoption:</strong> train people, and be clear about what the tool cannot do.</span></li>
+                    <li><span class="fr"><strong>Corréler et détecter :</strong> regrouper les alertes d'une même cause et repérer un écart avant la panne.</span><span class="en"><strong>Correlate and detect:</strong> group alerts sharing a cause and spot deviations before an outage.</span></li>
+                    <li><span class="fr"><strong>Remédier :</strong> des runbooks automatisés, supervisés, avec un retour arrière possible.</span><span class="en"><strong>Remediate:</strong> automated, supervised runbooks with a way back.</span></li>
+                    <li><span class="fr"><strong>Mesurer :</strong> bruit d'alertes, délai de détection (MTTD) et de rétablissement (MTTR). Sans CMDB fiable ni runbooks éprouvés, l'outil déçoit.</span><span class="en"><strong>Measure:</strong> alert noise, time to detect (MTTD) and to restore (MTTR). Without a reliable CMDB and proven runbooks, the tool disappoints.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Cinquante alertes après la panne d'un commutateur deviennent un seul incident rattaché à sa cause.</span><span class="en"><strong>In a project:</strong> Fifty alerts after a switch failure become a single incident linked to its cause.</span></p>
+            </div>
+
+            <div class="chapter" data-card="4">
+                <h5><span class="fr">5. AI Act Européen</span><span class="en">5. EU AI Act</span></h5>
+                <p><span class="fr">L'AI Act est le règlement européen sur l'intelligence artificielle. Il classe les usages selon le risque : plus il est élevé, plus les obligations sont lourdes, avec des rôles distincts pour le fournisseur et le déployeur.</span><span class="en">The AI Act is the European regulation on artificial intelligence. It ranks uses by risk: the higher the risk, the heavier the obligations, with distinct roles for providers and deployers.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Interdit ou haut risque :</strong> pratiques inacceptables interdites depuis février 2025 (jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial) ; haut risque de l'annexe III à partir du 2 décembre 2027, annexe I en août 2028.</span><span class="en"><strong>Banned or high risk:</strong> unacceptable practices banned since February 2025 (up to €35M or 7% of worldwide turnover); Annex III high risk from 2 December 2027, Annex I in August 2028.</span></li>
+                    <li><span class="fr"><strong>Transparence :</strong> signaler qu'on parle à un chatbot et identifier les deepfakes (depuis août 2026).</span><span class="en"><strong>Transparency:</strong> tell people they are talking to a chatbot and label deepfakes (since August 2026).</span></li>
+                    <li><span class="fr"><strong>Réflexe projet :</strong> inventorier les usages, les classer au cadrage et vérifier les textes à jour : le calendrier a été modifié en 2026.</span><span class="en"><strong>Project reflex:</strong> inventory uses, classify them at scoping and check the latest texts: the timeline changed in 2026.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un tri automatique de CV relève du haut risque ; un filtre anti-spam, du risque minimal.</span><span class="en"><strong>In a project:</strong> Automated CV screening is high risk; a spam filter is minimal risk.</span></p>
             </div>
 
             <div class="schema-box">
@@ -166,18 +229,20 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : AI Act — niveaux de risque et dates d'application (après l'omnibus numérique de 2026)</span><span class="en">Diagram: AI Act — risk levels and application dates (after the 2026 Digital Omnibus)</span></div>
             </div>
-
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : AIOps et cadre réglementaire</span><span class="en">Chapter 3: AIOps and regulatory framework</span></h5>
-                <p><span class="fr">L'<strong>AIOps</strong> complète la supervision et les pratiques ITIL ; il ne remplace ni une CMDB fiable ni des runbooks éprouvés. Côté droit, l'<strong>AI Act</strong> répartit les obligations entre fournisseurs et déployeurs.</span><span class="en"><strong>AIOps</strong> complements monitoring and ITIL practices; it replaces neither a reliable CMDB nor proven runbooks. Legally, the <strong>AI Act</strong> splits obligations between providers and deployers.</span></p>
-                <ul>
-                    <li><span class="fr"><strong>Pratiques interdites :</strong> jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial.</span><span class="en"><strong>Banned practices:</strong> fines of up to €35M or 7% of worldwide turnover.</span></li>
-                    <li><span class="fr"><strong>Calendrier :</strong> vérifier les textes à jour, il a été modifié en 2026.</span><span class="en"><strong>Timeline:</strong> check the current texts, as it was amended in 2026.</span></li>
-                </ul>
-            </div>
 `,
 'conformite': `
             <h4><span class="fr">Cours Détaillé : Cybersécurité &amp; Conformité</span><span class="en">Detailed Course: Cybersecurity &amp; Compliance</span></h4>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Directive NIS2</span><span class="en">1. NIS2 Directive</span></h5>
+                <p><span class="fr">NIS2 est une directive européenne : chaque État la transpose. Elle impose des mesures de cybersécurité aux entités « essentielles » et « importantes » de 18 secteurs. En France, la loi a été promulguée le 23 décembre 2026 ; les décrets précisent l'application.</span><span class="en">NIS2 is an EU directive that each state transposes. It imposes cybersecurity measures on “essential” and “important” entities in 18 sectors. In France, the law was enacted on 23 December 2026; decrees set out how it applies.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Notifier :</strong> alerte précoce sous 24 h, notification sous 72 h, rapport final sous un mois après la notification.</span><span class="en"><strong>Report:</strong> early warning within 24h, notification within 72h, final report within one month of the notification.</span></li>
+                    <li><span class="fr"><strong>Responsabilité :</strong> la direction approuve et supervise les mesures ; la sécurité des fournisseurs en fait partie.</span><span class="en"><strong>Accountability:</strong> management approves and oversees the measures; supplier security is part of them.</span></li>
+                    <li><span class="fr"><strong>Sanctions :</strong> des plafonds d'au moins 10 M€ ou 2 % du chiffre d'affaires mondial (entités essentielles), 7 M€ ou 1,4 % (importantes).</span><span class="en"><strong>Penalties:</strong> maximums of at least €10M or 2% of worldwide turnover (essential entities), €7M or 1.4% (important ones).</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Au cadrage d'un projet d'infrastructure, on vérifie si l'organisation est concernée et on ajoute les clauses de notification aux contrats des fournisseurs.</span><span class="en"><strong>In a project:</strong> When scoping an infrastructure project, check whether the organisation is in scope and add notification clauses to supplier contracts.</span></p>
+            </div>
 
             <div class="schema-box">
                 <svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Délais de notification des incidents NIS2, DORA et RGPD" data-fr-aria-label="Délais de notification des incidents NIS2, DORA et RGPD" data-en-aria-label="NIS2, DORA and GDPR incident reporting deadlines">
@@ -216,23 +281,48 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Délais de notification à connaître — NIS2, DORA et RGPD</span><span class="en">Diagram: Reporting deadlines to know — NIS2, DORA and GDPR</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : NIS2 et DORA</span><span class="en">Chapter 1: NIS2 and DORA</span></h5>
-                <p><span class="fr"><strong>NIS2</strong> est une directive : chaque État la transpose. <strong>DORA</strong> est un règlement, directement applicable au secteur financier, qui prime sur NIS2 pour les sujets qu'il couvre.</span><span class="en"><strong>NIS2</strong> is a directive: each Member State transposes it. <strong>DORA</strong> is a regulation, directly applicable to the financial sector, and takes precedence over NIS2 on the matters it covers.</span></p>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Règlement DORA</span><span class="en">2. DORA Regulation</span></h5>
+                <p><span class="fr">DORA est un règlement, directement applicable au secteur financier depuis le 17 janvier 2025. Il vise la résilience opérationnelle numérique et prime sur NIS2 pour les sujets qu'il couvre. Il ne faut pas le confondre avec les métriques DORA du DevOps.</span><span class="en">DORA is a regulation, directly applicable to the financial sector since 17 January 2025. It targets digital operational resilience and prevails over NIS2 on the matters it covers. Do not confuse it with the DevOps DORA metrics.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Responsabilité de la direction :</strong> elle approuve et supervise les mesures de sécurité.</span><span class="en"><strong>Management accountability:</strong> leadership approves and oversees the security measures.</span></li>
-                    <li><span class="fr"><strong>Sanctions NIS2 :</strong> des plafonds d'au moins 10 M€ ou 2 % du chiffre d'affaires mondial (entités essentielles), 7 M€ ou 1,4 % (entités importantes).</span><span class="en"><strong>NIS2 fines:</strong> maximum fines of at least €10M or 2% of worldwide turnover (essential entities), €7M or 1.4% (important entities).</span></li>
-                    <li><span class="fr"><strong>Chaîne d'approvisionnement :</strong> la sécurité des fournisseurs en fait partie.</span><span class="en"><strong>Supply chain:</strong> supplier security is part of the scope.</span></li>
+                    <li><span class="fr"><strong>Gérer les risques et les incidents :</strong> gouvernance des risques TIC, classification et déclaration des incidents majeurs.</span><span class="en"><strong>Manage risks and incidents:</strong> ICT risk governance, classification and reporting of major incidents.</span></li>
+                    <li><span class="fr"><strong>Tester :</strong> tests de résilience réguliers, et tests d'intrusion avancés (TLPT) pour les entités désignées.</span><span class="en"><strong>Test:</strong> regular resilience testing, plus threat-led penetration testing (TLPT) for designated entities.</span></li>
+                    <li><span class="fr"><strong>Prestataires TIC :</strong> registre des contrats, clauses obligatoires, stratégie de sortie ; le partage d'informations sur les menaces est encouragé.</span><span class="en"><strong>ICT providers:</strong> register of contracts, mandatory clauses, exit strategy; sharing threat information is encouraged.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Une banque migre vers un service cloud : le projet prévoit l'inscription au registre, le droit d'audit et un plan de sortie testé.</span><span class="en"><strong>In a project:</strong> A bank moves to a cloud service: the project plans the register entry, audit rights and a tested exit plan.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : ISO 27001 et analyse de risques</span><span class="en">Chapter 2: ISO 27001 and risk analysis</span></h5>
-                <p><span class="fr">L'<strong>ISO 27001</strong> certifie un système de management de la sécurité, pas un produit. <strong>EBIOS RM</strong> aide à identifier les scénarios de risque et à justifier les mesures retenues.</span><span class="en"><strong>ISO 27001</strong> certifies a security management system, not a product. <strong>EBIOS RM</strong> helps identify risk scenarios and justify the chosen controls.</span></p>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. RGPD &amp; Projets IT</span><span class="en">3. GDPR in IT Projects</span></h5>
+                <p><span class="fr">Le RGPD encadre tout traitement de données personnelles. Dans un projet IT, il se prépare au cadrage (protection dès la conception), pas au moment de la recette.</span><span class="en">The GDPR governs any processing of personal data. In an IT project it is prepared at scoping (privacy by design), not at acceptance testing.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Déclaration d'applicabilité :</strong> justifie les mesures retenues ou écartées.</span><span class="en"><strong>Statement of Applicability:</strong> justifies the controls included or excluded.</span></li>
-                    <li><span class="fr"><strong>Amélioration continue :</strong> audits internes, revue de direction, cycle PDCA.</span><span class="en"><strong>Continual improvement:</strong> internal audits, management review, PDCA cycle.</span></li>
+                    <li><span class="fr"><strong>Minimiser :</strong> une finalité claire, seulement les données nécessaires, une durée de conservation définie, et une inscription au registre des traitements.</span><span class="en"><strong>Minimise:</strong> a clear purpose, only the necessary data, a set retention period and an entry in the record of processing.</span></li>
+                    <li><span class="fr"><strong>AIPD :</strong> une analyse d'impact est requise quand le traitement présente un risque élevé pour les personnes ; le DPO est consulté.</span><span class="en"><strong>DPIA:</strong> an impact assessment is required when processing poses a high risk to individuals; the DPO is consulted.</span></li>
+                    <li><span class="fr"><strong>Violation :</strong> notification à la CNIL sous 72 h sauf risque improbable ; information des personnes si le risque est élevé.</span><span class="en"><strong>Breach:</strong> notify the CNIL within 72h unless risk is unlikely; inform individuals if the risk is high.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Pour une solution qui journalise l'activité des utilisateurs : quels champs, combien de temps, qui y accède, et quel contrat de sous-traitance avec l'éditeur ?</span><span class="en"><strong>In a project:</strong> For a tool that logs user activity: which fields, for how long, who has access, and what processor agreement with the vendor?</span></p>
+            </div>
+
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. ISO/IEC 27001</span><span class="en">4. ISO/IEC 27001</span></h5>
+                <p><span class="fr">L'ISO/IEC 27001 certifie un système de management de la sécurité de l'information, pas un produit. L'organisation analyse ses risques, choisit ses mesures et s'améliore en continu.</span><span class="en">ISO/IEC 27001 certifies an information security management system, not a product. The organisation analyses its risks, selects controls and improves continuously.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>93 mesures en annexe A (version 2022) :</strong> 37 organisationnelles, 8 liées aux personnes, 14 physiques et 34 technologiques.</span><span class="en"><strong>93 controls in Annex A (2022 version):</strong> 37 organisational, 8 people, 14 physical and 34 technological.</span></li>
+                    <li><span class="fr"><strong>Déclaration d'applicabilité :</strong> elle justifie les mesures retenues ou écartées.</span><span class="en"><strong>Statement of Applicability:</strong> it justifies which controls are kept or excluded.</span></li>
+                    <li><span class="fr"><strong>Amélioration continue :</strong> audits internes, revue de direction et cycle PDCA.</span><span class="en"><strong>Continual improvement:</strong> internal audits, management review and the PDCA cycle.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un projet qui ajoute un serveur d'administration montre quelles mesures s'appliquent (accès privilégiés, journalisation, sauvegarde) et en garde la preuve.</span><span class="en"><strong>In a project:</strong> A project adding an admin server shows which controls apply (privileged access, logging, backup) and keeps the evidence.</span></p>
+            </div>
+
+            <div class="chapter" data-card="4">
+                <h5><span class="fr">5. EBIOS Risk Manager</span><span class="en">5. EBIOS Risk Manager</span></h5>
+                <p><span class="fr">EBIOS Risk Manager est la méthode d'analyse de risques de l'ANSSI. Elle part des enjeux métiers et construit des scénarios d'attaque, en cinq ateliers, jusqu'au plan de traitement.</span><span class="en">EBIOS Risk Manager is the risk analysis method of ANSSI, the French cybersecurity agency. It starts from business stakes and builds attack scenarios, in five workshops, up to the treatment plan.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Ateliers 1 et 2 :</strong> cadrage et socle de sécurité, puis sources de risque et leurs objectifs.</span><span class="en"><strong>Workshops 1 and 2:</strong> scope and security baseline, then risk sources and their objectives.</span></li>
+                    <li><span class="fr"><strong>Ateliers 3 et 4 :</strong> scénarios stratégiques (écosystème, tiers), puis scénarios opérationnels (modes d'attaque).</span><span class="en"><strong>Workshops 3 and 4:</strong> strategic scenarios (ecosystem, third parties), then operational scenarios (attack methods).</span></li>
+                    <li><span class="fr"><strong>Atelier 5 :</strong> traitement du risque, risques résiduels acceptés et réévaluation périodique.</span><span class="en"><strong>Workshop 5:</strong> risk treatment, accepted residual risks and periodic reassessment.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Scénario : un rançongiciel entre par le compte d'un prestataire. Mesures : MFA, accès temporaires, sauvegardes isolées et restauration testée.</span><span class="en"><strong>In a project:</strong> Scenario: ransomware gets in through a contractor account. Measures: MFA, temporary access, isolated backups and tested restores.</span></p>
             </div>
 
             <div class="schema-box">
@@ -264,19 +354,31 @@ window.COURSES = {
                 </svg>
                 <div class="schema-caption"><span class="fr">Schéma : Les 5 ateliers EBIOS RM, une démarche itérative</span><span class="en">Diagram: The 5 EBIOS RM workshops, an iterative approach</span></div>
             </div>
-
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Intégrer la conformité au projet</span><span class="en">Chapter 3: Building compliance into the project</span></h5>
-                <p><span class="fr">La sécurité et la protection des données sont des <strong>exigences du cahier des charges</strong>, avec un jalon de validation avant la mise en production.</span><span class="en">Security and data protection are <strong>requirements in the specifications</strong>, with a sign-off milestone before go-live.</span></p>
-                <ul>
-                    <li><span class="fr"><strong>Cadrage :</strong> classifier les données, consulter RSSI et DPO.</span><span class="en"><strong>Scoping:</strong> classify data, consult the CISO and DPO.</span></li>
-                    <li><span class="fr"><strong>Achats :</strong> clauses d'audit, de notification et de réversibilité.</span><span class="en"><strong>Procurement:</strong> audit, notification and exit clauses.</span></li>
-                    <li><span class="fr"><strong>Recette :</strong> tests de sécurité et restauration vérifiée.</span><span class="en"><strong>Acceptance:</strong> security testing and a verified restore.</span></li>
-                </ul>
-            </div>
 `,
 'workplace': `
             <h4><span class="fr">Cours Détaillé : Poste de Travail &amp; M365</span><span class="en">Detailed Course: Workplace &amp; M365</span></h4>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. Microsoft Intune</span><span class="en">1. Microsoft Intune</span></h5>
+                <p><span class="fr">Intune est le service Microsoft qui administre postes et mobiles depuis le cloud. Il remplace l'image préparée à la main par des politiques appliquées en continu.</span><span class="en">Intune is Microsoft's cloud service for managing computers and mobile devices. It replaces hand-built images with continuously applied policies.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>MDM ou MAM :</strong> le MDM enrôle, configure et peut effacer l'appareil ; le MAM protège seulement les données des applications pro (appareil personnel, BYOD).</span><span class="en"><strong>MDM or MAM:</strong> MDM enrols, configures and can wipe the device; MAM only protects work app data (personal devices, BYOD).</span></li>
+                    <li><span class="fr"><strong>Conformité :</strong> chiffrement, version d'OS, code de verrouillage. Un appareil non conforme peut perdre l'accès aux données.</span><span class="en"><strong>Compliance:</strong> encryption, OS version, lock code. A non-compliant device can lose access to data.</span></li>
+                    <li><span class="fr"><strong>Anneaux de déploiement :</strong> pilote, puis vagues de plus en plus larges pour les applications et les mises à jour.</span><span class="en"><strong>Deployment rings:</strong> pilot, then increasingly large waves for apps and updates.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Le support standard de Windows 10 a pris fin le 14 octobre 2025 : la politique de conformité aide à repérer les postes restant à migrer.</span><span class="en"><strong>In a project:</strong> Standard support for Windows 10 ended on 14 October 2025: the compliance policy helps spot the devices still to migrate.</span></p>
+            </div>
+
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Windows Autopilot</span><span class="en">2. Windows Autopilot</span></h5>
+                <p><span class="fr">Autopilot prépare un poste neuf sans reconstruire d'image : le matériel peut aller directement du fournisseur à l'utilisateur, qui le configure en se connectant.</span><span class="en">Autopilot sets up a new computer without building an image: hardware can go straight from the supplier to the user, who sets it up by signing in.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Inscrire :</strong> l'appareil est rattaché à l'organisation avant sa livraison, souvent par le fournisseur.</span><span class="en"><strong>Register:</strong> the device is tied to the organisation before delivery, often by the supplier.</span></li>
+                    <li><span class="fr"><strong>Configurer :</strong> à la première connexion, Intune applique politiques et applications.</span><span class="en"><strong>Configure:</strong> at first sign-in, Intune applies policies and apps.</span></li>
+                    <li><span class="fr"><strong>Réemployer :</strong> une réinitialisation prépare le poste pour un autre utilisateur.</span><span class="en"><strong>Reuse:</strong> a reset prepares the computer for another user.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Tester chaque profil (bureautique, développeur, nomade) sur un pilote, y compris depuis une connexion domestique.</span><span class="en"><strong>In a project:</strong> Test each profile (office, developer, mobile) on a pilot, including from a home connection.</span></p>
+            </div>
 
             <div class="schema-box">
                 <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parcours d'un poste avec Autopilot et Intune" data-fr-aria-label="Parcours d'un poste avec Autopilot et Intune" data-en-aria-label="Device journey with Autopilot and Intune">
@@ -307,22 +409,26 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Du fournisseur à l'utilisateur sans image à préparer</span><span class="en">Diagram: From supplier to user with no image to prepare</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Gérer le poste depuis le cloud</span><span class="en">Chapter 1: Managing devices from the cloud</span></h5>
-                <p><span class="fr">La gestion moderne remplace l'image préparée à la main par des <strong>politiques</strong> appliquées en continu. Un appareil non conforme peut perdre l'accès aux données.</span><span class="en">Modern management replaces hand-built images with <strong>policies</strong> applied continuously. A non-compliant device can lose access to data.</span></p>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Windows Hello for Business</span><span class="en">3. Windows Hello for Business</span></h5>
+                <p><span class="fr">Windows Hello for Business remplace le mot de passe par une clé liée à l'appareil, déverrouillée par un visage, une empreinte ou un code PIN.</span><span class="en">Windows Hello for Business replaces the password with a key tied to the device, unlocked by face, fingerprint or PIN.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Anneaux de déploiement :</strong> pilote, puis vagues de plus en plus larges.</span><span class="en"><strong>Deployment rings:</strong> a pilot, then progressively larger waves.</span></li>
-                    <li><span class="fr"><strong>Windows 10 :</strong> le support standard a pris fin le 14 octobre 2025.</span><span class="en"><strong>Windows 10:</strong> standard support ended on 14 October 2025.</span></li>
+                    <li><span class="fr"><strong>Clé asymétrique :</strong> la clé privée reste protégée sur le poste (puce TPM) ; le serveur ne connaît que la clé publique.</span><span class="en"><strong>Asymmetric key:</strong> the private key stays protected on the device (TPM chip); the server only knows the public key.</span></li>
+                    <li><span class="fr"><strong>Anti-hameçonnage :</strong> le PIN et la biométrie ne circulent pas sur le réseau : il n'y a aucun secret à saisir sur un faux site.</span><span class="en"><strong>Phishing-resistant:</strong> PIN and biometrics never travel over the network: there is no secret to type into a fake site.</span></li>
+                    <li><span class="fr"><strong>Déployer :</strong> pilote puis vagues, avec un moyen de secours (clé FIDO2, passe d'accès temporaire) et un support préparé.</span><span class="en"><strong>Roll out:</strong> pilot then waves, with a fallback (FIDO2 key, Temporary Access Pass) and a prepared service desk.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Avant une vague : vérifier la présence du TPM, traiter à part les postes partagés et expliquer que le PIN ne vaut que sur cet appareil.</span><span class="en"><strong>In a project:</strong> Before a wave: check the TPM is present, handle shared workstations separately and explain that the PIN only works on that device.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Identité et accès</span><span class="en">Chapter 2: Identity and access</span></h5>
-                <p><span class="fr">L'identité est le nouveau périmètre. <strong>Entra ID</strong> combine authentification forte et <strong>accès conditionnel</strong> pour adapter le contrôle au risque.</span><span class="en">Identity is the new perimeter. <strong>Entra ID</strong> combines strong authentication and <strong>Conditional Access</strong> to match control to risk.</span></p>
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. Accès Conditionnel</span><span class="en">4. Conditional Access</span></h5>
+                <p><span class="fr">L'accès conditionnel de Microsoft Entra ID applique une règle « si ces conditions, alors ces contrôles » à chaque connexion. L'identité devient le périmètre de sécurité.</span><span class="en">Conditional Access in Microsoft Entra ID applies an “if these conditions, then these controls” rule at each sign-in. Identity becomes the security perimeter.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Privilèges :</strong> comptes d'administration séparés et temporaires.</span><span class="en"><strong>Privileges:</strong> separate, time-limited admin accounts.</span></li>
-                    <li><span class="fr"><strong>Licences :</strong> vérifier le niveau requis avant de concevoir la cible.</span><span class="en"><strong>Licensing:</strong> check the required tier before designing the target.</span></li>
+                    <li><span class="fr"><strong>Signaux et décision :</strong> utilisateur, application, appareil, lieu et risque ; on autorise, on exige le MFA ou un appareil conforme, ou on bloque.</span><span class="en"><strong>Signals and decision:</strong> user, app, device, location and risk; allow, require MFA or a compliant device, or block.</span></li>
+                    <li><span class="fr"><strong>Prudence :</strong> tester en mode « rapport seul » et garder des comptes d'urgence surveillés.</span><span class="en"><strong>Caution:</strong> test in report-only mode and keep monitored emergency accounts.</span></li>
+                    <li><span class="fr"><strong>Privilèges et licences :</strong> comptes d'administration séparés et temporaires ; vérifier le niveau de licence avant de concevoir la cible.</span><span class="en"><strong>Privileges and licences:</strong> separate, temporary admin accounts; check the licence level before designing the target.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Messagerie depuis un appareil non géré : accès web avec MFA, sans téléchargement des pièces jointes.</span><span class="en"><strong>In a project:</strong> Email from an unmanaged device: web access with MFA, without downloading attachments.</span></p>
             </div>
 
             <div class="schema-box">
@@ -357,63 +463,51 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Accès conditionnel — signaux, décision, contrôle</span><span class="en">Diagram: Conditional Access — signals, decision, enforcement</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Réussir une migration</span><span class="en">Chapter 3: Running a successful migration</span></h5>
-                <p><span class="fr">Une migration se joue sur la <strong>préparation</strong> et l'<strong>accompagnement</strong> autant que sur la technique : inventaire, pilote, vagues, support renforcé après chaque bascule.</span><span class="en">A migration succeeds through <strong>preparation</strong> and <strong>user support</strong> as much as technology: inventory, pilot, waves, reinforced support after each cutover.</span></p>
+            <div class="chapter" data-card="4">
+                <h5><span class="fr">5. Migration vers Exchange Online</span><span class="en">5. Migrating to Exchange Online</span></h5>
+                <p><span class="fr">Migrer vers Exchange Online, c'est déplacer les boîtes aux lettres et les flux de messagerie vers Microsoft 365. La méthode dépend du volume, de la source et du besoin de coexistence.</span><span class="en">Migrating to Exchange Online means moving mailboxes and mail flow to Microsoft 365. The method depends on volume, source and the need for coexistence.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Critères de passage :</strong> fixés avant chaque vague.</span><span class="en"><strong>Go criteria:</strong> set before each wave.</span></li>
-                    <li><span class="fr"><strong>Communiquer :</strong> ce qui change, quand, et qui appeler.</span><span class="en"><strong>Communicate:</strong> what changes, when, and whom to call.</span></li>
+                    <li><span class="fr"><strong>Cutover :</strong> tout en une fois, pour les petits périmètres (2 000 boîtes au maximum, bien moins en pratique).</span><span class="en"><strong>Cutover:</strong> everything at once, for small environments (2,000 mailboxes at most, far fewer in practice).</span></li>
+                    <li><span class="fr"><strong>Hybride ou IMAP :</strong> l'hybride permet la coexistence et le déplacement par vagues ; l'IMAP sert pour une messagerie non Exchange et ne reprend que les courriels.</span><span class="en"><strong>Hybrid or IMAP:</strong> hybrid allows coexistence and moves in waves; IMAP suits non-Exchange mail and only transfers emails.</span></li>
+                    <li><span class="fr"><strong>Préparer :</strong> annuaire, DNS, flux SMTP des applications et des copieurs (authentification à adapter), communication et critères de passage de chaque vague.</span><span class="en"><strong>Prepare:</strong> directory, DNS, SMTP flows from apps and copiers (authentication to adapt), communication and entry criteria for each wave.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Après chaque bascule, support renforcé, et un message simple : ce qui change, quand, et qui appeler.</span><span class="en"><strong>In a project:</strong> After each switch, reinforced support and a simple message: what changes, when, and who to call.</span></p>
             </div>
 `,
 'finops': `
             <h4><span class="fr">Cours Détaillé : FinOps &amp; Achats IT</span><span class="en">Detailed Course: FinOps &amp; IT Procurement</span></h4>
 
-            <div class="schema-box">
-                <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cycle FinOps et responsabilités" data-fr-aria-label="Cycle FinOps et responsabilités" data-en-aria-label="FinOps cycle and responsibilities">
-                    <defs><marker id="ar-finloop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"></path></marker></defs>
-                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle"><tspan class="fr">LE CYCLE FINOPS EN CONTINU</tspan><tspan class="en">THE CONTINUOUS FINOPS CYCLE</tspan></text>
-                    <rect x="20" y="45" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"></rect>
-                    <text x="102.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle"><tspan class="fr">1. Informer</tspan><tspan class="en">1. Inform</tspan></text>
-                    <text x="102.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Tags et répartition</tspan><tspan class="en">Tags and allocation</tspan></text>
-                    <line x1="189" y1="85" x2="213" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-finloop)"></line>
-                    <rect x="218" y="45" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"></rect>
-                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle"><tspan class="fr">2. Optimiser</tspan><tspan class="en">2. Optimize</tspan></text>
-                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Usage puis tarif</tspan><tspan class="en">Usage, then rate</tspan></text>
-                    <line x1="387" y1="85" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-finloop)"></line>
-                    <rect x="416" y="45" width="165" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"></rect>
-                    <text x="498.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle"><tspan class="fr">3. Opérer</tspan><tspan class="en">3. Operate</tspan></text>
-                    <text x="498.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Suivi et règles</tspan><tspan class="en">Tracking and policies</tspan></text>
-                    <rect x="20" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"></rect>
-                    <text x="102.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Finance</text>
-                    <text x="102.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Budget et prévision</tspan><tspan class="en">Budget and forecast</tspan></text>
-                    <rect x="218" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"></rect>
-                    <text x="300.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle"><tspan class="fr">Technique</tspan><tspan class="en">Engineering</tspan></text>
-                    <text x="300.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Architecture, usage</text>
-                    <rect x="416" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"></rect>
-                    <text x="498.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle"><tspan class="fr">Métier</tspan><tspan class="en">Business</tspan></text>
-                    <text x="498.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Valeur et priorités</tspan><tspan class="en">Value and priorities</tspan></text>
-                    <text x="300" y="272" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle"><tspan class="fr">Objectif : la valeur obtenue pour chaque euro, pas seulement la baisse des coûts</tspan><tspan class="en">Goal: value for every euro spent, not just lower costs</tspan></text>
-                </svg>
-                <div class="schema-caption"><span class="fr">Schéma : Le cycle FinOps, une responsabilité partagée</span><span class="en">Diagram: The FinOps cycle, a shared responsibility</span></div>
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. CAPEX &amp; OPEX</span><span class="en">1. CAPEX &amp; OPEX</span></h5>
+                <p><span class="fr">Le CAPEX est une dépense d'investissement, amortie sur plusieurs années ; l'OPEX est une charge de fonctionnement de l'exercice. La distinction pèse sur le budget et sur la façon de décider.</span><span class="en">CAPEX is investment spending, depreciated over several years; OPEX is an operating expense of the current year. The distinction affects the budget and how decisions are made.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>CAPEX :</strong> serveurs ou équipements réseau achetés, amortis souvent sur 3 à 5 ans.</span><span class="en"><strong>CAPEX:</strong> purchased servers or network equipment, often depreciated over 3 to 5 years.</span></li>
+                    <li><span class="fr"><strong>OPEX :</strong> abonnements et cloud à l'usage, variables d'un mois à l'autre et à suivre de près.</span><span class="en"><strong>OPEX:</strong> subscriptions and pay-as-you-go cloud, varying month to month and to be watched closely.</span></li>
+                    <li><span class="fr"><strong>Valider :</strong> le traitement comptable se confirme avec la finance avant de construire le budget.</span><span class="en"><strong>Confirm:</strong> check the accounting treatment with finance before building the budget.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Remplacer des serveurs achetés par du cloud déplace la dépense du CAPEX vers l'OPEX : le budget annuel de fonctionnement doit suivre.</span><span class="en"><strong>In a project:</strong> Replacing purchased servers with cloud moves spending from CAPEX to OPEX: the yearly operating budget has to follow.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Rendre les coûts visibles</span><span class="en">Chapter 1: Making costs visible</span></h5>
-                <p><span class="fr">Sans <strong>affectation</strong> des coûts, personne n'agit. Des étiquettes (tags) par application, environnement et responsable permettent le <em>showback</em> puis le <em>chargeback</em>.</span><span class="en">Without cost <strong>allocation</strong>, nobody acts. Tags by application, environment and owner enable <em>showback</em> and then <em>chargeback</em>.</span></p>
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Coût Total de Possession</span><span class="en">2. Total Cost of Ownership</span></h5>
+                <p><span class="fr">Le coût total de possession (TCO) additionne tout ce que coûte une solution sur sa durée de vie. Le moins cher à l'achat n'est pas toujours le moins cher à l'usage.</span><span class="en">Total cost of ownership (TCO) adds up everything a solution costs over its life. The cheapest to buy is not always the cheapest to run.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Unité de coût :</strong> par utilisateur ou par transaction, pour suivre la valeur.</span><span class="en"><strong>Unit cost:</strong> per user or per transaction, to track value.</span></li>
-                    <li><span class="fr"><strong>Alertes :</strong> budgets et détection des dérives.</span><span class="en"><strong>Alerts:</strong> budgets and anomaly detection.</span></li>
+                    <li><span class="fr"><strong>Acquisition et exploitation :</strong> matériel, licences, intégration, puis support, maintenance, énergie et temps des équipes.</span><span class="en"><strong>Acquisition and operation:</strong> hardware, licences, integration, then support, maintenance, energy and staff time.</span></li>
+                    <li><span class="fr"><strong>Transition :</strong> migration, formation et période de double fonctionnement (double run).</span><span class="en"><strong>Transition:</strong> migration, training and a parallel running period.</span></li>
+                    <li><span class="fr"><strong>Sortie :</strong> réversibilité et décommissionnement, à chiffrer dès le départ.</span><span class="en"><strong>Exit:</strong> reversibility and decommissioning, costed from the start.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Comparer deux offres sur cinq ans avec les mêmes hypothèses de volume, et montrer ce qui change si le volume double.</span><span class="en"><strong>In a project:</strong> Compare two offers over five years with the same volume assumptions, and show what changes if volume doubles.</span></p>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Acheter et contractualiser</span><span class="en">Chapter 2: Buying and contracting</span></h5>
-                <p><span class="fr">Un achat réussi part d'un <strong>besoin écrit</strong> et de critères pondérés avant la réception des offres, avec les achats et le juridique.</span><span class="en">A successful purchase starts from a <strong>written need</strong> and criteria weighted before bids arrive, together with procurement and legal.</span></p>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Appels d'Offres</span><span class="en">3. Tendering</span></h5>
+                <p><span class="fr">Une consultation structure l'achat à partir d'un besoin écrit. On choisit sa forme selon la maturité du besoin, avec les achats et le juridique.</span><span class="en">A tender structures a purchase from a written requirement. Its form depends on how mature the need is, and it is run with procurement and legal.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Comparer en TCO</strong> sur plusieurs années, pas au prix d'appel.</span><span class="en"><strong>Compare TCO</strong> over several years, not the introductory price.</span></li>
-                    <li><span class="fr"><strong>Data Act européen :</strong> il facilite le changement de fournisseur cloud ; les frais de changement sont interdits à partir du 12 janvier 2027.</span><span class="en"><strong>EU Data Act:</strong> it makes switching cloud providers easier; switching charges are banned from 12 January 2027.</span></li>
+                    <li><span class="fr"><strong>RFI :</strong> explorer le marché et les solutions possibles.</span><span class="en"><strong>RFI:</strong> explore the market and possible solutions.</span></li>
+                    <li><span class="fr"><strong>RFP et RFQ :</strong> la RFP demande une solution à un besoin décrit ; la RFQ demande un prix sur un besoin figé.</span><span class="en"><strong>RFP and RFQ:</strong> an RFP asks for a solution to a described need; an RFQ asks for a price on a fixed need.</span></li>
+                    <li><span class="fr"><strong>Noter équitablement :</strong> grille et pondération fixées avant la réception des offres.</span><span class="en"><strong>Score fairly:</strong> criteria and weighting set before offers are received.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Pour une solution de supervision : RFI auprès du marché, puis RFP à une liste courte avec une démonstration sur vos propres cas.</span><span class="en"><strong>In a project:</strong> For a monitoring tool: an RFI to the market, then an RFP to a shortlist with a demo on your own cases.</span></p>
             </div>
 
             <div class="schema-box">
@@ -445,17 +539,81 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Du besoin à la réversibilité, le cycle d'un achat IT</span><span class="en">Diagram: From need to exit, the lifecycle of an IT purchase</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Piloter le budget du projet</span><span class="en">Chapter 3: Steering the project budget</span></h5>
-                <p><span class="fr">Suivre ensemble le <strong>budget</strong>, l'<strong>engagé</strong>, le <strong>réalisé</strong> et le <strong>reste à faire</strong> évite de découvrir un dépassement à la fin.</span><span class="en">Tracking <strong>budget</strong>, <strong>committed</strong>, <strong>actuals</strong> and <strong>estimate to complete</strong> together avoids discovering an overrun at the end.</span></p>
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. Contrats &amp; SLA</span><span class="en">4. Contracts &amp; SLAs</span></h5>
+                <p><span class="fr">Un contrat fixe ce qui est attendu et ce qui se passe quand cela va mal. Le SLA en est la partie mesurable.</span><span class="en">A contract sets what is expected and what happens when things go wrong. The SLA is its measurable part.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Provision :</strong> une réserve pour les risques identifiés.</span><span class="en"><strong>Contingency:</strong> a reserve for identified risks.</span></li>
-                    <li><span class="fr"><strong>Arbitrer tôt</strong> tout écart avec le sponsor.</span><span class="en"><strong>Settle any variance early</strong> with the sponsor.</span></li>
+                    <li><span class="fr"><strong>Niveaux de service :</strong> des indicateurs, leur mode de mesure et des pénalités.</span><span class="en"><strong>Service levels:</strong> indicators, how they are measured and penalties.</span></li>
+                    <li><span class="fr"><strong>Sécurité et données :</strong> notification d'incident, droit d'audit, localisation, propriété et restitution des données.</span><span class="en"><strong>Security and data:</strong> incident notification, audit rights, data location, ownership and return.</span></li>
+                    <li><span class="fr"><strong>Réversibilité :</strong> délais, formats et assistance. Le Data Act européen facilite le changement de fournisseur cloud, sans frais de changement à partir du 12 janvier 2027.</span><span class="en"><strong>Reversibility:</strong> timelines, formats and assistance. The EU Data Act makes switching cloud providers easier, with no switching charges from 12 January 2027.</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> « Disponibilité de 99,9 % » ne veut rien dire sans préciser la période, le point de mesure et les maintenances exclues.</span><span class="en"><strong>In a project:</strong> “99.9% availability” means nothing without the period, the measurement point and the excluded maintenance.</span></p>
+            </div>
+
+            <div class="chapter" data-card="4">
+                <h5><span class="fr">5. Optimiser la Facture Cloud</span><span class="en">5. Cutting the Cloud Bill</span></h5>
+                <p><span class="fr">Une facture cloud se réduit d'abord en agissant sur l'usage, ensuite sur le tarif. Cela suppose de savoir qui consomme quoi.</span><span class="en">A cloud bill is reduced first by acting on usage, then on price. That requires knowing who consumes what.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Rendre visible :</strong> des étiquettes (tags) par application, environnement et responsable, puis showback ou chargeback, budgets et alertes de dérive.</span><span class="en"><strong>Make it visible:</strong> tags by application, environment and owner, then showback or chargeback, budgets and drift alerts.</span></li>
+                    <li><span class="fr"><strong>Agir sur l'usage :</strong> supprimer les ressources orphelines, arrêter le hors production la nuit et le week-end, dimensionner selon l'usage réel.</span><span class="en"><strong>Act on usage:</strong> delete orphaned resources, stop non-production at night and weekends, size to actual use.</span></li>
+                    <li><span class="fr"><strong>Puis sur le tarif :</strong> réservations ou engagements sur les charges stables, et suivi du budget, de l'engagé, du réalisé et du reste à faire.</span><span class="en"><strong>Then on price:</strong> reservations or commitments for stable loads, and tracking of budget, committed, spent and remaining cost.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Arrêter un environnement de recette en dehors de 12 heures par jour ouvré réduit ses heures de calcul d'environ 64 %.</span><span class="en"><strong>In a project:</strong> Running a test environment only 12 hours per working day cuts its compute hours by about 64%.</span></p>
+            </div>
+
+            <div class="schema-box">
+                <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cycle FinOps et responsabilités" data-fr-aria-label="Cycle FinOps et responsabilités" data-en-aria-label="FinOps cycle and responsibilities">
+                    <defs><marker id="ar-finloop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0ea5e9"></path></marker></defs>
+                    <text x="300" y="22" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0ea5e9" text-anchor="middle"><tspan class="fr">LE CYCLE FINOPS EN CONTINU</tspan><tspan class="en">THE CONTINUOUS FINOPS CYCLE</tspan></text>
+                    <rect x="20" y="45" width="165" height="80" rx="10" fill="rgba(59,130,246,0.13)" stroke="#3b82f6" stroke-width="2"></rect>
+                    <text x="102.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#3b82f6" text-anchor="middle"><tspan class="fr">1. Informer</tspan><tspan class="en">1. Inform</tspan></text>
+                    <text x="102.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Tags et répartition</tspan><tspan class="en">Tags and allocation</tspan></text>
+                    <line x1="189" y1="85" x2="213" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-finloop)"></line>
+                    <rect x="218" y="45" width="165" height="80" rx="10" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="2"></rect>
+                    <text x="300.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#f59e0b" text-anchor="middle"><tspan class="fr">2. Optimiser</tspan><tspan class="en">2. Optimize</tspan></text>
+                    <text x="300.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Usage puis tarif</tspan><tspan class="en">Usage, then rate</tspan></text>
+                    <line x1="387" y1="85" x2="411" y2="85" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#ar-finloop)"></line>
+                    <rect x="416" y="45" width="165" height="80" rx="10" fill="rgba(34,197,94,0.13)" stroke="#22c55e" stroke-width="2"></rect>
+                    <text x="498.5" y="81.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#22c55e" text-anchor="middle"><tspan class="fr">3. Opérer</tspan><tspan class="en">3. Operate</tspan></text>
+                    <text x="498.5" y="100.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Suivi et règles</tspan><tspan class="en">Tracking and policies</tspan></text>
+                    <rect x="20" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"></rect>
+                    <text x="102.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle">Finance</text>
+                    <text x="102.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Budget et prévision</tspan><tspan class="en">Budget and forecast</tspan></text>
+                    <rect x="218" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"></rect>
+                    <text x="300.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle"><tspan class="fr">Technique</tspan><tspan class="en">Engineering</tspan></text>
+                    <text x="300.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle">Architecture, usage</text>
+                    <rect x="416" y="150" width="165" height="80" rx="10" fill="rgba(168,85,247,0.13)" stroke="#a855f7" stroke-width="2"></rect>
+                    <text x="498.5" y="186.5" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" fill="#a855f7" text-anchor="middle"><tspan class="fr">Métier</tspan><tspan class="en">Business</tspan></text>
+                    <text x="498.5" y="205.5" font-family="Inter, sans-serif" font-size="11.5" font-weight="500" fill="currentColor" text-anchor="middle"><tspan class="fr">Valeur et priorités</tspan><tspan class="en">Value and priorities</tspan></text>
+                    <text x="300" y="272" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle"><tspan class="fr">Objectif : la valeur obtenue pour chaque euro, pas seulement la baisse des coûts</tspan><tspan class="en">Goal: value for every euro spent, not just lower costs</tspan></text>
+                </svg>
+                <div class="schema-caption"><span class="fr">Schéma : Le cycle FinOps, une responsabilité partagée</span><span class="en">Diagram: The FinOps cycle, a shared responsibility</span></div>
             </div>
 `,
 'sre': `
             <h4><span class="fr">Cours Détaillé : SRE &amp; Observabilité</span><span class="en">Detailed Course: SRE &amp; Observability</span></h4>
+
+            <div class="chapter" data-card="0">
+                <h5><span class="fr">1. SLI, SLO &amp; SLA</span><span class="en">1. SLI, SLO &amp; SLA</span></h5>
+                <p><span class="fr">La SRE applique les méthodes de l'ingénierie logicielle à l'exploitation. Elle définit la fiabilité attendue avec trois notions à ne pas confondre.</span><span class="en">SRE applies software engineering methods to operations. It defines expected reliability with three notions that should not be confused.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>SLI :</strong> la mesure, par exemple le taux de requêtes réussies.</span><span class="en"><strong>SLI:</strong> the measurement, for example the share of successful requests.</span></li>
+                    <li><span class="fr"><strong>SLO et SLA :</strong> le SLO est l'objectif interne ; le SLA l'engagement contractuel, avec des conséquences.</span><span class="en"><strong>SLO and SLA:</strong> the SLO is the internal target; the SLA is the contractual commitment, with consequences.</span></li>
+                    <li><span class="fr"><strong>Choisir peu :</strong> peu d'indicateurs, proches de ce que vit l'utilisateur, et un SLO plus strict que le SLA pour garder une marge.</span><span class="en"><strong>Choose few:</strong> few indicators, close to the user experience, and an SLO stricter than the SLA to keep a margin.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Messagerie : SLI = part des messages remis en moins de 5 minutes ; SLO = 99,5 % sur 30 jours ; SLA signé = 99 %.</span><span class="en"><strong>In a project:</strong> Email: SLI = share of messages delivered within 5 minutes; SLO = 99.5% over 30 days; signed SLA = 99%.</span></p>
+            </div>
+
+            <div class="chapter" data-card="1">
+                <h5><span class="fr">2. Budget d'Erreur</span><span class="en">2. Error Budget</span></h5>
+                <p><span class="fr">Viser 100 % coûte très cher et n'est pas réaliste. Le budget d'erreur est la part d'échec tolérée : 100 % moins le SLO. Il arbitre entre livraison de changements et stabilité.</span><span class="en">Aiming for 100% is very expensive and unrealistic. The error budget is the tolerated share of failure: 100% minus the SLO. It arbitrates between shipping changes and stability.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Ordres de grandeur sur 30 jours :</strong> 99,9 % laisse environ 43 minutes ; 99,99 %, environ 4 minutes.</span><span class="en"><strong>Orders of magnitude over 30 days:</strong> 99.9% allows about 43 minutes; 99.99%, about 4 minutes.</span></li>
+                    <li><span class="fr"><strong>Budget disponible ou épuisé :</strong> on livre ; sinon la priorité passe à la fiabilité.</span><span class="en"><strong>Budget left or spent:</strong> ship changes; otherwise reliability takes priority.</span></li>
+                    <li><span class="fr"><strong>Décider à l'avance :</strong> la règle appliquée en cas d'épuisement est acceptée par le métier avant l'incident.</span><span class="en"><strong>Decide in advance:</strong> the rule applied when it runs out is agreed with the business before any incident.</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Une bascule ratée consomme 30 des 43 minutes du mois : les changements risqués attendent la période suivante.</span><span class="en"><strong>In a project:</strong> A failed cutover uses 30 of the month's 43 minutes: risky changes wait for the next period.</span></p>
+            </div>
 
             <div class="schema-box">
                 <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Budget d'erreur selon le niveau de disponibilité" data-fr-aria-label="Budget d'erreur selon le niveau de disponibilité" data-en-aria-label="Error budget by availability level">
@@ -472,22 +630,15 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : Indisponibilité tolérée sur 30 jours</span><span class="en">Diagram: Tolerated downtime over 30 days</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 1 : Définir la fiabilité attendue</span><span class="en">Chapter 1: Defining the expected reliability</span></h5>
-                <p><span class="fr">La <strong>SRE</strong> applique les méthodes de l'ingénierie logicielle à l'exploitation. Elle part d'un constat : viser 100 % coûte très cher et n'est pas réaliste.</span><span class="en"><strong>SRE</strong> applies software engineering methods to operations. It starts from a fact: aiming for 100% is very costly and unrealistic.</span></p>
+            <div class="chapter" data-card="2">
+                <h5><span class="fr">3. Les Trois Piliers</span><span class="en">3. The Three Pillars</span></h5>
+                <p><span class="fr">La supervision signale un symptôme connu ; l'observabilité aide à comprendre l'imprévu à partir de trois types de données, collectés par exemple avec le standard OpenTelemetry.</span><span class="en">Monitoring flags a known symptom; observability helps understand the unexpected from three kinds of data, collected for instance with the OpenTelemetry standard.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Choisir peu d'indicateurs,</strong> proches de ce que vit l'utilisateur.</span><span class="en"><strong>Choose few indicators,</strong> close to what users experience.</span></li>
-                    <li><span class="fr"><strong>Décider à l'avance</strong> ce qui se passe quand le budget est épuisé.</span><span class="en"><strong>Decide in advance</strong> what happens when the budget is spent.</span></li>
+                    <li><span class="fr"><strong>Métriques :</strong> des chiffres dans le temps, pour voir les tendances et alerter.</span><span class="en"><strong>Metrics:</strong> numbers over time, to see trends and raise alerts.</span></li>
+                    <li><span class="fr"><strong>Journaux et traces :</strong> les journaux détaillent des événements horodatés ; les traces suivent le parcours d'une requête entre services.</span><span class="en"><strong>Logs and traces:</strong> logs detail time-stamped events; traces follow a request across services.</span></li>
+                    <li><span class="fr"><strong>Alerter utile :</strong> une alerte signale un impact ou sa proximité et renvoie à un runbook ; le reste va dans les tableaux de bord.</span><span class="en"><strong>Useful alerts:</strong> an alert signals impact or its approach and points to a runbook; the rest goes to dashboards.</span></li>
                 </ul>
-            </div>
-
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 2 : Observer et alerter</span><span class="en">Chapter 2: Observing and alerting</span></h5>
-                <p><span class="fr">Une alerte doit signaler un <strong>impact</strong> ou sa proximité, et indiquer quoi faire. Les autres signaux vont dans les tableaux de bord.</span><span class="en">An alert should flag an <strong>impact</strong> or its imminence, and say what to do. Other signals belong on dashboards.</span></p>
-                <ul>
-                    <li><span class="fr"><strong>Runbook</strong> lié à chaque alerte.</span><span class="en"><strong>A runbook</strong> linked to every alert.</span></li>
-                    <li><span class="fr"><strong>Revue régulière</strong> pour supprimer le bruit.</span><span class="en"><strong>Regular review</strong> to remove noise.</span></li>
-                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Une métrique montre que le portail ralentit, la trace désigne l'appel à l'annuaire, le journal explique l'erreur.</span><span class="en"><strong>In a project:</strong> A metric shows the portal slowing down, the trace points to the directory call, the log explains the error.</span></p>
             </div>
 
             <div class="schema-box">
@@ -519,13 +670,26 @@ window.COURSES = {
                 <div class="schema-caption"><span class="fr">Schéma : De la télémétrie à l'amélioration continue</span><span class="en">Diagram: From telemetry to continual improvement</span></div>
             </div>
 
-            <div class="chapter">
-                <h5><span class="fr">Chapitre 3 : Articuler SRE et ITIL</span><span class="en">Chapter 3: Combining SRE and ITIL</span></h5>
-                <p><span class="fr">Les deux se complètent : <strong>ITIL</strong> structure les pratiques de service (incidents, problèmes, changements), la <strong>SRE</strong> les outille par la mesure et l'automatisation.</span><span class="en">They complement each other: <strong>ITIL</strong> structures service practices (incidents, problems, changes), and <strong>SRE</strong> equips them with measurement and automation.</span></p>
+            <div class="chapter" data-card="3">
+                <h5><span class="fr">4. Les 4 Signaux d'Or</span><span class="en">4. The 4 Golden Signals</span></h5>
+                <p><span class="fr">Les quatre signaux d'or viennent des pratiques SRE de Google. Ce sont les premières mesures à mettre en place sur un service utilisé par des personnes ou des applications.</span><span class="en">The four golden signals come from Google's SRE practices. They are the first measurements to set up on a service used by people or applications.</span></p>
                 <ul>
-                    <li><span class="fr"><strong>Changements :</strong> petits, fréquents et réversibles.</span><span class="en"><strong>Changes:</strong> small, frequent and reversible.</span></li>
-                    <li><span class="fr"><strong>DORA (métriques) :</strong> fréquence, délai, taux d'échec, rétablissement.</span><span class="en"><strong>DORA (metrics):</strong> frequency, lead time, failure rate, recovery.</span></li>
+                    <li><span class="fr"><strong>Latence et trafic :</strong> le temps de réponse (en séparant réussites et échecs) et le volume de demandes.</span><span class="en"><strong>Latency and traffic:</strong> response time (separating successes from failures) and request volume.</span></li>
+                    <li><span class="fr"><strong>Erreurs :</strong> la part des requêtes en échec, y compris les réponses fausses.</span><span class="en"><strong>Errors:</strong> the share of failed requests, including wrong responses.</span></li>
+                    <li><span class="fr"><strong>Saturation :</strong> la proximité des limites de capacité (processeur, mémoire, disque, licences, connexions).</span><span class="en"><strong>Saturation:</strong> how close the service is to its capacity limits (CPU, memory, disk, licences, connections).</span></li>
                 </ul>
+                <p><span class="fr"><strong>En projet :</strong> Pour un VPN : temps d'établissement, nombre de connexions, taux d'échec d'authentification et part des licences utilisées.</span><span class="en"><strong>In a project:</strong> For a VPN: connection time, number of sessions, authentication failure rate and share of licences in use.</span></p>
+            </div>
+
+            <div class="chapter" data-card="4">
+                <h5><span class="fr">5. Toil &amp; Post-mortem</span><span class="en">5. Toil &amp; Post-mortems</span></h5>
+                <p><span class="fr">Le toil est le travail manuel, répétitif, automatisable et sans valeur durable, qui grossit avec le service. Le réduire libère du temps pour améliorer le système ; le post-mortem évite de revivre les mêmes incidents.</span><span class="en">Toil is manual, repetitive, automatable work with no lasting value that grows with the service. Reducing it frees time to improve the system; post-mortems avoid reliving the same incidents.</span></p>
+                <ul>
+                    <li><span class="fr"><strong>Mesurer et automatiser :</strong> Google vise moins de 50 % du temps des SRE ; on automatise d'abord les tâches fréquentes.</span><span class="en"><strong>Measure and automate:</strong> Google targets under 50% of SRE time; automate frequent tasks first.</span></li>
+                    <li><span class="fr"><strong>Post-mortem sans reproche :</strong> centré sur le système ; chaque action a un responsable et une date.</span><span class="en"><strong>Blameless post-mortem:</strong> focused on the system; each action has an owner and a date.</span></li>
+                    <li><span class="fr"><strong>Lien avec ITIL :</strong> ITIL structure incidents, problèmes et changements ; la SRE les outille par la mesure et l'automatisation (changements petits, fréquents, réversibles).</span><span class="en"><strong>Link with ITIL:</strong> ITIL structures incidents, problems and changes; SRE equips them with measurement and automation (small, frequent, reversible changes).</span></li>
+                </ul>
+                <p><span class="fr"><strong>En projet :</strong> Un redémarrage manuel chaque lundi : on l'automatise à court terme, et on ouvre un problème pour en supprimer la cause.</span><span class="en"><strong>In a project:</strong> A manual restart every Monday: automate it short term and open a problem record to remove the cause.</span></p>
             </div>
 `,
 'scrum': `
